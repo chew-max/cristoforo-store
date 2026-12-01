@@ -47,11 +47,31 @@ description: Learn more about our brand, products, and what inspires what we mak
         </h2>
 
         <p>
-          Rooted in faith, shaped by heritage, and driven by purpose. House of Cristoforo creates apparel that represents the values we live by.
+          House of Cristoforo was born from something deeply personal &mdash; the name of its founder, Christopher. Derived from the Greek meaning &ldquo;Bearer of Christ,&rdquo; the name represents more than an identity. It reflects his faith in God, the moral convictions by which he strives to live, and the belief that every life carries a greater purpose.
         </p>
 
         <p>
-          Every piece is a reminder that strength is built through conviction, and true purpose is carried into everything we do.
+          Rooted in faith, shaped by heritage, and driven by purpose, House of Cristoforo brings these convictions to life through the intersection of sacred symbolism, timeless artistry, and contemporary fashion.
+        </p>
+
+        <p>
+          We believe that faith is more than something we profess. It is something we carry through our actions, our character, the challenges we overcome, and the legacy we leave behind.
+        </p>
+
+        <p>
+          Every piece is designed as an expression of that belief &mdash; a reminder to stand firm in your convictions, walk with humility, live with intention, and never lose sight of what matters most.
+        </p>
+
+        <p>
+          More than apparel, House of Cristoforo is an expression of identity, conviction, and the enduring pursuit of a life lived with purpose.
+        </p>
+
+        <p>
+          <strong>Fede &middot; Forza &middot; Proposito.</strong>
+        </p>
+
+        <p>
+          Faith. Strength. Purpose.
         </p>
 
         <a href="{{ '/shop/' | relative_url }}" class="button">
@@ -88,11 +108,15 @@ description: Learn more about our brand, products, and what inspires what we mak
       </p>
 
       <h2>
-        Made for Everyday Life
+        Designed with Conviction.
       </h2>
 
       <p>
-        Rooted in faith. Driven by purpose. Crafted for those who carry their beliefs with confidence and live with intention.
+        Rooted in faith, shaped by heritage, and driven by purpose. House of Cristoforo creates apparel that represents the values we live by.
+      </p>
+
+      <p>
+        Every piece is a reminder that strength is built through conviction, and true purpose is carried into everything we do.
       </p>
 
     </div>
@@ -103,14 +127,13 @@ description: Learn more about our brand, products, and what inspires what we mak
       <article class="about-value-card">
 
         <span class="about-value-card__number">
-          01
+          01 &mdash; FEDE
         </span>
 
-        <h3>Practical</h3>
+        <h3>Faith</h3>
 
         <p>
-          Products made to be worn, used, gifted, and enjoyed in
-          everyday life.
+          Faith is our foundation. It is the conviction to trust in God, remain steadfast in uncertainty, and carry our beliefs through the way we live, act, and treat others.
         </p>
 
       </article>
@@ -119,14 +142,13 @@ description: Learn more about our brand, products, and what inspires what we mak
       <article class="about-value-card">
 
         <span class="about-value-card__number">
-          02
+          02 &mdash; FORZA
         </span>
 
-        <h3>Personal</h3>
+        <h3>Strength</h3>
 
         <p>
-          Designs inspired by recognizable personalities, hobbies,
-          projects, and the things people actually do.
+          True strength is measured not by power, but by character. It is found in perseverance through adversity, humility in victory, and the courage to stand firm in our convictions.
         </p>
 
       </article>
@@ -135,14 +157,13 @@ description: Learn more about our brand, products, and what inspires what we mak
       <article class="about-value-card">
 
         <span class="about-value-card__number">
-          03
+          03 &mdash; PROPOSITO
         </span>
 
-        <h3>Giftable</h3>
+        <h3>Purpose</h3>
 
         <p>
-          The kind of products that make you see them and immediately
-          think, "Yep. That's them."
+          Every life carries meaning beyond itself. Purpose is the commitment to live intentionally, honor what we believe, and leave a legacy that reflects something greater than ourselves.
         </p>
 
       </article>
