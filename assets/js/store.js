@@ -1298,3 +1298,15 @@ if (checkoutSubmit) {
   renderCart();
 
 });
+
+
+/* SC Header Scroll Transition */
+(() => {
+  const header = document.querySelector(".site-header");
+  if (!header || !document.body.classList.contains("page-home")) return;
+  const updateHeader = () => {
+    header.classList.toggle("is-scrolled", window.scrollY > 40);
+  };
+  window.addEventListener("scroll", updateHeader, { passive: true });
+  updateHeader();
+})();

@@ -1757,17 +1757,15 @@ body.cart-open {
 }
 
 .home-hero__button {
-  background: #ad8b56;
-  color: #111111;
-
+  background: #111111;
+  color: #ffffff;
   border-color: #ffffff;
 }
 
 .home-hero__button:hover {
-  background: #111111;
-  color: #ffffff;
-
-  border-color: #111111;
+  background: #ffffff;
+  color: #111111;
+  border-color: #ffffff;
 }
 
 
@@ -3557,4 +3555,84 @@ body.cart-open {
 @media (max-width: 600px) {
   .site-footer__payments { padding: 24px 8px; }
   .site-footer__payments img { max-width: 100%; }
+}
+
+
+/* SC Editorial Header */
+.announcement-bar { background: #080808; color: #AD8B56; font-weight: 600; letter-spacing: .12em; }
+.site-header { background: #171717; border-bottom: 0; color: #EDE2D4; }
+.site-header .site-header__inner { width: 100%; max-width: none; box-sizing: border-box; padding: 0 32px; min-height: 76px; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); gap: 20px; }
+.site-header__brand { grid-column: 2; grid-row: 1; justify-self: center; width: 180px; padding: 0; }
+.site-header__logo { display: block; width: 100%; height: auto; max-height: 58px; object-fit: contain; }
+.site-header__actions { grid-column: 3; grid-row: 1; justify-self: end; }
+.main-navigation .nav-subdropdown__menu { background: #171717; }
+@media (min-width: 901px) {
+  .main-navigation { grid-column: 1; grid-row: 1; justify-self: start; }
+  .main-navigation > ul { gap: clamp(12px,1.5vw,24px); }
+  .main-navigation > ul > li a { font-size: .78rem; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; }
+}
+@media (max-width: 900px) {
+  .site-header .site-header__inner { padding: 0 16px; min-height: 64px; gap: 8px; }
+  .mobile-nav-toggle { grid-column: 1; grid-row: 1; justify-self: start; }
+  .site-header__brand { width: clamp(100px,30vw,150px); }
+  .site-header__actions .cart-button:first-child { display: inline-flex; }
+}
+
+
+/* SC Page-Specific Header */
+body.page-internal .announcement-bar { display: none; }
+body.page-internal .site-header { position: sticky; top: 0; background: #000; border: 0; z-index: 100; }
+body.page-internal .site-header .site-header__inner { display: grid; min-height: 60px; padding: 0 16px; }
+body.page-internal .site-header__brand { width: 140px; }
+body.page-internal .site-header__logo { max-height: 50px; }
+body.page-home .site-header { position: sticky; top: 0; background: transparent; border: 0; z-index: 100; }
+body.page-home .site-header .site-header__inner { display: grid; min-height: 64px; padding: 0 24px; }
+body.page-home .site-header__logo { max-height: 50px; }
+body.page-home #main-content { margin-top: -64px; }
+@media (max-width: 900px) {
+  body.page-home .site-header .site-header__inner { min-height: 56px; padding: 0 16px; }
+  body.page-home #main-content { margin-top: -56px; }
+  body.page-home .site-header__logo { max-height: 50px; }
+  body.page-internal .site-header .site-header__inner { min-height: 60px; padding: 0 12px; }
+  body.page-internal .site-header__brand { width: 120px; }
+}
+
+
+/* SC Header Scroll Transition */
+body.page-home .site-header { transition: background-color 250ms ease; }
+body.page-home .site-header.is-scrolled,
+body.page-home .site-header:hover,
+body.page-home .site-header:focus-within { background-color: #000; }
+@media (prefers-reduced-motion: reduce) {
+  body.page-home .site-header { transition: none; }
+}
+
+
+/* SC Shopping Bag Icon */
+.site-header__actions #cart-button { display: inline-flex; align-items: center; justify-content: center; gap: 5px; padding: 0; min-width: 44px; min-height: 44px; background: transparent; border: 0; border-radius: 0; box-shadow: none; color: #EDE2D4; }
+.site-header__actions #cart-button:hover { background: transparent; color: #AD8B56; }
+.header-bag-icon { display: block; width: 22px; height: 22px; flex-shrink: 0; }
+.site-header__actions #cart-count { position: static; display: inline-block; background: transparent; color: inherit; font-size: 10px; font-weight: 500; line-height: 1; min-width: 0; min-height: 0; padding: 0; border: 0; }
+
+
+/* SC Announcement Marquee */
+body.page-home .announcement-bar { height: 28px; padding: 0; overflow: hidden; background: #080808; color: #AD8B56; }
+body.page-home .announcement-bar .page-width { width: 100%; max-width: none; padding: 0; overflow: hidden; }
+body.page-home .announcement-bar p { display: block; width: max-content; margin: 0; padding-left: 100%; white-space: nowrap; font-size: 10px; font-weight: 600; line-height: 28px; letter-spacing: .15em; text-transform: uppercase; animation: sc-announcement-scroll 25s linear infinite; }
+body.page-home .announcement-bar:hover p { animation-play-state: paused; }
+@keyframes sc-announcement-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-100%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  body.page-home .announcement-bar p { animation: none; width: 100%; padding-left: 0; text-align: center; }
+}
+
+
+/* SC Fullscreen Hero */
+@media (min-width: 901px) {
+  body.page-home .home-hero {
+    min-height: calc(100vh - 28px);
+    box-sizing: border-box;
+  }
 }

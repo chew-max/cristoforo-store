@@ -24,7 +24,7 @@
 
 </head>
 
-<body>
+<body class="{% if page.url == '/' %}page-home{% else %}page-internal{% endif %}">
 
   {% include announcement.html %}
 
