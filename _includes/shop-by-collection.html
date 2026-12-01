@@ -1,0 +1,20 @@
+{% assign campaign_collections = site.data.store.collections | where: "navigation_group", "featured" | where_exp: "collection", "collection.card_image" %}
+{% if campaign_collections.size > 0 %}
+<section class="home-collections" aria-labelledby="home-collections-title">
+  <div class="home-collections__container">
+    <h2 id="home-collections-title">Shop by Collection</h2>
+    <div class="home-collections__grid">
+      {% for collection in campaign_collections %}
+      <a class="home-collection-card" href="{{ '/collections/' | relative_url }}?collection={{ collection.handle | url_encode }}">
+        <img class="home-collection-card__image" src="{{ collection.card_image | relative_url }}" alt="" loading="lazy">
+        <div class="home-collection-card__overlay"></div>
+        <div class="home-collection-card__content">
+          <h3>{{ collection.card_title | default: collection.title | escape }}</h3>
+          <span class="home-collection-card__button">Shop Collection</span>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
