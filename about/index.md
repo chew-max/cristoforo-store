@@ -200,14 +200,16 @@ description: Learn more about our brand, products, and what inspires what we mak
       </p>
 
       <h2>
-        Ordinary products.<br>
-        More personality.
+        Carry What You Believe.<br>
+        Live What You Stand For.
       </h2>
 
       <p>
-        We're just getting started. As {{ site.data.store.brand.name }} grows,
-        we'll continue building collections inspired by everyday people,
-        projects, hobbies, and moments.
+        Our journey is only beginning. As House of Cristoforo evolves, we remain committed to creating collections that honor faith, embrace individuality, and celebrate the strength of conviction.
+      </p>
+	  <p> &nbsp; </p>
+      <p>
+        What you wear is an expression of who you are. What you carry within is a reflection of what you stand for. Wear your faith. Live with intention. Carry your purpose.
       </p>
 
       <div class="about-cta__actions">
@@ -220,7 +222,7 @@ description: Learn more about our brand, products, and what inspires what we mak
           href="{{ '/contact/' | relative_url }}"
           class="about-text-link"
         >
-          Contact Us â†’
+          Contact Us &rarr;
         </a>
 
       </div>
