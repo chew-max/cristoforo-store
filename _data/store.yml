@@ -61,9 +61,7 @@ collections:
   - handle: best-sellers
     title: "Best Sellers"
     description: "Customer favorites from across the collection."
-    navigation_group: featured
 
-    
   - handle: fede-e-forza
     title: "Fede e Forza — Faith and Strength"
     description: "Faith is our foundation. Strength is our response. The Fede e Forza Collection embodies the unwavering conviction to stand firm in what you believe, even when the world challenges it. Combining sacred symbolism, timeless typography, and bold streetwear aesthetics, each piece is a declaration of inner strength and enduring faith. Wear your convictions without compromise."
