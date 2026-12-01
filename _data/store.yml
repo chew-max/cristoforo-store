@@ -61,27 +61,32 @@ collections:
   - handle: best-sellers
     title: "Best Sellers"
     description: "Customer favorites from across the collection."
+    navigation_group: featured
 
     
   - handle: fede-e-forza
     title: "Fede e Forza — Faith and Strength"
     description: "Faith is our foundation. Strength is our response. The Fede e Forza Collection embodies the unwavering conviction to stand firm in what you believe, even when the world challenges it. Combining sacred symbolism, timeless typography, and bold streetwear aesthetics, each piece is a declaration of inner strength and enduring faith. Wear your convictions without compromise."
     image: "/assets/images/collections/fedeeforza.png"
+    navigation_group: featured
     
   - handle: carry-your-purpose
     title: "Carry Your Purpose"
     description: "Every journey carries meaning. The Carry Your Purpose Collection celebrates individuality, spiritual identity, and the pursuit of something greater than ourselves. Through expressive artwork, cultural influences, and sacred symbolism, each piece tells a story of conviction and intention. More than what you wear, it is a reflection of who you are and what you carry within."
     image: "/assets/images/collections/carryyourpurpose.png"
+    navigation_group: featured
     
-  - handle: momento-mori
+  - handle: memento-mori
     title: "Memento Mori — Live with Purpose"
     description: "Remember that life is temporary. Make it meaningful. The Memento Mori Collection explores the relationship between mortality, faith, and legacy through Gothic imagery, intricate artwork, and distressed streetwear aesthetics. Inspired by the timeless reminder that our days are numbered, each design challenges us to live intentionally, embrace what matters, and leave behind something greater than ourselves."
     image: "/assets/images/collections/mementomori.png"
+    navigation_group: featured
     
   - handle: signature-collection
     title: "Signature Collection"
     description: "Rooted in faith. Defined by identity. The Signature Collection represents the purest expression of S. Cristoforo, bringing together timeless lettering, distinctive emblems, and sacred symbolism in refined, contemporary silhouettes. Understated yet unmistakable, these pieces embody the foundations of our house: faith, strength, and purpose. Designed to transcend trends and worn with conviction."
     image: "/assets/images/collections/signature.png"
+    navigation_group: featured
     
   
 homepage:
