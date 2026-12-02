@@ -13,6 +13,7 @@ collections:
   - shirts
   - best-sellers
   - mens
+  - memento-mori
 
 image: /assets/images/products/scristoforo-tee-029/image6.png
 
@@ -23,10 +24,10 @@ images:
   - /assets/images/products/scristoforo-tee-029/image2.png
   - /assets/images/products/scristoforo-tee-029/image5.png
   - /assets/images/products/scristoforo-tee-029/image3.png
-  - /assets/images/products/scristoforo-tee-029/image7.png
-  - /assets/images/products/scristoforo-tee-029/image8.png
-  - /assets/images/products/scristoforo-tee-029/image9.png
-  - /assets/images/products/scristoforo-tee-029/image10.png
+  - /assets/images/products/scristoforo-tee-029/image7.jpg
+  - /assets/images/products/scristoforo-tee-029/image8.jpg
+  - /assets/images/products/scristoforo-tee-029/image9.jpg
+  - /assets/images/products/scristoforo-tee-029/image10.jpg
 
 
 ---
