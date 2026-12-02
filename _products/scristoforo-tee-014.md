@@ -12,12 +12,14 @@ featured: false
 collections:
   - shirts
   - signature-collection
+  - carry-your-purpose
   - mens
 
 image: /assets/images/products/scristoforo-tee-014/image1.png
 
 images:
   - /assets/images/products/scristoforo-tee-014/image1.png
+  - /assets/images/products/scristoforo-tee-014/image14.png
   - /assets/images/products/scristoforo-tee-014/image2.png
   - /assets/images/products/scristoforo-tee-014/image3.png
   - /assets/images/products/scristoforo-tee-014/image4.png
@@ -25,7 +27,12 @@ images:
   - /assets/images/products/scristoforo-tee-014/image5.png
   - /assets/images/products/scristoforo-tee-014/image6.png
   - /assets/images/products/scristoforo-tee-014/image7.png
-  - /assets/images/products/scristoforo-tee-014/image3.png
+  - /assets/images/products/scristoforo-tee-014/image8.png
+  - /assets/images/products/scristoforo-tee-014/image9.png
+  - /assets/images/products/scristoforo-tee-014/image10.png
+  - /assets/images/products/scristoforo-tee-014/image11.png
+  - /assets/images/products/scristoforo-tee-014/image13.png
+
 
 
 short_description: |

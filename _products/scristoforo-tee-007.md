@@ -14,6 +14,7 @@ collections:
   - best-sellers
   - mens
   - fede-e-forza
+  - carry-your-purpose
 
 image: /assets/images/products/scristoforo-tee-007/image1.png
 

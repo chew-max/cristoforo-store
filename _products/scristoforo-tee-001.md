@@ -7,7 +7,7 @@ slug: scristoforo-tee-001
 product_id: "SCT-001"
 
 featured: true
-badge: "Best Seller"
+badge: "FEATURED"
 
 collections:
   - shirts

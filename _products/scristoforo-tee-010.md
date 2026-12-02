@@ -14,6 +14,7 @@ collections:
   - best-sellers
   - mens
   - signature-collection
+  - carry-your-purpose
 
 image: /assets/images/products/scristoforo-tee-010/image14.png
 

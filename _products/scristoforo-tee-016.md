@@ -12,7 +12,7 @@ featured: false
 collections:
   - shirts
   - mens
-  - signature-collection
+  - carry-your-purpose
 
 image: /assets/images/products/scristoforo-tee-016/image2.png
 

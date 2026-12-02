@@ -13,6 +13,7 @@ collections:
   - shirts
   - best-sellers
   - fede-e-forza
+  - carry-your-purpose
   - mens
   - hoodies
 

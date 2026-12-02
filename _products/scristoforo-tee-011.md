@@ -15,6 +15,7 @@ collections:
   - hoodies
   - mens
   - signature-collection
+  - carry-your-purpose
 
 image: /assets/images/products/scristoforo-tee-011/image1.png
 
