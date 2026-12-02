@@ -80,4 +80,4 @@ description: |
   
 seo_description: >
   Faith and Strength. Signature S. Cristoforo chest lettering
-  ---
+---
