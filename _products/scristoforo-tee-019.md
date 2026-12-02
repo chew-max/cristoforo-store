@@ -7,11 +7,12 @@ slug: scristoforo-tee-019
 product_id: "SCT-019"
 
 featured: false
-badge: "Best Seller"
+
 
 collections:
   - shirts
-  - best-sellers
+  - mens
+  - signature-collection
 
 image: /assets/images/products/scristoforo-tee-019/image1.png
 
@@ -38,7 +39,7 @@ short_description: |
   aristocratic elegance, and contemporary luxury streetwear.
   Featuring a captivating woman draped in an ornate royal-blue
   velvet-inspired cloak with intricate golden detailing, this
-  heavyweight 280GSM tee embodies grace, inner strength, mystery,
+  heavyweight tee embodies grace, inner strength, mystery,
   and timeless sophistication.
 
 description: |
@@ -69,7 +70,7 @@ description: |
   "Porta La Tua Fede"—Carry Your Faith—alongside MMXXVI,
   honoring the brand's founding year.
 
-  Crafted from heavyweight 280GSM fabric with a relaxed unisex
+  Crafted from heavyweight fabric with a relaxed unisex
   boxy silhouette, this piece delivers a substantial feel and
   contemporary streetwear proportions while maintaining an
   elevated, timeless aesthetic.
@@ -91,7 +92,7 @@ description: |
   - Porta La Tua Fede inscription
   - Carry Your Purpose inscription
   - MMXXVI founding-year detail
-  - Premium heavyweight 280GSM fabric
+  - Premium heavyweight fabric
   - Relaxed unisex boxy fit
   - Classic crewneck construction
   - Custom inside neck branding
@@ -104,5 +105,5 @@ description: |
   
   
 seo_description: >
-  Faith and Strength. A heavyweight 285 GSM oversized snow-wash tee featuring signature Fede e Forza lettering, a sacred cross, and heritage-inspired gold detailing. Designed for those who carry their faith with confidence and conviction.
+  Signature S. Cristoforo chest branding. A heavyweight oversized tee
 ---

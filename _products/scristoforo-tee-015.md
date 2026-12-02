@@ -7,11 +7,12 @@ slug: scristoforo-tee-015
 product_id: "SCT-015"
 
 featured: false
-badge: "Best Seller"
+
 
 collections:
   - shirts
-  - best-sellers
+  - mens
+  - signature-collection
 
 image: /assets/images/products/scristoforo-tee-015/image2.png
 
@@ -27,7 +28,7 @@ images:
   - /assets/images/products/scristoforo-tee-015/image9.png
 
 short_description: |
-  Strength Through Love. Devotion Through Faith. A heavyweight 280 GSM boxy tee featuring Renaissance-inspired artwork of an armored knight kneeling before a crowned woman, offering a crimson rose. A timeless expression of humility, loyalty, love, and spiritual conviction.
+  Strength Through Love. Devotion Through Faith. A heavyweightboxy tee featuring Renaissance-inspired artwork of an armored knight kneeling before a crowned woman, offering a crimson rose. A timeless expression of humility, loyalty, love, and spiritual conviction.
 
 description: |
   **True Strength Is Found in Devotion.**
@@ -40,7 +41,7 @@ description: |
 
   Across the back, an intricate illustration depicts an armored knight kneeling before a crowned woman, offering a single crimson rose. Rich gold, bronze, deep crimson, and muted teal accents bring warmth and depth to the composition, symbolizing the beauty of humility, commitment, and selfless love.
 
-  Crafted from heavyweight 280 GSM fabric, the classic boxy silhouette delivers a structured yet relaxed fit, balancing timeless romantic artistry with refined contemporary styling.
+  Crafted from heavyweight fabric, the classic boxy silhouette delivers a structured yet relaxed fit, balancing timeless romantic artistry with refined contemporary styling.
 
   For those who understand that strength is not defined by conquest, but by what we choose to honor, cherish, and protect.
 
@@ -53,7 +54,7 @@ description: |
   - Symbolic crimson rose representing love and devotion
   - Rich bronze, antique-gold, crimson, and muted teal accents
   - Signature right-sleeve heritage crest
-  - Heavyweight 280 GSM fabric
+  - Heavyweight fabric
   - Classic boxy streetwear silhouette
   - Relaxed fit
   - Signature interior neck branding
@@ -67,5 +68,5 @@ description: |
   
   
 seo_description: >
-  Faith and Strength. A heavyweight 285 GSM oversized snow-wash tee featuring signature Fede e Forza lettering, a sacred cross, and heritage-inspired gold detailing. Designed for those who carry their faith with confidence and conviction.
+  Signature S. Cristoforo chest branding
 ---

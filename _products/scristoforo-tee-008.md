@@ -7,11 +7,14 @@ slug: scristoforo-tee-008
 product_id: "SCT-008"
 
 featured: true
-badge: "Best Seller"
+badge: "FEATURED"
 
 collections:
   - shirts
   - best-sellers
+  - fede-e-forza
+  - mens
+  - hoodies
 
 image: /assets/images/products/scristoforo-tee-008/image4.png
 
@@ -23,7 +26,7 @@ images:
 
 
 short_description: |
-  Faith for the journey. Strength for the road ahead. A super heavyweight 400 GSM sun-faded hoodie featuring signature Fede e Forza Gothic lettering, sacred cross detailing, and a heritage-inspired Saint Christopher back emblem. A timeless expression of faith, spiritual protection, and purpose.
+  Faith for the journey. Strength for the road ahead. A super heavyweight sun-faded hoodie featuring signature Fede e Forza Gothic lettering, sacred cross detailing, and a heritage-inspired Saint Christopher back emblem. A timeless expression of faith, spiritual protection, and purpose.
 
 description: |
   **Faith Is Our Guide. Strength Is Our Foundation.**
@@ -38,7 +41,7 @@ description: |
 
   The signature Carry Your Purpose inscription and MMXXVI detailing reinforce the belief that every journey has meaning and every step carries purpose.
 
-  Crafted from super heavyweight 400 GSM fabric, the sun-faded finish creates a rich, vintage character, while the relaxed silhouette and substantial construction deliver a refined yet rugged streetwear aesthetic.
+  Crafted from super heavyweight fabric, the sun-faded finish creates a rich, vintage character, while the relaxed silhouette and substantial construction deliver a refined yet rugged streetwear aesthetic.
 
   Sacred in its symbolism. Timeless in its identity.
 
@@ -52,7 +55,7 @@ description: |
   - Signature Carry Your Purpose statement
   - MMXXVI — honoring the founding year
   - Vintage antique-gold graphic detailing
-  - Super heavyweight 400 GSM fabric
+  - Super heavyweight fabric
   - Vintage sun-faded finish
   - Relaxed silhouette with dropped shoulders
   - Front kangaroo pocket
@@ -68,5 +71,5 @@ description: |
   
   
 seo_description: >
-  Faith and Strength. A heavyweight 285 GSM oversized snow-wash tee featuring signature Fede e Forza lettering, a sacred cross, and heritage-inspired gold detailing. Designed for those who carry their faith with confidence and conviction.
+  Faith and Strength. A heavyweight oversized hoodie featuring signature Fede e Forza lettering, a sacred cross, and heritage-inspired gold detailing. Designed for those who carry their faith with confidence and conviction.
 ---

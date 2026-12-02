@@ -7,11 +7,13 @@ slug: scristoforo-tee-027
 product_id: "SCT-027"
 
 featured: false
-badge: "Best Seller"
+
 
 collections:
   - shirts
-  - best-sellers
+  - mens
+  - signature-collection
+
 
 image: /assets/images/products/scristoforo-tee-027/image3.png
 
@@ -25,7 +27,7 @@ images:
   - /assets/images/products/scristoforo-tee-027/image9.png
 
 short_description: |
-  Chosen by Faith. Called for a Purpose. A heavyweight 280 GSM boxy tee featuring a dramatic, modern interpretation of David and Goliath, bold CHOSEN typography, and signature S. Cristoforo laurel monogram branding. A powerful expression of divine purpose, spiritual courage, and the strength to overcome impossible odds.
+  Chosen by Faith. Called for a Purpose. A heavyweight boxy tee featuring a dramatic, modern interpretation of David and Goliath, bold CHOSEN typography, and signature S. Cristoforo laurel monogram branding. A powerful expression of divine purpose, spiritual courage, and the strength to overcome impossible odds.
 description: |
   **Chosen for a Purpose. Called to Face Giants.**
 
@@ -41,7 +43,7 @@ description: |
 
   Inspired by 1 Samuel 17, the artwork serves as a reminder that your circumstances do not define your calling, and the obstacles before you do not diminish the purpose within you.
 
-  Constructed from heavyweight 280 GSM fabric with a relaxed boxy silhouette, this tee combines a substantial feel with modern streetwear proportions.
+  Constructed from heavyweight fabric with a relaxed boxy silhouette, this tee combines a substantial feel with modern streetwear proportions.
 
   Designed for those who walk by faith, embrace their calling, and understand that greatness begins with trusting God rather than fearing the giants before them.
 
@@ -54,7 +56,7 @@ description: |
   - Claw-mark graphic accents
   - Signature interlocking SC monogram
   - Antique-gold laurel wreath detailing
-  - Heavyweight 280 GSM fabric
+  - Heavyweight fabric
   - Relaxed classic boxy silhouette
   - Crewneck construction
   - Custom inside neck branding
@@ -69,5 +71,5 @@ description: |
   *Carry Your Purpose.*
 
 seo_description: >
-  Faith and Strength. A heavyweight 285 GSM oversized snow-wash tee featuring signature Fede e Forza lettering, a sacred cross, and heritage-inspired gold detailing. Designed for those who carry their faith with confidence and conviction.
+  Faith Over Fear. Courage Against All Odds. - David and Goliath.
 ---

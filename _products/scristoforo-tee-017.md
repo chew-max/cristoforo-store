@@ -7,11 +7,13 @@ slug: scristoforo-tee-017
 product_id: "SCT-017"
 
 featured: false
-badge: "Best Seller"
+badge: "BEST SELLER"
 
 collections:
   - shirts
   - best-sellers
+  - mens
+  - signature-collection
 
 image: /assets/images/products/scristoforo-tee-017/image1.png
 
@@ -26,7 +28,7 @@ images:
   - /assets/images/products/scristoforo-tee-017/image7.png
 
 short_description: |
-  Armored in Faith. Unshaken in Purpose. A heavyweight 280 GSM boxy tee featuring a crimson-cloaked, winged warrior adorned in medieval armor. A striking fusion of sacred symbolism, spiritual resilience, and contemporary luxury streetwear.
+  Armored in Faith. Unshaken in Purpose. A heavyweight boxy tee featuring a crimson-cloaked, winged warrior adorned in medieval armor. A striking fusion of sacred symbolism, spiritual resilience, and contemporary luxury streetwear.
 
 description: |
   **Faith Is the Armor. Purpose Is the Calling.**
@@ -41,7 +43,7 @@ description: |
 
   The signature antique-gold S. Cristoforo Gothic lettering and Carry Your Purpose inscription beneath the artwork complete the composition.
 
-  Crafted from heavyweight 280 GSM fabric, the classic boxy silhouette delivers a structured yet relaxed fit, combining bold artistic expression with elevated everyday streetwear.
+  Crafted from heavyweight fabric, the classic boxy silhouette delivers a structured yet relaxed fit, combining bold artistic expression with elevated everyday streetwear.
 
   Inspired by the armor of God and the enduring strength of faith, this garment serves as a reminder to stand firm in your beliefs and carry your purpose wherever life leads.
 
@@ -57,7 +59,7 @@ description: |
   - Rich bronze, crimson, charcoal, and antique-gold accents
   - Signature Gothic branding on the lower back
   - Carry Your Purpose inscription
-  - Heavyweight 280 GSM fabric
+  - Heavyweight fabric
   - Classic boxy streetwear silhouette
   - Relaxed fit
   - Signature interior neck branding
@@ -71,5 +73,5 @@ description: |
   
   
 seo_description: >
-  Faith and Strength. A heavyweight 285 GSM oversized snow-wash tee featuring signature Fede e Forza lettering, a sacred cross, and heritage-inspired gold detailing. Designed for those who carry their faith with confidence and conviction.
+  Signature S. Cristoforo chest branding. A heavyweight oversized tee
 ---

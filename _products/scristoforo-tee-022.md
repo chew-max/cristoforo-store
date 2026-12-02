@@ -7,11 +7,12 @@ slug: scristoforo-tee-022
 product_id: "SCT-022"
 
 featured: false
-badge: "Best Seller"
+
 
 collections:
   - shirts
-  - best-sellers
+  - memento-mori
+  - mens
 
 image: /assets/images/products/scristoforo-tee-022/image11.png
 
@@ -27,7 +28,7 @@ images:
   - /assets/images/products/scristoforo-tee-022/image5.jpg
 
 short_description: |
-  Guided by Faith. Destined for Purpose. A heavyweight 250 GSM distressed washed oversized tee featuring an antique-gold compass emblem, symbolic laurel wreath, and the Latin inscription Patronus Viatorum — Patron of Travelers. Inspired by Saint Christopher and the journey of faith, resilience, and spiritual direction.
+  Guided by Faith. Destined for Purpose. A heavyweight distressed washed oversized tee featuring an antique-gold compass emblem, symbolic laurel wreath, and the Latin inscription Patronus Viatorum — Patron of Travelers. Inspired by Saint Christopher and the journey of faith, resilience, and spiritual direction.
 
 description: |
   **Every Journey Has a Purpose. Let Faith Be Your Compass.**
@@ -42,7 +43,7 @@ description: |
 
   Beneath the compass, a vintage scroll bears the Latin inscription *Patronus Viatorum* — Patron of Travelers — honoring the sacred heritage of Saint Christopher and the enduring significance of carrying your faith wherever life leads.
 
-  Crafted from heavyweight 250 GSM fabric, the washed finish, intentional distressing, and relaxed oversized silhouette create a distinctive vintage aesthetic with a contemporary streetwear edge.
+  Crafted from heavyweight fabric, the washed finish, intentional distressing, and relaxed oversized silhouette create a distinctive vintage aesthetic with a contemporary streetwear edge.
 
   Designed for those who embrace the unknown, remain grounded in their faith, and understand that every journey carries a greater purpose.
 
@@ -57,7 +58,7 @@ description: |
   - Saint Christopher-inspired sacred heritage
   - Vintage-inspired washed finish
   - Intentional distressed garment detailing
-  - Heavyweight 250 GSM fabric
+  - Heavyweight fabric
   - Relaxed oversized streetwear silhouette
   - Signature interior neck branding
   - Unisex design
@@ -70,5 +71,5 @@ description: |
   
   
 seo_description: >
-  Faith and Strength. A heavyweight 285 GSM oversized snow-wash tee featuring signature Fede e Forza lettering, a sacred cross, and heritage-inspired gold detailing. Designed for those who carry their faith with confidence and conviction.
+  Patronus Viatorum Latin inscription — Patron of Travelers
 ---

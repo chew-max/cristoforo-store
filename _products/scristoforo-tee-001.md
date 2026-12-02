@@ -12,6 +12,8 @@ badge: "Best Seller"
 collections:
   - shirts
   - best-sellers
+  - fede-e-forza
+  - mens
 
 image: /assets/images/products/scristoforo-tee-001/image2.png
 

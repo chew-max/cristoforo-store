@@ -7,10 +7,13 @@ slug: scristoforo-tee-006
 product_id: "SCT-006"
 
 featured: true
-badge: "Best Seller"
+badge: "FEATURED"
 
 collections:
   - shirts
+  - carry-your-purpose
+  - hoodies
+  - mens
   - best-sellers
 
 image: /assets/images/products/scristoforo-tee-006/image11.png
@@ -51,7 +54,7 @@ description: |
 
   The signature S. Cristoforo heritage crest on the left chest offers a refined expression of identity, while the Carry Your Purpose inscription and MMXXVI detailing reinforce the brand's founding principles.
 
-  Crafted from super heavyweight 400 GSM fabric, the sun-faded finish creates a rich, vintage character. A relaxed silhouette, dropped shoulders, and substantial construction deliver a bold yet understated streetwear aesthetic.
+  Crafted from super heavyweight fabric, the sun-faded finish creates a rich, vintage character. A relaxed silhouette, dropped shoulders, and substantial construction deliver a bold yet understated streetwear aesthetic.
 
   More than a garment. A reminder of what you carry and why you carry it.
 
@@ -62,7 +65,7 @@ description: |
   - Signature Carry Your Purpose inscription
   - MMXXVI — honoring the founding year
   - Vintage antique-gold graphic detailing
-  - Super heavyweight 400 GSM fabric
+  - Super heavyweight fabric
   - Vintage sun-faded finish
   - Relaxed silhouette with dropped shoulders
   - Front kangaroo pocket
@@ -78,5 +81,5 @@ description: |
   
   
 seo_description: >
-  Faith and Strength. A heavyweight 285 GSM oversized snow-wash tee featuring signature Fede e Forza lettering, a sacred cross, and heritage-inspired gold detailing. Designed for those who carry their faith with confidence and conviction.
+  Carry Your Purpose — Faith guides the journey. Purpose gives it meaning.
 ---

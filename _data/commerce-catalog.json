@@ -1296,16 +1296,13 @@
     ],
     "option_values": {
       "color": [
-        "Black",
-        "Dark Heather",
-        "Sand",
-        "Brown Savana"
+        "Black"
       ],
       "size": [
         "M",
+        "S",
         "L",
         "XL",
-        "S",
         "2XL"
       ]
     },
@@ -1320,56 +1317,6 @@
         },
         "available": true
       },
-      "Dark Heather||L": {
-        "sku": "SCT-008-DARK-HEATHER-L",
-        "price": 59.99,
-        "price_cents": 5999,
-        "options": {
-          "color": "Dark Heather",
-          "size": "L"
-        },
-        "available": true
-      },
-      "Sand||XL": {
-        "sku": "SCT-008-SAND-XL",
-        "price": 59.99,
-        "price_cents": 5999,
-        "options": {
-          "size": "XL",
-          "color": "Sand"
-        },
-        "available": true
-      },
-      "Sand||M": {
-        "sku": "SCT-008-SAND-M",
-        "price": 59.99,
-        "price_cents": 5999,
-        "options": {
-          "color": "Sand",
-          "size": "M"
-        },
-        "available": true
-      },
-      "Dark Heather||XL": {
-        "sku": "SCT-008-DARK-HEATHER-XL",
-        "price": 59.99,
-        "price_cents": 5999,
-        "options": {
-          "size": "XL",
-          "color": "Dark Heather"
-        },
-        "available": true
-      },
-      "Sand||L": {
-        "sku": "SCT-008-SAND-L",
-        "price": 59.99,
-        "price_cents": 5999,
-        "options": {
-          "size": "L",
-          "color": "Sand"
-        },
-        "available": true
-      },
       "Black||S": {
         "sku": "SCT-008-BLACK-S",
         "price": 59.99,
@@ -1377,26 +1324,6 @@
         "options": {
           "size": "S",
           "color": "Black"
-        },
-        "available": true
-      },
-      "Sand||S": {
-        "sku": "SCT-008-SAND-S",
-        "price": 59.99,
-        "price_cents": 5999,
-        "options": {
-          "color": "Sand",
-          "size": "S"
-        },
-        "available": true
-      },
-      "Dark Heather||S": {
-        "sku": "SCT-008-DARK-HEATHER-S",
-        "price": 59.99,
-        "price_cents": 5999,
-        "options": {
-          "color": "Dark Heather",
-          "size": "S"
         },
         "available": true
       },
@@ -1420,92 +1347,12 @@
         },
         "available": true
       },
-      "Dark Heather||M": {
-        "sku": "SCT-008-DARK-HEATHER-M",
-        "price": 59.99,
-        "price_cents": 5999,
-        "options": {
-          "color": "Dark Heather",
-          "size": "M"
-        },
-        "available": true
-      },
-      "Brown Savana||S": {
-        "sku": "SCT-008-BROWN-SAVANA-S",
-        "price": 59.99,
-        "price_cents": 5999,
-        "options": {
-          "color": "Brown Savana",
-          "size": "S"
-        },
-        "available": true
-      },
-      "Brown Savana||M": {
-        "sku": "SCT-008-BROWN-SAVANA-M",
-        "price": 59.99,
-        "price_cents": 5999,
-        "options": {
-          "color": "Brown Savana",
-          "size": "M"
-        },
-        "available": true
-      },
-      "Brown Savana||L": {
-        "sku": "SCT-008-BROWN-SAVANA-L",
-        "price": 59.99,
-        "price_cents": 5999,
-        "options": {
-          "size": "L",
-          "color": "Brown Savana"
-        },
-        "available": true
-      },
-      "Brown Savana||XL": {
-        "sku": "SCT-008-BROWN-SAVANA-XL",
-        "price": 59.99,
-        "price_cents": 5999,
-        "options": {
-          "color": "Brown Savana",
-          "size": "XL"
-        },
-        "available": true
-      },
-      "Dark Heather||2XL": {
-        "sku": "SCT-008-DARK-HEATHER-2XL",
-        "price": 59.99,
-        "price_cents": 5999,
-        "options": {
-          "color": "Dark Heather",
-          "size": "2XL"
-        },
-        "available": true
-      },
-      "Sand||2XL": {
-        "sku": "SCT-008-SAND-2XL",
-        "price": 59.99,
-        "price_cents": 5999,
-        "options": {
-          "color": "Sand",
-          "size": "2XL"
-        },
-        "available": true
-      },
       "Black||2XL": {
         "sku": "SCT-008-BLACK-2XL",
         "price": 59.99,
         "price_cents": 5999,
         "options": {
           "color": "Black",
-          "size": "2XL"
-        },
-        "available": true
-      },
-      "Brown Savana||2XL": {
-        "sku": "SCT-008-BROWN-SAVANA-2XL",
-        "price": 59.99,
-        "price_cents": 5999,
-        "options": {
-          "color": "Brown Savana",
           "size": "2XL"
         },
         "available": true
@@ -1523,82 +1370,12 @@
         "available": true
       },
       {
-        "sku": "SCT-008-DARK-HEATHER-L",
-        "price": 59.99,
-        "price_cents": 5999,
-        "options": {
-          "color": "Dark Heather",
-          "size": "L"
-        },
-        "available": true
-      },
-      {
-        "sku": "SCT-008-SAND-XL",
-        "price": 59.99,
-        "price_cents": 5999,
-        "options": {
-          "size": "XL",
-          "color": "Sand"
-        },
-        "available": true
-      },
-      {
-        "sku": "SCT-008-SAND-M",
-        "price": 59.99,
-        "price_cents": 5999,
-        "options": {
-          "color": "Sand",
-          "size": "M"
-        },
-        "available": true
-      },
-      {
-        "sku": "SCT-008-DARK-HEATHER-XL",
-        "price": 59.99,
-        "price_cents": 5999,
-        "options": {
-          "size": "XL",
-          "color": "Dark Heather"
-        },
-        "available": true
-      },
-      {
-        "sku": "SCT-008-SAND-L",
-        "price": 59.99,
-        "price_cents": 5999,
-        "options": {
-          "size": "L",
-          "color": "Sand"
-        },
-        "available": true
-      },
-      {
         "sku": "SCT-008-BLACK-S",
         "price": 59.99,
         "price_cents": 5999,
         "options": {
           "size": "S",
           "color": "Black"
-        },
-        "available": true
-      },
-      {
-        "sku": "SCT-008-SAND-S",
-        "price": 59.99,
-        "price_cents": 5999,
-        "options": {
-          "color": "Sand",
-          "size": "S"
-        },
-        "available": true
-      },
-      {
-        "sku": "SCT-008-DARK-HEATHER-S",
-        "price": 59.99,
-        "price_cents": 5999,
-        "options": {
-          "color": "Dark Heather",
-          "size": "S"
         },
         "available": true
       },
@@ -1623,91 +1400,11 @@
         "available": true
       },
       {
-        "sku": "SCT-008-DARK-HEATHER-M",
-        "price": 59.99,
-        "price_cents": 5999,
-        "options": {
-          "color": "Dark Heather",
-          "size": "M"
-        },
-        "available": true
-      },
-      {
-        "sku": "SCT-008-BROWN-SAVANA-S",
-        "price": 59.99,
-        "price_cents": 5999,
-        "options": {
-          "color": "Brown Savana",
-          "size": "S"
-        },
-        "available": true
-      },
-      {
-        "sku": "SCT-008-BROWN-SAVANA-M",
-        "price": 59.99,
-        "price_cents": 5999,
-        "options": {
-          "color": "Brown Savana",
-          "size": "M"
-        },
-        "available": true
-      },
-      {
-        "sku": "SCT-008-BROWN-SAVANA-L",
-        "price": 59.99,
-        "price_cents": 5999,
-        "options": {
-          "size": "L",
-          "color": "Brown Savana"
-        },
-        "available": true
-      },
-      {
-        "sku": "SCT-008-BROWN-SAVANA-XL",
-        "price": 59.99,
-        "price_cents": 5999,
-        "options": {
-          "color": "Brown Savana",
-          "size": "XL"
-        },
-        "available": true
-      },
-      {
-        "sku": "SCT-008-DARK-HEATHER-2XL",
-        "price": 59.99,
-        "price_cents": 5999,
-        "options": {
-          "color": "Dark Heather",
-          "size": "2XL"
-        },
-        "available": true
-      },
-      {
-        "sku": "SCT-008-SAND-2XL",
-        "price": 59.99,
-        "price_cents": 5999,
-        "options": {
-          "color": "Sand",
-          "size": "2XL"
-        },
-        "available": true
-      },
-      {
         "sku": "SCT-008-BLACK-2XL",
         "price": 59.99,
         "price_cents": 5999,
         "options": {
           "color": "Black",
-          "size": "2XL"
-        },
-        "available": true
-      },
-      {
-        "sku": "SCT-008-BROWN-SAVANA-2XL",
-        "price": 59.99,
-        "price_cents": 5999,
-        "options": {
-          "color": "Brown Savana",
           "size": "2XL"
         },
         "available": true
@@ -1725,13 +1422,14 @@
     ],
     "option_values": {
       "color": [
-        "Black"
+        "Black",
+        "White"
       ],
       "size": [
         "M",
         "S",
-        "L",
         "XL",
+        "L",
         "2XL"
       ]
     },
@@ -1743,6 +1441,26 @@
         "options": {
           "color": "Black",
           "size": "M"
+        },
+        "available": true
+      },
+      "White||S": {
+        "sku": "SCT-009-WHITE-S",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "size": "S",
+          "color": "White"
+        },
+        "available": true
+      },
+      "White||XL": {
+        "sku": "SCT-009-WHITE-XL",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "color": "White",
+          "size": "XL"
         },
         "available": true
       },
@@ -1773,6 +1491,36 @@
         "options": {
           "color": "Black",
           "size": "XL"
+        },
+        "available": true
+      },
+      "White||L": {
+        "sku": "SCT-009-WHITE-L",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "color": "White",
+          "size": "L"
+        },
+        "available": true
+      },
+      "White||M": {
+        "sku": "SCT-009-WHITE-M",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "color": "White",
+          "size": "M"
+        },
+        "available": true
+      },
+      "White||2XL": {
+        "sku": "SCT-009-WHITE-2XL",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "size": "2XL",
+          "color": "White"
         },
         "available": true
       },
@@ -1799,6 +1547,26 @@
         "available": true
       },
       {
+        "sku": "SCT-009-WHITE-S",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "size": "S",
+          "color": "White"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-009-WHITE-XL",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "color": "White",
+          "size": "XL"
+        },
+        "available": true
+      },
+      {
         "sku": "SCT-009-BLACK-S",
         "price": 59.99,
         "price_cents": 5999,
@@ -1825,6 +1593,36 @@
         "options": {
           "color": "Black",
           "size": "XL"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-009-WHITE-L",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "color": "White",
+          "size": "L"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-009-WHITE-M",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "color": "White",
+          "size": "M"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-009-WHITE-2XL",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "size": "2XL",
+          "color": "White"
         },
         "available": true
       },
@@ -6143,6 +5941,233 @@
       },
       {
         "sku": "SCT-028-SAND-2XL",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "color": "Sand",
+          "size": "2XL"
+        },
+        "available": true
+      }
+    ]
+  },
+  "SCT-029": {
+    "product_id": "SCT-029",
+    "name": "S. CRISTOFORO — VINTAGE CREST EMBLEM CHOSEN BOXY TEE",
+    "price": 39.99,
+    "price_cents": 3999,
+    "option_names": [
+      "size",
+      "color"
+    ],
+    "option_values": {
+      "size": [
+        "XL",
+        "M",
+        "S",
+        "L",
+        "2XL"
+      ],
+      "color": [
+        "Sand",
+        "White"
+      ]
+    },
+    "variant_index": {
+      "XL||Sand": {
+        "sku": "SCT-029-SAND-XL",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "size": "XL",
+          "color": "Sand"
+        },
+        "available": true
+      },
+      "M||Sand": {
+        "sku": "SCT-029-SAND-M",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "color": "Sand",
+          "size": "M"
+        },
+        "available": true
+      },
+      "S||White": {
+        "sku": "SCT-029-WHITE-S",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "size": "S",
+          "color": "White"
+        },
+        "available": true
+      },
+      "XL||White": {
+        "sku": "SCT-029-WHITE-XL",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "color": "White",
+          "size": "XL"
+        },
+        "available": true
+      },
+      "L||Sand": {
+        "sku": "SCT-029-SAND-L",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "size": "L",
+          "color": "Sand"
+        },
+        "available": true
+      },
+      "S||Sand": {
+        "sku": "SCT-029-SAND-S",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "color": "Sand",
+          "size": "S"
+        },
+        "available": true
+      },
+      "L||White": {
+        "sku": "SCT-029-WHITE-L",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "color": "White",
+          "size": "L"
+        },
+        "available": true
+      },
+      "M||White": {
+        "sku": "SCT-029-WHITE-M",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "color": "White",
+          "size": "M"
+        },
+        "available": true
+      },
+      "2XL||White": {
+        "sku": "SCT-029-WHITE-2XL",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "size": "2XL",
+          "color": "White"
+        },
+        "available": true
+      },
+      "2XL||Sand": {
+        "sku": "SCT-029-SAND-2XL",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "color": "Sand",
+          "size": "2XL"
+        },
+        "available": true
+      }
+    },
+    "variants": [
+      {
+        "sku": "SCT-029-SAND-XL",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "size": "XL",
+          "color": "Sand"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-029-SAND-M",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "color": "Sand",
+          "size": "M"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-029-WHITE-S",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "size": "S",
+          "color": "White"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-029-WHITE-XL",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "color": "White",
+          "size": "XL"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-029-SAND-L",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "size": "L",
+          "color": "Sand"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-029-SAND-S",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "color": "Sand",
+          "size": "S"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-029-WHITE-L",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "color": "White",
+          "size": "L"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-029-WHITE-M",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "color": "White",
+          "size": "M"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-029-WHITE-2XL",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "size": "2XL",
+          "color": "White"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-029-SAND-2XL",
         "price": 39.99,
         "price_cents": 3999,
         "options": {

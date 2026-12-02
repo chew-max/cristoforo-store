@@ -7,11 +7,12 @@ slug: scristoforo-tee-028
 product_id: "SCT-028"
 
 featured: false
-badge: "Best Seller"
+
 
 collections:
   - shirts
-  - best-sellers
+  - signature-collection
+  - mens
 
 image: /assets/images/products/scristoforo-tee-028/image1.png
 
@@ -23,7 +24,7 @@ images:
   - /assets/images/products/scristoforo-tee-028/image3.png
 
 
-short_description: "A heavyweight 280 GSM boxy tee featuring Saint Christopher carrying the Christ Child, golden laurel detailing, sacred traveler symbolism, and signature S. Cristoforo branding. Inspired by faith, protection, and the purpose behind every journey."
+short_description: "A heavyweight boxy tee featuring Saint Christopher carrying the Christ Child, golden laurel detailing, sacred traveler symbolism, and signature S. Cristoforo branding. Inspired by faith, protection, and the purpose behind every journey."
 
 description: |
   **Through Every Journey, Carry Your Faith.**
@@ -38,7 +39,7 @@ description: |
 
   The inscription *Patronus Viatorum* — Patron of Travelers — honors Saint Christopher's traditional role, while *Per Mare · Per Terram · In Fide* — By Sea · By Land · In Faith — reinforces the message of carrying your faith wherever life leads.
 
-  Crafted from heavyweight 280 GSM fabric, the classic boxy silhouette delivers a structured yet relaxed fit, balancing timeless religious artistry with elevated everyday streetwear.
+  Crafted from heavyweight fabric, the classic boxy silhouette delivers a structured yet relaxed fit, balancing timeless religious artistry with elevated everyday streetwear.
 
   More than a graphic tee, this piece serves as a reminder that the destination is not the only thing that matters — it is the faith, strength, and purpose you carry along the way.
 
@@ -54,7 +55,7 @@ description: |
   - Per Mare · Per Terram · In Fide inscription
   - Golden laurel branches and sacred symbolism
   - Rich antique-gold, bronze, ivory, and earth-tone accents
-  - Heavyweight 280 GSM fabric
+  - Heavyweight fabric
   - Classic boxy streetwear silhouette
   - Relaxed fit
   - Signature interior neck branding
@@ -67,5 +68,5 @@ description: |
   *Fede · Forza · Proposito.*
 
 seo_description: >
-  Faith and Strength. A heavyweight 285 GSM oversized snow-wash tee featuring signature Fede e Forza lettering, a sacred cross, and heritage-inspired gold detailing. Designed for those who carry their faith with confidence and conviction.
+  Patronus Viatorum — Carry Your Faith
 ---

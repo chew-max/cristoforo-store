@@ -7,11 +7,12 @@ slug: scristoforo-tee-014
 product_id: "SCT-014"
 
 featured: false
-badge: "Best Seller"
+
 
 collections:
   - shirts
-  - best-sellers
+  - signature-collection
+  - mens
 
 image: /assets/images/products/scristoforo-tee-014/image1.png
 
@@ -28,7 +29,7 @@ images:
 
 
 short_description: |
-  Strength in Stillness. Peace Through Faith. A heavyweight 280 GSM boxy tee featuring a medieval armored knight resting among crimson flowers beneath a radiant sky. A powerful expression of spiritual resilience, inner peace, and the strength found through faith.
+  Strength in Stillness. Peace Through Faith. A heavyweight boxy tee featuring a medieval armored knight resting among crimson flowers beneath a radiant sky. A powerful expression of spiritual resilience, inner peace, and the strength found through faith.
 
 description: |
   **Even the Strongest Warriors Find Peace in Faith.**
@@ -43,7 +44,7 @@ description: |
 
   Signature S. Cristoforo branding beneath the artwork completes the composition, reinforcing the garment's distinctive identity.
 
-  Crafted from heavyweight 280 GSM fabric, the classic boxy silhouette delivers a structured yet relaxed fit, balancing expressive artwork with refined contemporary styling.
+  Crafted from heavyweight fabric, the classic boxy silhouette delivers a structured yet relaxed fit, balancing expressive artwork with refined contemporary styling.
 
   Strength is not always measured by the battles we fight, but by the peace we find through faith.
 
@@ -56,7 +57,7 @@ description: |
   - Rich earth tones, crimson, and muted blue accents
   - Signature Carry Your Purpose inscription
   - MMXXVI — honoring the founding year
-  - Heavyweight 280 GSM fabric
+  - Heavyweight fabric
   - Classic boxy streetwear silhouette
   - Relaxed fit
   - Signature interior neck branding
@@ -70,5 +71,5 @@ description: |
   
   
 seo_description: >
-  Faith and Strength. A heavyweight 285 GSM oversized snow-wash tee featuring signature Fede e Forza lettering, a sacred cross, and heritage-inspired gold detailing. Designed for those who carry their faith with confidence and conviction.
+  Signature S. Cristoforo chest branding
 ---

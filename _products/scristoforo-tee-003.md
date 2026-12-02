@@ -7,11 +7,12 @@ slug: scristoforo-tee-003
 product_id: "SCT-003"
 
 featured: false
-badge: "Best Seller"
+badge: "SIGNATURE COLLECTION"
 
 collections:
   - shirts
-  - best-sellers
+  - signature-collection
+  - mens
 
 image: /assets/images/products/scristoforo-tee-003/image7.png
 
@@ -36,7 +37,7 @@ description: |
 
   Featuring the signature S. Cristoforo Gothic monogram and laurel detailing across the chest, complemented by a bold heritage emblem on the back, every element reflects the brand's distinctive identity and founding year, MMXXVI.
 
-  Crafted from heavyweight 250 GSM fabric, the washed finish and intentional distressing create an authentic vintage character, while the oversized silhouette delivers a relaxed, contemporary streetwear aesthetic.
+  Crafted from heavyweight fabric, the washed finish and intentional distressing create an authentic vintage character, while the oversized silhouette delivers a relaxed, contemporary streetwear aesthetic.
 
   Understated in the front. Unmistakable in the back.
 
@@ -46,7 +47,7 @@ description: |
   - Heritage-inspired laurel wreath detailing
   - Statement back emblem
   - MMXXVI — honoring the founding year
-  - Heavyweight 250 GSM fabric
+  - Heavyweight fabric
   - Vintage washed finish
   - Intentional distressed detailing
   - Relaxed, oversized streetwear silhouette

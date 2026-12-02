@@ -7,10 +7,12 @@ slug: scristoforo-tee-005
 product_id: "SCT-005"
 
 featured: false
-badge: "Best Seller"
+badge: "BEST SELLER"
 
 collections:
   - shirts
+  - fede-e-forza
+  - mens
   - best-sellers
 
 image: /assets/images/products/scristoforo-tee-005/image2.png
@@ -28,7 +30,7 @@ images:
   - /assets/images/products/scristoforo-tee-005/image6.png
 
 short_description: |
-  Faith and Strength. A heavyweight 285 GSM oversized snow-wash tee featuring signature Fede e Forza lettering, a sacred cross, and heritage-inspired gold detailing. Designed for those who carry their faith with confidence and conviction.
+  Faith and Strength. A heavyweight oversized snow-wash tee featuring signature Fede e Forza lettering, a sacred cross, and heritage-inspired gold detailing. Designed for those who carry their faith with confidence and conviction.
 
 description: |
   **Faith Is Our Foundation. Strength Is Our Calling.**
@@ -39,7 +41,7 @@ description: |
 
   Featuring arched Fede e Forza lettering across the chest, accompanied by a delicate cross, the design delivers a refined yet powerful statement. An ornamental inscription across the upper back and signature crest detailing on the right sleeve complete the garment's distinctive identity.
 
-  Crafted from heavyweight 285 GSM fabric, the snow-wash finish creates a textured, vintage character, while the oversized silhouette delivers a relaxed and contemporary streetwear aesthetic.
+  Crafted from heavyweight fabric, the snow-wash finish creates a textured, vintage character, while the oversized silhouette delivers a relaxed and contemporary streetwear aesthetic.
 
   Every detail carries meaning. Every piece carries purpose.
 
@@ -50,7 +52,7 @@ description: |
   - Heritage-inspired ornamental back graphic
   - Signature right-sleeve crest
   - Antique-gold graphic detailing
-  - Heavyweight 285 GSM fabric
+  - Heavyweight fabric
   - Vintage snow-wash finish
   - Relaxed, oversized streetwear silhouette
   - Signature interior neck branding
@@ -64,5 +66,5 @@ description: |
   
   
 seo_description: >
-  Faith and Strength. A heavyweight 285 GSM oversized snow-wash tee featuring signature Fede e Forza lettering, a sacred cross, and heritage-inspired gold detailing. Designed for those who carry their faith with confidence and conviction.
+  Fede e Forza — Faith and Strength.
 ---

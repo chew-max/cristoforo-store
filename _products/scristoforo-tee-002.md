@@ -7,11 +7,12 @@ slug: scristoforo-tee-002
 product_id: "SCT-002"
 
 featured: false
-badge: "Best Seller"
+
 
 collections:
   - shirts
-  - best-sellers
+  - mens
+  - carry-your-purpose
 
 image: /assets/images/products/scristoforo-tee-002/image2.png
 
@@ -44,7 +45,7 @@ description: |
   - Signature "Carry Your Purpose" statement
   - MMXXVI — honoring the founding year
   - Vintage antique-gold graphic detailing
-  - Heavyweight 270 GSM fabric
+  - Heavyweight fabric
   - Garment-dyed washed black finish
   - Distressed hem detailing
   - Relaxed streetwear silhouette

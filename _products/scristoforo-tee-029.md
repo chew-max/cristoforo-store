@@ -1,7 +1,7 @@
 ---
 layout: product
 
-title: "S.CRISTOFORO - TRAVELERS EMBLEM"
+title: "S. CRISTOFORO — VINTAGE CREST EMBLEM CHOSEN BOXY TEE"
 slug: scristoforo-tee-029
 
 product_id: "SCT-029"
@@ -12,6 +12,7 @@ badge: "Best Seller"
 collections:
   - shirts
   - best-sellers
+  - mens
 
 image: /assets/images/products/scristoforo-tee-029/image6.png
 
@@ -22,53 +23,61 @@ images:
   - /assets/images/products/scristoforo-tee-029/image2.png
   - /assets/images/products/scristoforo-tee-029/image5.png
   - /assets/images/products/scristoforo-tee-029/image3.png
+  - /assets/images/products/scristoforo-tee-029/image7.png
+  - /assets/images/products/scristoforo-tee-029/image8.png
+  - /assets/images/products/scristoforo-tee-029/image9.png
+  - /assets/images/products/scristoforo-tee-029/image10.png
 
 
-short_description: |
-  Guided by Faith. Driven by Purpose. A heavyweight 280 GSM boxy tee featuring a richly detailed Saint Christopher traveler emblem, antique-gold heraldic accents, and signature S. Cristoforo branding. Inspired by the patron saint of travelers, this piece celebrates faith, protection, perseverance, and the spiritual journey through life.
+---
+short_description: >-
+  A heavyweight boxy tee featuring the signature
+  S. Cristoforo laurel crest and a bold CHOSEN graphic
+  inspired by David and Goliath, symbolizing faith,
+  courage, perseverance, and divine purpose.
 
 description: |
-  **Every Journey Has a Purpose. Carry Your Faith.**
+  **Chosen by Faith. Defined by Courage. Driven by Purpose.**
 
-  Life is a journey of uncertain roads, unexpected challenges, and opportunities to grow in faith.
+  Greatness is not determined by the size of the obstacle before you, but by the strength of the faith within you.
 
-  The S. Cristoforo Traveler Emblem Boxy Tee pays tribute to Saint Christopher, traditionally recognized as the patron saint of travelers, through a refined fusion of sacred heritage, classical artistry, and contemporary streetwear.
+  The S. Cristoforo Vintage Crest Emblem Chosen Boxy Tee draws inspiration from the biblical story of David and Goliath, reimagining one of history's most powerful expressions of faith and courage through contemporary urban artistry and elevated streetwear.
 
-  The front features understated left-chest S. Cristoforo lettering, an ornamental cross, and the Italian inscription *Porta la tua fede* — Carry Your Faith — accompanied by the brand's founding year, MMXXVI.
+  The front features the signature interlocking SC monogram framed by an antique-gold laurel wreath, accompanied by refined S. Cristoforo lettering. Rooted in classical heritage, the emblem represents honor, perseverance, strength, and purpose.
 
-  Across the back, a richly detailed heraldic emblem depicts Saint Christopher carrying the Christ Child upon his shoulders while navigating turbulent waters. Surrounded by mountainous scenery, ornamental crosses, and antique-gold laurel branches, the composition symbolizes devotion, perseverance, and spiritual strength throughout life's journey.
+  Across the back, a striking vintage poster-inspired illustration depicts a modern interpretation of David confronting an imposing armored Goliath. Set against a dramatic golden sky and an urban battlefield, the artwork combines biblical symbolism with contemporary street culture, representing the courage to confront seemingly impossible challenges.
 
-  The Latin inscription *Patronus Viatorum* — Patron of Travelers — honors Saint Christopher's enduring legacy, while *Per Mare · Per Terram · In Fide* — By Sea · By Land · In Faith — reinforces the message of carrying faith wherever life leads.
+  Bold vertical CHOSEN typography, ornamental cross detailing, and signature S. Cristoforo branding complete the composition, reinforcing a message of conviction, identity, and unwavering faith.
 
-  Constructed from heavyweight 280 GSM fabric with a relaxed boxy silhouette, this tee combines a substantial feel with contemporary streetwear proportions and timeless European-inspired aesthetics.
+  Crafted from heavyweight fabric, the classic boxy silhouette delivers a structured yet relaxed fit, balancing everyday comfort with a premium streetwear aesthetic.
 
-  Designed for the modern pilgrim, the adventurous spirit, and those who carry their faith beyond familiar roads.
+  Inspired by the belief that your purpose is greater than your circumstances, this piece serves as a reminder that true strength is not measured by physical stature, but by faith, courage, and the willingness to stand firm in what you believe.
 
   ### Design Highlights
 
-  - Saint Christopher and Christ Child back artwork
-  - Classical heraldic traveler emblem
-  - Antique-gold laurel wreath detailing
-  - Ornamental crosses and sacred imagery
-  - Latin Patronus Viatorum inscription
-  - Signature Porta la tua fede front branding
-  - MMXXVI founding-year inscription
-  - Heavyweight 280 GSM fabric
-  - Relaxed classic boxy silhouette
-  - Crewneck construction
-  - Custom inside neck branding
-  - Unisex streetwear design
-  - Available in white, black, and cream
-  - Available in sizes S–2XL
+  - Signature interlocking SC chest monogram
+  - Antique-gold laurel wreath emblem
+  - Refined S. Cristoforo chest lettering
+  - David and Goliath-inspired back artwork
+  - Bold vertical CHOSEN typography
+  - Vintage poster-inspired graphic composition
+  - Contemporary urban and biblical imagery
+  - Ornamental sacred cross detailing
+  - Rich antique-gold, crimson, bronze, and black accents
+  - Signature S. Cristoforo back branding
+  - Heavyweight fabric
+  - Classic boxy streetwear silhouette
+  - Structured yet relaxed fit
+  - Signature interior neck branding
+  - Unisex design
+  - Available in white, black, and ivory
+  - Sizes S–2XL
 
-  **By Sea. By Land. By Faith.**
-
-  *Per Mare · Per Terram · In Fide.*
+  **Rooted in Faith. Driven by Purpose. Chosen to Overcome.**
 
   *Fede · Forza · Proposito.*
-
-  *Carry Your Purpose.*
+---
 
 seo_description: >
-  Faith and Strength. A heavyweight 285 GSM oversized snow-wash tee featuring signature Fede e Forza lettering, a sacred cross, and heritage-inspired gold detailing. Designed for those who carry their faith with confidence and conviction.
+  Signature interlocking SC chest monogram
 ---

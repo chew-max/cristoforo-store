@@ -7,11 +7,12 @@ slug: scristoforo-tee-026
 product_id: "SCT-026"
 
 featured: false
-badge: "Best Seller"
+
 
 collections:
   - shirts
-  - best-sellers
+  - mens
+  - signature-collection
 
 image: /assets/images/products/scristoforo-tee-026/image3.png
 
@@ -26,7 +27,7 @@ images:
 
 
 short_description: |
-  Faith Over Fear. Courage Against All Odds. A heavyweight 280 GSM boxy tee featuring a powerful modern interpretation of David and Goliath, bold FIGHTER typography, and signature S. Cristoforo laurel monogram branding. A statement of unwavering faith, spiritual strength, and the courage to confront life's greatest battles.
+  Faith Over Fear. Courage Against All Odds. A heavyweight boxy tee featuring a powerful modern interpretation of David and Goliath, bold FIGHTER typography, and signature S. Cristoforo laurel monogram branding. A statement of unwavering faith, spiritual strength, and the courage to confront life's greatest battles.
 
 description: |
   **The Size of Your Giant Does Not Determine the Strength of Your Faith.**
@@ -43,7 +44,7 @@ description: |
 
   Inspired by 1 Samuel 17, this piece serves as a reminder that true strength is not measured by physical stature, but by the faith and conviction with which we face adversity.
 
-  Constructed from heavyweight 280 GSM fabric with a relaxed boxy silhouette, this tee delivers a substantial feel and a contemporary streetwear fit.
+  Constructed from heavyweight fabric with a relaxed boxy silhouette, this tee delivers a substantial feel and a contemporary streetwear fit.
 
   Designed for those who stand firm in their beliefs, confront adversity with courage, and refuse to surrender to fear.
 
@@ -56,7 +57,7 @@ description: |
   - Claw-mark graphic accents
   - Signature interlocking SC monogram
   - Antique-gold laurel wreath detailing
-  - Heavyweight 280 GSM fabric
+  - Heavyweight fabric
   - Classic relaxed boxy silhouette
   - Crewneck construction
   - Custom inside neck branding
@@ -72,5 +73,5 @@ description: |
 
 
 seo_description: >
-  Faith and Strength. A heavyweight 285 GSM oversized snow-wash tee featuring signature Fede e Forza lettering, a sacred cross, and heritage-inspired gold detailing. Designed for those who carry their faith with confidence and conviction.
+    Faith Over Fear. Courage Against All Odds. - David and Goliath.
 ---

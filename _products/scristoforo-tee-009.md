@@ -7,11 +7,13 @@ slug: scristoforo-tee-009
 product_id: "SCT-009"
 
 featured: false
-badge: "Best Seller"
+
 
 collections:
   - shirts
-  - best-sellers
+  - jackets
+  - mens
+  - signature-collection
 
 image: /assets/images/products/scristoforo-tee-009/image1.png
 
@@ -29,7 +31,7 @@ images:
   - /assets/images/products/scristoforo-tee-009/image9.jpg
 
 short_description: |
-  Understated Faith. Timeless Sophistication. A heavyweight 400 GSM brushed fleece bomber jacket featuring signature S. Cristoforo chest branding and sacred cross detailing. A refined expression of faith, identity, and contemporary luxury streetwear.
+  Understated Faith. Timeless Sophistication. A heavyweight brushed fleece bomber jacket featuring signature S. Cristoforo chest branding and sacred cross detailing. A refined expression of faith, identity, and contemporary luxury streetwear.
 
 description: |
   **Quiet in Expression. Unwavering in Conviction.**
@@ -40,7 +42,7 @@ description: |
 
   Featuring signature S. Cristoforo lettering and a subtle sacred cross on the left chest, the antique-gold detailing creates a distinguished identity without overwhelming the garment's clean aesthetic.
 
-  Crafted from heavyweight 400 GSM brushed fleece, the classic bomber silhouette combines warmth, comfort, and structured styling. A full-length front zipper, ribbed collar, cuffs, and hem complete its timeless design, making it a versatile layering piece for everyday wear.
+  Crafted from heavyweight brushed fleece, the classic bomber silhouette combines warmth, comfort, and structured styling. A full-length front zipper, ribbed collar, cuffs, and hem complete its timeless design, making it a versatile layering piece for everyday wear.
 
   Free from unnecessary embellishment, every detail reflects intention, sophistication, and purpose.
 
@@ -51,7 +53,7 @@ description: |
   - Signature S. Cristoforo left-chest branding
   - Minimalist sacred cross detailing
   - Refined antique-gold artwork
-  - Heavyweight 400 GSM brushed fleece
+  - Heavyweight brushed fleece
   - Classic bomber jacket silhouette
   - Full-length front zipper
   - Ribbed collar, cuffs, and hem
@@ -68,5 +70,5 @@ description: |
   
   
 seo_description: >
-  Faith and Strength. A heavyweight 285 GSM oversized snow-wash tee featuring signature Fede e Forza lettering, a sacred cross, and heritage-inspired gold detailing. Designed for those who carry their faith with confidence and conviction.
+  Bomber Jacket, S. Cristoforo signature collection
 ---

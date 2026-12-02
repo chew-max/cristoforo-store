@@ -7,11 +7,12 @@ slug: scristoforo-tee-023
 product_id: "SCT-023"
 
 featured: false
-badge: "Best Seller"
+
 
 collections:
   - shirts
-  - best-sellers
+  - carry-your-purpose
+  - mens
 
 image: /assets/images/products/scristoforo-tee-023/image7.png
 
@@ -31,7 +32,7 @@ images:
   - /assets/images/products/scristoforo-tee-023/image6.png
 
 short_description: |
-  Carry Your Faith. Walk with Purpose. A heavyweight 285 GSM snow-washed oversized tee featuring vintage-inspired Italian lettering, MMXXVI detailing, and signature heritage artwork. A refined expression of Christian faith, timeless identity, and contemporary streetwear.
+  Carry Your Faith. Walk with Purpose. A heavyweight snow-washed oversized tee featuring vintage-inspired Italian lettering, MMXXVI detailing, and signature heritage artwork. A refined expression of Christian faith, timeless identity, and contemporary streetwear.
 
 description: |
   **Carry Your Faith. Wherever the Journey Leads.**
@@ -44,7 +45,7 @@ description: |
 
   The upper back features an ornamental scroll inspired by classical European artistry, while the right sleeve incorporates a distinctive heritage emblem. These carefully placed details create a balanced aesthetic that expresses conviction without compromising simplicity.
 
-  Crafted from heavyweight 285 GSM fabric, the distinctive snow-washed finish creates a weathered, vintage-inspired appearance with rich tonal variation. The relaxed oversized silhouette delivers a contemporary streetwear profile designed for everyday expression and effortless layering.
+  Crafted from heavyweight fabric, the distinctive snow-washed finish creates a weathered, vintage-inspired appearance with rich tonal variation. The relaxed oversized silhouette delivers a contemporary streetwear profile designed for everyday expression and effortless layering.
 
   Rooted in faith and inspired by the spirit of the modern pilgrim, this piece serves as a reminder that our beliefs should travel with us, wherever life may lead.
 
@@ -56,7 +57,7 @@ description: |
   - S. Cristoforo founding-year tribute
   - Classical ornamental upper-back scroll
   - Signature right-sleeve heritage artwork
-  - Heavyweight 285 GSM fabric
+  - Heavyweight fabric
   - Vintage-inspired snow-washed finish
   - Relaxed oversized streetwear silhouette
   - Classic crew neckline
@@ -71,5 +72,5 @@ description: |
   
   
 seo_description: >
-  Faith and Strength. A heavyweight 285 GSM oversized snow-wash tee featuring signature Fede e Forza lettering, a sacred cross, and heritage-inspired gold detailing. Designed for those who carry their faith with confidence and conviction.
+  Signature Porta La Tua Fede front lettering - Porta La Tua Fede.
 ---

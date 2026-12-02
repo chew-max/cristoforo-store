@@ -7,11 +7,12 @@ slug: scristoforo-tee-024
 product_id: "SCT-024"
 
 featured: false
-badge: "Best Seller"
+
 
 collections:
   - shirts
-  - best-sellers
+  - signature-collection
+  - mens
 
 image: /assets/images/products/scristoforo-tee-024/image10.png
 
@@ -28,7 +29,7 @@ images:
   - /assets/images/products/scristoforo-tee-024/image9.jpg
 
 short_description: |
-  Rooted in Faith. Defined by Heritage. A heavyweight 370 GSM oversized sweatshirt featuring a regal antique-gold shield, interlocking SC monogram, sacred cross, and classical laurel wreath. A timeless fusion of European heraldic artistry, Christian symbolism, and contemporary luxury streetwear.
+  Rooted in Faith. Defined by Heritage. A heavyweight oversized sweatshirt featuring a regal antique-gold shield, interlocking SC monogram, sacred cross, and classical laurel wreath. A timeless fusion of European heraldic artistry, Christian symbolism, and contemporary luxury streetwear.
 
 description: |
   **Wear Your Heritage. Carry Your Conviction.**
@@ -43,7 +44,7 @@ description: |
 
   The crown symbolizes dignity and honor, the shield represents strength and resilience, and the laurel wreath reflects perseverance and triumph. Bold arched S. Cristoforo lettering and the inscription EST. MMXXVI complete the composition, honoring the brand's founding year and sacred heritage.
 
-  Crafted from heavyweight 370 GSM fabric, this sweatshirt features a relaxed oversized silhouette, dropped shoulders, and ribbed detailing for a substantial feel and refined streetwear profile.
+  Crafted from heavyweight fabric, this sweatshirt features a relaxed oversized silhouette, dropped shoulders, and ribbed detailing for a substantial feel and refined streetwear profile.
 
   Designed for those who appreciate understated luxury, meaningful symbolism, and an identity that transcends passing trends.
 
@@ -57,7 +58,7 @@ description: |
   - Classical laurel wreath symbolism
   - Arched vintage-inspired S. Cristoforo lettering
   - EST. MMXXVI founding-year inscription
-  - Heavyweight 370 GSM fabric
+  - Heavyweight fabric
   - Relaxed oversized silhouette
   - Dropped shoulder construction
   - Ribbed crew neckline, cuffs, and hem
@@ -73,5 +74,5 @@ description: |
   *Carry Your Purpose.*
 
 seo_description: >
-  Faith and Strength. A heavyweight 285 GSM oversized snow-wash tee featuring signature Fede e Forza lettering, a sacred cross, and heritage-inspired gold detailing. Designed for those who carry their faith with confidence and conviction.
+  Fede · Forza · Proposito.
 ---

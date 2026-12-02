@@ -7,11 +7,13 @@ slug: scristoforo-tee-010
 product_id: "SCT-010"
 
 featured: false
-badge: "Best Seller"
+badge: "BEST SELLER"
 
 collections:
   - shirts
   - best-sellers
+  - mens
+  - signature-collection
 
 image: /assets/images/products/scristoforo-tee-010/image14.png
 
@@ -33,7 +35,7 @@ images:
 
 
 short_description: |
-  Faith Beyond Borders. Purpose Beyond Boundaries. A heavyweight 280 GSM boxy tee featuring expressive tribal-inspired celestial artwork, signature S. Cristoforo branding, and sacred cross detailing. A distinctive fusion of cultural artistry, spiritual identity, and contemporary streetwear.
+  Faith Beyond Borders. Purpose Beyond Boundaries. A heavyweight boxy tee featuring expressive tribal-inspired celestial artwork, signature S. Cristoforo branding, and sacred cross detailing. A distinctive fusion of cultural artistry, spiritual identity, and contemporary streetwear.
 
 description: |
   **One World. One Faith. Infinite Purpose.**
@@ -48,7 +50,7 @@ description: |
 
   Signature S. Cristoforo branding beneath the artwork completes the design, reinforcing the garment's distinctive identity.
 
-  Crafted from heavyweight 280 GSM fabric, the classic boxy silhouette delivers a structured yet relaxed fit, balancing expressive artistry with refined contemporary styling.
+  Crafted from heavyweight fabric, the classic boxy silhouette delivers a structured yet relaxed fit, balancing expressive artistry with refined contemporary styling.
 
   Beyond borders. Beyond differences. United through faith.
 
@@ -61,7 +63,7 @@ description: |
   - Rich earth tones, crimson, and turquoise accents
   - Signature Carry Your Purpose inscription
   - MMXXVI — honoring the founding year
-  - Heavyweight 280 GSM fabric
+  - Heavyweight fabric
   - Classic boxy streetwear silhouette
   - Relaxed fit with dropped shoulders
   - Signature interior neck branding
@@ -75,5 +77,5 @@ description: |
   
   
 seo_description: >
-  Faith and Strength. A heavyweight 285 GSM oversized snow-wash tee featuring signature Fede e Forza lettering, a sacred cross, and heritage-inspired gold detailing. Designed for those who carry their faith with confidence and conviction.
+  Faith Beyond Borders. Purpose Beyond Boundaries, Signature S. Cristoforo chest lettering
 ---

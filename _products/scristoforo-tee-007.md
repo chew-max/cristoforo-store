@@ -7,11 +7,13 @@ slug: scristoforo-tee-007
 product_id: "SCT-007"
 
 featured: true
-badge: "Best Seller"
+badge: "FEATURED"
 
 collections:
   - shirts
   - best-sellers
+  - mens
+  - fede-e-forza
 
 image: /assets/images/products/scristoforo-tee-007/image1.png
 
@@ -26,7 +28,7 @@ images:
   - /assets/images/products/scristoforo-tee-007/image8.jpg
 
 short_description: |
-  Clothed in Faith. Armored in Strength. A heavyweight 270 GSM washed black distressed tee featuring a winged crimson armored warrior, signature S. Cristoforo Gothic lettering, and sacred cross detailing. A bold expression of spiritual resilience, conviction, and divine purpose.
+  Clothed in Faith. Armored in Strength. A heavyweight washed black distressed tee featuring a winged crimson armored warrior, signature S. Cristoforo Gothic lettering, and sacred cross detailing. A bold expression of spiritual resilience, conviction, and divine purpose.
 
 description: |
   **Wear Your Faith. Stand in Your Strength.**
@@ -39,7 +41,7 @@ description: |
 
   Across the back, a striking winged warrior emerges in ornate armor and flowing crimson robes, symbolizing spiritual protection, courage, and the unseen battles we face. The signature Carry Your Purpose inscription and MMXXVI detailing complete this powerful composition.
 
-  Crafted from heavyweight 270 GSM fabric, the garment-dyed washed black finish and intentionally distressed hem create a rugged, vintage character. Its relaxed silhouette brings together expressive artwork and modern streetwear styling.
+  Crafted from heavyweight fabric, the garment-dyed washed black finish and intentionally distressed hem create a rugged, vintage character. Its relaxed silhouette brings together expressive artwork and modern streetwear styling.
 
   Faith is the foundation. Strength is the armor. Purpose is the mission.
 
@@ -52,7 +54,7 @@ description: |
   - Rich crimson and antique-gold graphic detailing
   - Signature Carry Your Purpose inscription
   - MMXXVI — honoring the founding year
-  - Heavyweight 270 GSM fabric
+  - Heavyweight fabric
   - Garment-dyed washed black finish
   - Intentionally distressed and frayed hem
   - Relaxed streetwear silhouette
@@ -67,5 +69,5 @@ description: |
   
   
 seo_description: >
-  Faith and Strength. A heavyweight 285 GSM oversized snow-wash tee featuring signature Fede e Forza lettering, a sacred cross, and heritage-inspired gold detailing. Designed for those who carry their faith with confidence and conviction.
+  Faith and Strength. A heavyweight oversized snow-wash tee featuring signature Fede e Forza lettering, a sacred cross, and heritage-inspired gold detailing. Designed for those who carry their faith with confidence and conviction.
 ---

@@ -7,11 +7,13 @@ slug: scristoforo-tee-021
 product_id: "SCT-021"
 
 featured: false
-badge: "Best Seller"
+badge: "BEST SELLER"
 
 collections:
   - shirts
   - best-sellers
+  - mens
+  - signature-collection
 
 image: /assets/images/products/scristoforo-tee-021/image16.png
 
@@ -33,7 +35,7 @@ images:
   - /assets/images/products/scristoforo-tee-021/image13.jpg
 
 short_description: |
-  Harmony in Spirit. Grace in Expression. A heavyweight 280 GSM boxy tee featuring a Renaissance-inspired portrait of a silver-blonde violinist adorned in an ornate teal and gold cloak. A timeless expression of artistic devotion, spiritual harmony, and divine inspiration.
+  Harmony in Spirit. Grace in Expression. A heavyweight boxy tee featuring a Renaissance-inspired portrait of a silver-blonde violinist adorned in an ornate teal and gold cloak. A timeless expression of artistic devotion, spiritual harmony, and divine inspiration.
 
 description: |
   **Where Faith Becomes Melody and Purpose Becomes Art.**
@@ -48,7 +50,7 @@ description: |
 
   The signature antique-gold S. Cristoforo Gothic lettering and Carry Your Purpose inscription beneath the artwork complete the garment's distinctive identity.
 
-  Crafted from heavyweight 280 GSM fabric, the classic boxy silhouette delivers a structured yet relaxed fit, bringing the sophistication of classical artistry into elevated everyday streetwear.
+  Crafted from heavyweight fabric, the classic boxy silhouette delivers a structured yet relaxed fit, bringing the sophistication of classical artistry into elevated everyday streetwear.
 
   Inspired by the belief that creativity is a gift and artistic expression can be an act of devotion, this piece serves as a reminder to embrace your talents and live in harmony with your purpose.
 
@@ -63,7 +65,7 @@ description: |
   - Classical violin and flowing garment detailing
   - Rich teal, ivory, bronze, and antique-gold accents
   - Signature Gothic branding on the lower back
-  - Heavyweight 280 GSM fabric
+  - Heavyweight fabric
   - Classic boxy streetwear silhouette
   - Relaxed fit
   - Signature interior neck branding
@@ -77,5 +79,5 @@ description: |
   
   
 seo_description: >
-  Faith and Strength. A heavyweight 285 GSM oversized snow-wash tee featuring signature Fede e Forza lettering, a sacred cross, and heritage-inspired gold detailing. Designed for those who carry their faith with confidence and conviction.
+  Signature S. Cristoforo chest branding. A heavyweight oversized tee
 ---

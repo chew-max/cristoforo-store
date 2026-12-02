@@ -7,11 +7,12 @@ slug: scristoforo-tee-012
 product_id: "SCT-012"
 
 featured: false
-badge: "Best Seller"
+
 
 collections:
   - shirts
-  - best-sellers
+  - mens
+  - signature-collection
 
 image: /assets/images/products/scristoforo-tee-012/image1.png
 
@@ -34,7 +35,7 @@ images:
 
 
 short_description: |
-  Created with Intention. Guided by Faith. A heavyweight 280 GSM boxy tee featuring intricate steampunk-inspired artwork, mechanical detailing, ornamental feathers, and signature S. Cristoforo branding. A distinctive expression of creativity, spiritual discovery, and divine purpose.
+  Created with Intention. Guided by Faith. A heavyweight boxy tee featuring intricate steampunk-inspired artwork, mechanical detailing, ornamental feathers, and signature S. Cristoforo branding. A distinctive expression of creativity, spiritual discovery, and divine purpose.
 
 description: |
   **Faith Guides the Hand. Purpose Shapes the Journey.**
@@ -49,7 +50,7 @@ description: |
 
   Signature S. Cristoforo branding beneath the artwork reinforces the garment's distinctive heritage.
 
-  Crafted from heavyweight 280 GSM fabric, the classic boxy silhouette delivers a structured yet relaxed fit, balancing expressive artistry with refined contemporary styling.
+  Crafted from heavyweight fabric, the classic boxy silhouette delivers a structured yet relaxed fit, balancing expressive artistry with refined contemporary styling.
 
   Inspired by creation. Shaped by imagination. Guided by faith.
 
@@ -63,7 +64,7 @@ description: |
   - Rich bronze, antique-gold, turquoise, and crimson accents
   - Signature Carry Your Purpose inscription
   - MMXXVI — honoring the founding year
-  - Heavyweight 280 GSM fabric
+  - Heavyweight fabric
   - Classic boxy streetwear silhouette
   - Relaxed fit
   - Signature interior neck branding
@@ -77,5 +78,5 @@ description: |
   
   
 seo_description: >
-  Faith and Strength. A heavyweight 285 GSM oversized snow-wash tee featuring signature Fede e Forza lettering, a sacred cross, and heritage-inspired gold detailing. Designed for those who carry their faith with confidence and conviction.
----
+  Faith and Strength. Signature S. Cristoforo chest lettering
+  ---

@@ -7,11 +7,14 @@ slug: scristoforo-tee-011
 product_id: "SCT-011"
 
 featured: false
-badge: "Best Seller"
+badge: "BEST SELLER"
 
 collections:
   - shirts
   - best-sellers
+  - hoodies
+  - mens
+  - signature-collection
 
 image: /assets/images/products/scristoforo-tee-011/image1.png
 

@@ -7,11 +7,13 @@ slug: scristoforo-tee-025
 product_id: "SCT-025"
 
 featured: true
-badge: "Best Seller"
+badge: "FEATURED"
 
 collections:
   - shirts
   - best-sellers
+  - memento-mori
+  - mens
 
 image: /assets/images/products/scristoforo-tee-025/image3.png
 
@@ -26,7 +28,7 @@ images:
   - /assets/images/products/scristoforo-tee-025/image8.jpg
 
 short_description: |
-  Faith Beyond Fear. Purpose Beyond Mortality. A heavyweight 270 GSM garment-dyed washed black distressed tee featuring an intricate Gothic portrait, tribal-inspired markings, skull imagery, and sacred cathedral architecture. A bold fusion of spiritual symbolism, dark romantic artistry, and contemporary luxury streetwear.
+  Faith Beyond Fear. Purpose Beyond Mortality. A heavyweight garment-dyed washed black distressed tee featuring an intricate Gothic portrait, tribal-inspired markings, skull imagery, and sacred cathedral architecture. A bold fusion of spiritual symbolism, dark romantic artistry, and contemporary luxury streetwear.
 
 description: |
   **Mortality Is Certain. Purpose Is Eternal.**
@@ -41,7 +43,7 @@ description: |
 
   Signature antique-gold S. Cristoforo Gothic lettering and the inscription Carry Your Purpose complete the back artwork, while subtle left-sleeve branding adds a refined finishing touch.
 
-  Crafted from heavyweight 270 GSM garment-dyed fabric, this washed black tee features a relaxed silhouette, intentional distressing, and a raw, frayed hem that reinforces its rebellious vintage character.
+  Crafted from heavyweight garment-dyed fabric, this washed black tee features a relaxed silhouette, intentional distressing, and a raw, frayed hem that reinforces its rebellious vintage character.
 
   Designed for those who embrace individuality, appreciate meaningful artistry, and refuse to let fear define their journey.
 
@@ -56,7 +58,7 @@ description: |
   - Carry Your Purpose inscription
   - Minimalist front design
   - Signature left-sleeve branding
-  - Heavyweight 270 GSM fabric
+  - Heavyweight fabric
   - Garment-dyed washed black finish
   - Intentional distressing and frayed bottom hem
   - Relaxed streetwear silhouette
@@ -71,5 +73,5 @@ description: |
   *Carry Your Purpose.*
 
 seo_description: >
-  Faith and Strength. A heavyweight 285 GSM oversized snow-wash tee featuring signature Fede e Forza lettering, a sacred cross, and heritage-inspired gold detailing. Designed for those who carry their faith with confidence and conviction.
+  S. Cristoforo Gothic Tribal Memento Mori Distressed Tee
 ---
