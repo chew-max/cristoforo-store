@@ -28,7 +28,7 @@ images:
   - /assets/images/products/scristoforo-tee-020/image7.png
   - /assets/images/products/scristoforo-tee-020/image8.png
   - /assets/images/products/scristoforo-tee-020/image9.png
-  - /assets/images/products/scristoforo-tee-020/image10.png
+  - /assets/images/products/scristoforo-tee-020/image10.jpg
   - /assets/images/products/scristoforo-tee-020/image11.jpg
   - /assets/images/products/scristoforo-tee-020/image12.jpg
   - /assets/images/products/scristoforo-tee-020/image13.jpg
