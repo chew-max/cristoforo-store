@@ -3678,3 +3678,19 @@ body.page-home .announcement-bar:hover p { animation-play-state: paused; }
   .home-collection-card__image, .home-collection-card__button { transition: none; }
   .home-collection-card:hover .home-collection-card__image { transform: none; }
 }
+
+
+/* SC Desktop Navigation Alignment */
+@media (min-width: 901px) {
+  .main-navigation > ul { align-items: center; }
+  .main-navigation > ul > li { display: flex; align-items: center; }
+  .main-navigation > ul > li > .nav-dropdown__heading { display: flex; align-items: center; margin: 0; padding: 0; }
+  .main-navigation > ul > li > a,
+  .main-navigation > ul > li > .nav-dropdown__heading > a {
+    display: inline-flex;
+    align-items: center;
+    line-height: 1;
+    padding: 12px 0;
+    margin: 0;
+  }
+}
