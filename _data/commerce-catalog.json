@@ -6643,7 +6643,7 @@
     ],
     "option_values": {
       "color": [
-        "White"
+        "Black"
       ],
       "size": [
         "S",
@@ -6655,62 +6655,62 @@
       ]
     },
     "variant_index": {
-      "White||S": {
+      "Black||S": {
         "sku": "SCT-032-BLACK-S",
         "price": 34.99,
         "price_cents": 3499,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "S"
         },
         "available": true
       },
-      "White||M": {
+      "Black||M": {
         "sku": "SCT-032-BLACK-M",
         "price": 34.99,
         "price_cents": 3499,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "M"
         },
         "available": true
       },
-      "White||L": {
+      "Black||L": {
         "sku": "SCT-032-BLACK-L",
         "price": 34.99,
         "price_cents": 3499,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "L"
         },
         "available": true
       },
-      "White||XL": {
+      "Black||XL": {
         "sku": "SCT-032-BLACK-XL",
         "price": 34.99,
         "price_cents": 3499,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "XL"
         },
         "available": true
       },
-      "White||2XL": {
+      "Black||2XL": {
         "sku": "SCT-032-BLACK-2XL",
         "price": 34.99,
         "price_cents": 3499,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "2XL"
         },
         "available": true
       },
-      "White||3XL": {
+      "Black||3XL": {
         "sku": "SCT-032-BLACK-3XL",
         "price": 34.99,
         "price_cents": 3499,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "3XL"
         },
         "available": true
@@ -6722,7 +6722,7 @@
         "price": 34.99,
         "price_cents": 3499,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "S"
         },
         "available": true
@@ -6732,7 +6732,7 @@
         "price": 34.99,
         "price_cents": 3499,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "M"
         },
         "available": true
@@ -6742,7 +6742,7 @@
         "price": 34.99,
         "price_cents": 3499,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "L"
         },
         "available": true
@@ -6752,7 +6752,7 @@
         "price": 34.99,
         "price_cents": 3499,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "XL"
         },
         "available": true
@@ -6762,7 +6762,7 @@
         "price": 34.99,
         "price_cents": 3499,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "2XL"
         },
         "available": true
@@ -6772,7 +6772,7 @@
         "price": 34.99,
         "price_cents": 3499,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "3XL"
         },
         "available": true
@@ -6790,7 +6790,7 @@
     ],
     "option_values": {
       "color": [
-        "White"
+        "Black"
       ],
       "size": [
         "S",
@@ -6802,62 +6802,62 @@
       ]
     },
     "variant_index": {
-      "White||S": {
+      "Black||S": {
         "sku": "SCT-033-BLACK-S",
         "price": 99.99,
         "price_cents": 9999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "S"
         },
         "available": true
       },
-      "White||M": {
+      "Black||M": {
         "sku": "SCT-033-BLACK-M",
         "price": 99.99,
         "price_cents": 9999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "M"
         },
         "available": true
       },
-      "White||L": {
+      "Black||L": {
         "sku": "SCT-033-BLACK-L",
         "price": 99.99,
         "price_cents": 9999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "L"
         },
         "available": true
       },
-      "White||XL": {
+      "Black||XL": {
         "sku": "SCT-033-BLACK-XL",
         "price": 99.99,
         "price_cents": 9999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "XL"
         },
         "available": true
       },
-      "White||2XL": {
+      "Black||2XL": {
         "sku": "SCT-033-BLACK-2XL",
         "price": 99.99,
         "price_cents": 9999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "2XL"
         },
         "available": true
       },
-      "White||3XL": {
+      "Black||3XL": {
         "sku": "SCT-033-BLACK-3XL",
         "price": 99.99,
         "price_cents": 9999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "3XL"
         },
         "available": true
@@ -6869,7 +6869,7 @@
         "price": 99.99,
         "price_cents": 9999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "S"
         },
         "available": true
@@ -6879,7 +6879,7 @@
         "price": 99.99,
         "price_cents": 9999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "M"
         },
         "available": true
@@ -6889,7 +6889,7 @@
         "price": 99.99,
         "price_cents": 9999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "L"
         },
         "available": true
@@ -6899,7 +6899,7 @@
         "price": 99.99,
         "price_cents": 9999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "XL"
         },
         "available": true
@@ -6909,7 +6909,7 @@
         "price": 99.99,
         "price_cents": 9999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "2XL"
         },
         "available": true
@@ -6919,7 +6919,7 @@
         "price": 99.99,
         "price_cents": 9999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "3XL"
         },
         "available": true
@@ -7063,7 +7063,7 @@
     ],
     "option_values": {
       "color": [
-        "White"
+        "Black"
       ],
       "size": [
         "S",
@@ -7075,62 +7075,62 @@
       ]
     },
     "variant_index": {
-      "White||S": {
+      "Black||S": {
         "sku": "SCT-035-BLACK-S",
         "price": 39.99,
         "price_cents": 3999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "S"
         },
         "available": true
       },
-      "White||M": {
+      "Black||M": {
         "sku": "SCT-035-BLACK-M",
         "price": 39.99,
         "price_cents": 3999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "M"
         },
         "available": true
       },
-      "White||L": {
+      "Black||L": {
         "sku": "SCT-035-BLACK-L",
         "price": 39.99,
         "price_cents": 3999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "L"
         },
         "available": true
       },
-      "White||XL": {
+      "Black||XL": {
         "sku": "SCT-035-BLACK-XL",
         "price": 39.99,
         "price_cents": 3999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "XL"
         },
         "available": true
       },
-      "White||2XL": {
+      "Black||2XL": {
         "sku": "SCT-035-BLACK-2XL",
         "price": 39.99,
         "price_cents": 3999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "2XL"
         },
         "available": true
       },
-      "White||3XL": {
+      "Black||3XL": {
         "sku": "SCT-035-BLACK-3XL",
         "price": 39.99,
         "price_cents": 3999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "3XL"
         },
         "available": true
@@ -7142,7 +7142,7 @@
         "price": 39.99,
         "price_cents": 3999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "S"
         },
         "available": true
@@ -7152,7 +7152,7 @@
         "price": 39.99,
         "price_cents": 3999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "M"
         },
         "available": true
@@ -7162,7 +7162,7 @@
         "price": 39.99,
         "price_cents": 3999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "L"
         },
         "available": true
@@ -7172,7 +7172,7 @@
         "price": 39.99,
         "price_cents": 3999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "XL"
         },
         "available": true
@@ -7182,7 +7182,7 @@
         "price": 39.99,
         "price_cents": 3999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "2XL"
         },
         "available": true
@@ -7192,7 +7192,7 @@
         "price": 39.99,
         "price_cents": 3999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "3XL"
         },
         "available": true
@@ -7210,7 +7210,7 @@
     ],
     "option_values": {
       "color": [
-        "White"
+        "Black"
       ],
       "size": [
         "S",
@@ -7222,62 +7222,62 @@
       ]
     },
     "variant_index": {
-      "White||S": {
+      "Black||S": {
         "sku": "SCT-036-BLACK-S",
         "price": 99.99,
         "price_cents": 9999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "S"
         },
         "available": true
       },
-      "White||M": {
+      "Black||M": {
         "sku": "SCT-036-BLACK-M",
         "price": 99.99,
         "price_cents": 9999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "M"
         },
         "available": true
       },
-      "White||L": {
+      "Black||L": {
         "sku": "SCT-036-BLACK-L",
         "price": 99.99,
         "price_cents": 9999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "L"
         },
         "available": true
       },
-      "White||XL": {
+      "Black||XL": {
         "sku": "SCT-036-BLACK-XL",
         "price": 99.99,
         "price_cents": 9999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "XL"
         },
         "available": true
       },
-      "White||2XL": {
+      "Black||2XL": {
         "sku": "SCT-036-BLACK-2XL",
         "price": 99.99,
         "price_cents": 9999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "2XL"
         },
         "available": true
       },
-      "White||3XL": {
+      "Black||3XL": {
         "sku": "SCT-036-BLACK-3XL",
         "price": 99.99,
         "price_cents": 9999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "3XL"
         },
         "available": true
@@ -7289,7 +7289,7 @@
         "price": 99.99,
         "price_cents": 9999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "S"
         },
         "available": true
@@ -7299,7 +7299,7 @@
         "price": 99.99,
         "price_cents": 9999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "M"
         },
         "available": true
@@ -7309,7 +7309,7 @@
         "price": 99.99,
         "price_cents": 9999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "L"
         },
         "available": true
@@ -7319,7 +7319,7 @@
         "price": 99.99,
         "price_cents": 9999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "XL"
         },
         "available": true
@@ -7329,7 +7329,7 @@
         "price": 99.99,
         "price_cents": 9999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "2XL"
         },
         "available": true
@@ -7339,7 +7339,7 @@
         "price": 99.99,
         "price_cents": 9999,
         "options": {
-          "color": "White",
+          "color": "Black",
           "size": "3XL"
         },
         "available": true
