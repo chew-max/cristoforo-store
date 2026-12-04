@@ -6,7 +6,7 @@ slug: scristoforo-tee-025
 
 product_id: "SCT-025"
 
-featured: true
+featured: false
 badge: "FEATURED"
 
 collections:
