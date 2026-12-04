@@ -6505,5 +6505,845 @@
         "available": true
       }
     ]
+  },
+  "SCT-031": {
+    "product_id": "SCT-031",
+    "name": "S. CRISTOFORO – SIGNATURE HERITAGE COLOR BLOCK TRACK JACKET",
+    "price": 59.99,
+    "price_cents": 5999,
+    "option_names": [
+      "color",
+      "size"
+    ],
+    "option_values": {
+      "color": [
+        "Black"
+      ],
+      "size": [
+        "M",
+        "S",
+        "L",
+        "XL",
+        "2XL"
+      ]
+    },
+    "variant_index": {
+      "Black||M": {
+        "sku": "SCT-031-BLACK-M",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "color": "Black",
+          "size": "M"
+        },
+        "available": true
+      },
+      "Black||S": {
+        "sku": "SCT-031-BLACK-S",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "size": "S",
+          "color": "Black"
+        },
+        "available": true
+      },
+      "Black||L": {
+        "sku": "SCT-031-BLACK-L",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "color": "Black",
+          "size": "L"
+        },
+        "available": true
+      },
+      "Black||XL": {
+        "sku": "SCT-031-BLACK-XL",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "color": "Black",
+          "size": "XL"
+        },
+        "available": true
+      },
+      "Black||2XL": {
+        "sku": "SCT-031-BLACK-2XL",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "color": "Black",
+          "size": "2XL"
+        },
+        "available": true
+      }
+    },
+    "variants": [
+      {
+        "sku": "SCT-031-BLACK-M",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "color": "Black",
+          "size": "M"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-031-BLACK-S",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "size": "S",
+          "color": "Black"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-031-BLACK-L",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "color": "Black",
+          "size": "L"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-031-BLACK-XL",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "color": "Black",
+          "size": "XL"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-031-BLACK-2XL",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "color": "Black",
+          "size": "2XL"
+        },
+        "available": true
+      }
+    ]
+  },
+  "SCT-032": {
+    "product_id": "SCT-032",
+    "name": "S. CRISTOFORO – SIGNATURE HERITAGE COLOR BLOCK TRACK PANTS",
+    "price": 34.99,
+    "price_cents": 3499,
+    "option_names": [
+      "color",
+      "size"
+    ],
+    "option_values": {
+      "color": [
+        "White"
+      ],
+      "size": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ]
+    },
+    "variant_index": {
+      "White||S": {
+        "sku": "SCT-032-WHITE-S",
+        "price": 34.99,
+        "price_cents": 3499,
+        "options": {
+          "color": "White",
+          "size": "S"
+        },
+        "available": true
+      },
+      "White||M": {
+        "sku": "SCT-032-WHITE-M",
+        "price": 34.99,
+        "price_cents": 3499,
+        "options": {
+          "color": "White",
+          "size": "M"
+        },
+        "available": true
+      },
+      "White||L": {
+        "sku": "SCT-032-WHITE-L",
+        "price": 34.99,
+        "price_cents": 3499,
+        "options": {
+          "color": "White",
+          "size": "L"
+        },
+        "available": true
+      },
+      "White||XL": {
+        "sku": "SCT-032-WHITE-XL",
+        "price": 34.99,
+        "price_cents": 3499,
+        "options": {
+          "color": "White",
+          "size": "XL"
+        },
+        "available": true
+      },
+      "White||2XL": {
+        "sku": "SCT-032-WHITE-2XL",
+        "price": 34.99,
+        "price_cents": 3499,
+        "options": {
+          "color": "White",
+          "size": "2XL"
+        },
+        "available": true
+      },
+      "White||3XL": {
+        "sku": "SCT-032-WHITE-3XL",
+        "price": 34.99,
+        "price_cents": 3499,
+        "options": {
+          "color": "White",
+          "size": "3XL"
+        },
+        "available": true
+      }
+    },
+    "variants": [
+      {
+        "sku": "SCT-032-WHITE-S",
+        "price": 34.99,
+        "price_cents": 3499,
+        "options": {
+          "color": "White",
+          "size": "S"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-032-WHITE-M",
+        "price": 34.99,
+        "price_cents": 3499,
+        "options": {
+          "color": "White",
+          "size": "M"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-032-WHITE-L",
+        "price": 34.99,
+        "price_cents": 3499,
+        "options": {
+          "color": "White",
+          "size": "L"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-032-WHITE-XL",
+        "price": 34.99,
+        "price_cents": 3499,
+        "options": {
+          "color": "White",
+          "size": "XL"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-032-WHITE-2XL",
+        "price": 34.99,
+        "price_cents": 3499,
+        "options": {
+          "color": "White",
+          "size": "2XL"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-032-WHITE-3XL",
+        "price": 34.99,
+        "price_cents": 3499,
+        "options": {
+          "color": "White",
+          "size": "3XL"
+        },
+        "available": true
+      }
+    ]
+  },
+  "SCT-033": {
+    "product_id": "SCT-033",
+    "name": "S. CRISTOFORO – SIGNATURE HERITAGE COLOR BLOCK TRACKSUIT",
+    "price": 99.99,
+    "price_cents": 9999,
+    "option_names": [
+      "color",
+      "size"
+    ],
+    "option_values": {
+      "color": [
+        "White"
+      ],
+      "size": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ]
+    },
+    "variant_index": {
+      "White||S": {
+        "sku": "SCT-033-WHITE-S",
+        "price": 99.99,
+        "price_cents": 9999,
+        "options": {
+          "color": "White",
+          "size": "S"
+        },
+        "available": true
+      },
+      "White||M": {
+        "sku": "SCT-033-WHITE-M",
+        "price": 99.99,
+        "price_cents": 9999,
+        "options": {
+          "color": "White",
+          "size": "M"
+        },
+        "available": true
+      },
+      "White||L": {
+        "sku": "SCT-033-WHITE-L",
+        "price": 99.99,
+        "price_cents": 9999,
+        "options": {
+          "color": "White",
+          "size": "L"
+        },
+        "available": true
+      },
+      "White||XL": {
+        "sku": "SCT-033-WHITE-XL",
+        "price": 99.99,
+        "price_cents": 9999,
+        "options": {
+          "color": "White",
+          "size": "XL"
+        },
+        "available": true
+      },
+      "White||2XL": {
+        "sku": "SCT-033-WHITE-2XL",
+        "price": 99.99,
+        "price_cents": 9999,
+        "options": {
+          "color": "White",
+          "size": "2XL"
+        },
+        "available": true
+      },
+      "White||3XL": {
+        "sku": "SCT-033-WHITE-3XL",
+        "price": 99.99,
+        "price_cents": 9999,
+        "options": {
+          "color": "White",
+          "size": "3XL"
+        },
+        "available": true
+      }
+    },
+    "variants": [
+      {
+        "sku": "SCT-033-WHITE-S",
+        "price": 99.99,
+        "price_cents": 9999,
+        "options": {
+          "color": "White",
+          "size": "S"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-033-WHITE-M",
+        "price": 99.99,
+        "price_cents": 9999,
+        "options": {
+          "color": "White",
+          "size": "M"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-033-WHITE-L",
+        "price": 99.99,
+        "price_cents": 9999,
+        "options": {
+          "color": "White",
+          "size": "L"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-033-WHITE-XL",
+        "price": 99.99,
+        "price_cents": 9999,
+        "options": {
+          "color": "White",
+          "size": "XL"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-033-WHITE-2XL",
+        "price": 99.99,
+        "price_cents": 9999,
+        "options": {
+          "color": "White",
+          "size": "2XL"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-033-WHITE-3XL",
+        "price": 99.99,
+        "price_cents": 9999,
+        "options": {
+          "color": "White",
+          "size": "3XL"
+        },
+        "available": true
+      }
+    ]
+  },
+  "SCT-034": {
+    "product_id": "SCT-034",
+    "name": "S. CRISTOFORO – FEDE E FORZA VINTAGE DISTRESSED HOODIE",
+    "price": 59.99,
+    "price_cents": 5999,
+    "option_names": [
+      "color",
+      "size"
+    ],
+    "option_values": {
+      "color": [
+        "Black"
+      ],
+      "size": [
+        "M",
+        "S",
+        "L",
+        "XL",
+        "2XL"
+      ]
+    },
+    "variant_index": {
+      "Black||M": {
+        "sku": "SCT-034-BLACK-M",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "color": "Black",
+          "size": "M"
+        },
+        "available": true
+      },
+      "Black||S": {
+        "sku": "SCT-034-BLACK-S",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "size": "S",
+          "color": "Black"
+        },
+        "available": true
+      },
+      "Black||L": {
+        "sku": "SCT-034-BLACK-L",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "color": "Black",
+          "size": "L"
+        },
+        "available": true
+      },
+      "Black||XL": {
+        "sku": "SCT-034-BLACK-XL",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "color": "Black",
+          "size": "XL"
+        },
+        "available": true
+      },
+      "Black||2XL": {
+        "sku": "SCT-034-BLACK-2XL",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "color": "Black",
+          "size": "2XL"
+        },
+        "available": true
+      }
+    },
+    "variants": [
+      {
+        "sku": "SCT-034-BLACK-M",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "color": "Black",
+          "size": "M"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-034-BLACK-S",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "size": "S",
+          "color": "Black"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-034-BLACK-L",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "color": "Black",
+          "size": "L"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-034-BLACK-XL",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "color": "Black",
+          "size": "XL"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-034-BLACK-2XL",
+        "price": 59.99,
+        "price_cents": 5999,
+        "options": {
+          "color": "Black",
+          "size": "2XL"
+        },
+        "available": true
+      }
+    ]
+  },
+  "SCT-035": {
+    "product_id": "SCT-035",
+    "name": "S. CRISTOFORO – FEDE E FORZA VINTAGE WASH SWEATPANTS",
+    "price": 39.99,
+    "price_cents": 3999,
+    "option_names": [
+      "color",
+      "size"
+    ],
+    "option_values": {
+      "color": [
+        "White"
+      ],
+      "size": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ]
+    },
+    "variant_index": {
+      "White||S": {
+        "sku": "SCT-035-WHITE-S",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "color": "White",
+          "size": "S"
+        },
+        "available": true
+      },
+      "White||M": {
+        "sku": "SCT-035-WHITE-M",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "color": "White",
+          "size": "M"
+        },
+        "available": true
+      },
+      "White||L": {
+        "sku": "SCT-035-WHITE-L",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "color": "White",
+          "size": "L"
+        },
+        "available": true
+      },
+      "White||XL": {
+        "sku": "SCT-035-WHITE-XL",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "color": "White",
+          "size": "XL"
+        },
+        "available": true
+      },
+      "White||2XL": {
+        "sku": "SCT-035-WHITE-2XL",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "color": "White",
+          "size": "2XL"
+        },
+        "available": true
+      },
+      "White||3XL": {
+        "sku": "SCT-035-WHITE-3XL",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "color": "White",
+          "size": "3XL"
+        },
+        "available": true
+      }
+    },
+    "variants": [
+      {
+        "sku": "SCT-035-WHITE-S",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "color": "White",
+          "size": "S"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-035-WHITE-M",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "color": "White",
+          "size": "M"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-035-WHITE-L",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "color": "White",
+          "size": "L"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-035-WHITE-XL",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "color": "White",
+          "size": "XL"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-035-WHITE-2XL",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "color": "White",
+          "size": "2XL"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-035-WHITE-3XL",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "color": "White",
+          "size": "3XL"
+        },
+        "available": true
+      }
+    ]
+  },
+  "SCT-036": {
+    "product_id": "SCT-036",
+    "name": "S. CRISTOFORO – FEDE E FORZA VINTAGE WASH SWEATSUIT",
+    "price": 99.99,
+    "price_cents": 9999,
+    "option_names": [
+      "color",
+      "size"
+    ],
+    "option_values": {
+      "color": [
+        "White"
+      ],
+      "size": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ]
+    },
+    "variant_index": {
+      "White||S": {
+        "sku": "SCT-036-WHITE-S",
+        "price": 99.99,
+        "price_cents": 9999,
+        "options": {
+          "color": "White",
+          "size": "S"
+        },
+        "available": true
+      },
+      "White||M": {
+        "sku": "SCT-036-WHITE-M",
+        "price": 99.99,
+        "price_cents": 9999,
+        "options": {
+          "color": "White",
+          "size": "M"
+        },
+        "available": true
+      },
+      "White||L": {
+        "sku": "SCT-036-WHITE-L",
+        "price": 99.99,
+        "price_cents": 9999,
+        "options": {
+          "color": "White",
+          "size": "L"
+        },
+        "available": true
+      },
+      "White||XL": {
+        "sku": "SCT-036-WHITE-XL",
+        "price": 99.99,
+        "price_cents": 9999,
+        "options": {
+          "color": "White",
+          "size": "XL"
+        },
+        "available": true
+      },
+      "White||2XL": {
+        "sku": "SCT-036-WHITE-2XL",
+        "price": 99.99,
+        "price_cents": 9999,
+        "options": {
+          "color": "White",
+          "size": "2XL"
+        },
+        "available": true
+      },
+      "White||3XL": {
+        "sku": "SCT-036-WHITE-3XL",
+        "price": 99.99,
+        "price_cents": 9999,
+        "options": {
+          "color": "White",
+          "size": "3XL"
+        },
+        "available": true
+      }
+    },
+    "variants": [
+      {
+        "sku": "SCT-036-WHITE-S",
+        "price": 99.99,
+        "price_cents": 9999,
+        "options": {
+          "color": "White",
+          "size": "S"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-036-WHITE-M",
+        "price": 99.99,
+        "price_cents": 9999,
+        "options": {
+          "color": "White",
+          "size": "M"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-036-WHITE-L",
+        "price": 99.99,
+        "price_cents": 9999,
+        "options": {
+          "color": "White",
+          "size": "L"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-036-WHITE-XL",
+        "price": 99.99,
+        "price_cents": 9999,
+        "options": {
+          "color": "White",
+          "size": "XL"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-036-WHITE-2XL",
+        "price": 99.99,
+        "price_cents": 9999,
+        "options": {
+          "color": "White",
+          "size": "2XL"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-036-WHITE-3XL",
+        "price": 99.99,
+        "price_cents": 9999,
+        "options": {
+          "color": "White",
+          "size": "3XL"
+        },
+        "available": true
+      }
+    ]
   }
 }

@@ -49,14 +49,6 @@ policies:
     enabled: true
     
 collections:
-  - handle: shirts
-    title: "Shirts"
-    description: "Everyday tees and apparel."
-
-  - handle: hoodies
-    title: "Hoodies"
-    description: "Everyday hoodies and apparel."
-    
   - handle: mens
     title: "Mens"
     description: "Everyday hoodies and apparel."
@@ -65,9 +57,25 @@ collections:
     title: "Womens"
     description: "Everyday hoodies and apparel."
     
+  - handle: shirts
+    title: "Shirts"
+    description: "Everyday tees and apparel."
+    
+  - handle: pants
+    title: "Pants"
+    description: "Everyday tees and apparel."
+
+  - handle: hoodies
+    title: "Hoodies"
+    description: "Everyday hoodies and apparel."
+    
   - handle: outerwear
     title: "Outerwear"
     description: "Everyday hoodies and apparel."
+    
+  - handle: matching-sets
+    title: "Matching Sets"
+    description: "Everyday tees and apparel."
 
     
   - handle: signature-collection
