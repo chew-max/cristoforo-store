@@ -47,7 +47,7 @@ description: Learn more about our brand, products, and what inspires what we mak
         </h2>
 
         <p>
-          House of Cristoforo was born from something deeply personal &mdash; the name of its founder, Christopher. Derived from the Greek meaning &ldquo;Bearer of Christ,&rdquo; the name represents more than an identity. It reflects his faith in God, the moral convictions by which he strives to live, and the belief that every life carries a greater purpose.
+          House of Cristoforo was born from something deeply personal &mdash; the name of its founder, Christopher. Derived from the Greek meaning &ldquo;Bearer of Christ&rdquo; and inspired by the enduring legend of Saint Christopher, who carried Christ across a river, the name represents more than an identity. It embodies the virtues of faith, strength, service, and perseverance. It reflects the founder&rsquo;s faith in God, the moral convictions by which he strives to live, and the belief that every life carries a greater purpose.
         </p>
 
         <p>
