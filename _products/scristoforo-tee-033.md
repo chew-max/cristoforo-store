@@ -6,7 +6,7 @@ slug: scristoforo-tee-033
 
 product_id: "SCT-033"
 
-featured: false
+featured: true
 badge: "MATCHING SET"
 
 collections:
