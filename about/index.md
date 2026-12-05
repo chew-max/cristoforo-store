@@ -21,8 +21,7 @@ description: Learn more about our brand, products, and what inspires what we mak
       </h1>
 
       <p class="about-hero__intro">
-        Rooted in faith. Driven by purpose. Created for those
-        who carry their convictions into everything they do.
+        S. Cristoforo is a contemporary fashion house where classical artistry, sacred heritage and modern streetwear converge. Rooted in symbolism and driven by purpose, each collection explores the relationship between identity, strength and human expression.
       </p>
 
     </div>
@@ -47,7 +46,7 @@ description: Learn more about our brand, products, and what inspires what we mak
         </h2>
 
         <p>
-          House of Cristoforo was born from something deeply personal &mdash; the name of its founder, Christopher. Derived from the Greek meaning &ldquo;Bearer of Christ&rdquo; and inspired by the enduring legend of Saint Christopher, who carried Christ across a river, the name represents more than an identity. It embodies the virtues of faith, strength, service, and perseverance. It reflects the founder&rsquo;s faith in God, the moral convictions by which he strives to live, and the belief that every life carries a greater purpose.
+          House of Cristoforo was born from something deeply personal &mdash; the name of its founder, Christopher. Derived from the Greek meaning &ldquo;Bearer of Christ&rdquo; and inspired by the enduring legend of Saint Christopher, who carried Christ across a river, the name represents more than an identity. It embodies the virtues of faith, strength, service, and perseverance. It reflects the founder&rsquo;s faith, the moral convictions by which he strives to live, and the belief that every life carries a greater purpose.
         </p>
 
         <p>
