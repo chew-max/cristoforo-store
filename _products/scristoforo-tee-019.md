@@ -19,19 +19,12 @@ image: /assets/images/products/scristoforo-tee-019/image1.png
 images:
   - /assets/images/products/scristoforo-tee-019/image1.png
   - /assets/images/products/scristoforo-tee-019/image2.png
-  - /assets/images/products/scristoforo-tee-019/image4.png
-  - /assets/images/products/scristoforo-tee-019/image6.png
-  - /assets/images/products/scristoforo-tee-019/image14.png
   - /assets/images/products/scristoforo-tee-019/image3.png
   - /assets/images/products/scristoforo-tee-019/image5.png
-  - /assets/images/products/scristoforo-tee-019/image15.png
   - /assets/images/products/scristoforo-tee-019/image7.png
   - /assets/images/products/scristoforo-tee-019/image8.png
   - /assets/images/products/scristoforo-tee-019/image9.png
-  - /assets/images/products/scristoforo-tee-019/image10.jpg
-  - /assets/images/products/scristoforo-tee-019/image11.jpg
-  - /assets/images/products/scristoforo-tee-019/image12.jpg
-  - /assets/images/products/scristoforo-tee-019/image13.jpg
+
 
 short_description: |
   Regal Elegance. Unwavering Purpose. The S. Cristoforo Regal Blue

@@ -25,6 +25,7 @@ images:
   - /assets/images/products/scristoforo-tee-027/image8.png
   - /assets/images/products/scristoforo-tee-027/image7.png
   - /assets/images/products/scristoforo-tee-027/image9.png
+  - /assets/images/products/scristoforo-tee-027/image5.png
 
 short_description: |
   Chosen by Faith. Called for a Purpose. A heavyweight boxy tee featuring a dramatic, modern interpretation of David and Goliath, bold CHOSEN typography, and signature S. Cristoforo laurel monogram branding. A powerful expression of divine purpose, spiritual courage, and the strength to overcome impossible odds.

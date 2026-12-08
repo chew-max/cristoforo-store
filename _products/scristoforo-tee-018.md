@@ -20,13 +20,12 @@ images:
   - /assets/images/products/scristoforo-tee-018/image1.png
   - /assets/images/products/scristoforo-tee-018/image2.png
   - /assets/images/products/scristoforo-tee-018/image4.png
-  - /assets/images/products/scristoforo-tee-018/image3.png
-  - /assets/images/products/scristoforo-tee-018/image8.png
-  - /assets/images/products/scristoforo-tee-018/image16.png
+  - /assets/images/products/scristoforo-tee-018/image5.png
   - /assets/images/products/scristoforo-tee-018/image9.png
   - /assets/images/products/scristoforo-tee-018/image10.png
   - /assets/images/products/scristoforo-tee-018/image11.png
 
+  
 short_description: |
   Clothed in Grace. Defined by Faith. A heavyweight boxy tee featuring a captivating Renaissance-inspired portrait of a regal red-haired woman adorned in an ornate, gold-accented cloak. A timeless expression of elegance, spiritual dignity, and inner strength.
 

@@ -19,13 +19,11 @@ image: /assets/images/products/scristoforo-tee-021/image16.png
 
 images:
   - /assets/images/products/scristoforo-tee-021/image16.png
-  - /assets/images/products/scristoforo-tee-021/image1.png
-  - /assets/images/products/scristoforo-tee-021/image3.png
   - /assets/images/products/scristoforo-tee-021/image6.png
-  - /assets/images/products/scristoforo-tee-021/image14.png
-  - /assets/images/products/scristoforo-tee-021/image2.png
   - /assets/images/products/scristoforo-tee-021/image4.png
-  - /assets/images/products/scristoforo-tee-021/image15.png
+  - /assets/images/products/scristoforo-tee-021/image3.png
+  - /assets/images/products/scristoforo-tee-021/image2.png
+  - /assets/images/products/scristoforo-tee-021/image1.png
   - /assets/images/products/scristoforo-tee-021/image7.png
   - /assets/images/products/scristoforo-tee-021/image8.png
   - /assets/images/products/scristoforo-tee-021/image9.png

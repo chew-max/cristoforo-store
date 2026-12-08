@@ -20,12 +20,11 @@ images:
   - /assets/images/products/scristoforo-tee-015/image2.png
   - /assets/images/products/scristoforo-tee-015/image1.png
   - /assets/images/products/scristoforo-tee-015/image3.png
-  - /assets/images/products/scristoforo-tee-015/image4.png
   - /assets/images/products/scristoforo-tee-015/image5.png
-  - /assets/images/products/scristoforo-tee-015/image6.png
   - /assets/images/products/scristoforo-tee-015/image7.png
   - /assets/images/products/scristoforo-tee-015/image8.png
   - /assets/images/products/scristoforo-tee-015/image9.png
+
 
 short_description: |
   Strength Through Love. Devotion Through Faith. A heavyweightboxy tee featuring Renaissance-inspired artwork of an armored knight kneeling before a crowned woman, offering a crimson rose. A timeless expression of humility, loyalty, love, and spiritual conviction.

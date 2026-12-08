@@ -19,13 +19,19 @@ image: /assets/images/products/scristoforo-tee-017/image1.png
 
 images:
   - /assets/images/products/scristoforo-tee-017/image1.png
+  - /assets/images/products/scristoforo-tee-017/image12.png
   - /assets/images/products/scristoforo-tee-017/image2.png
   - /assets/images/products/scristoforo-tee-017/image3.png
   - /assets/images/products/scristoforo-tee-017/image4.png
-  - /assets/images/products/scristoforo-tee-017/image12.png
+  - /assets/images/products/scristoforo-tee-017/image13.png
+  - /assets/images/products/scristoforo-tee-017/image14.png  
   - /assets/images/products/scristoforo-tee-017/image5.png
-  - /assets/images/products/scristoforo-tee-017/image5.png
+  - /assets/images/products/scristoforo-tee-017/image6.png
   - /assets/images/products/scristoforo-tee-017/image7.png
+  - /assets/images/products/scristoforo-tee-017/image8.jpg
+  - /assets/images/products/scristoforo-tee-017/image9.jpg
+  - /assets/images/products/scristoforo-tee-017/image10.jpg
+  - /assets/images/products/scristoforo-tee-017/image11.jpg
 
 short_description: |
   Armored in Faith. Unshaken in Purpose. A heavyweight boxy tee featuring a crimson-cloaked, winged warrior adorned in medieval armor. A striking fusion of sacred symbolism, spiritual resilience, and contemporary luxury streetwear.

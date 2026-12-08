@@ -14,25 +14,17 @@ collections:
   - mens
   - signature-collection
 
-image: /assets/images/products/scristoforo-tee-020/image6.png
+image: /assets/images/products/scristoforo-tee-020/image2.png
 
 images:
-  - /assets/images/products/scristoforo-tee-020/image6.png
+  - /assets/images/products/scristoforo-tee-020/image2.png
   - /assets/images/products/scristoforo-tee-020/image1.png
   - /assets/images/products/scristoforo-tee-020/image3.png
   - /assets/images/products/scristoforo-tee-020/image5.png
-  - /assets/images/products/scristoforo-tee-020/image14.png
-  - /assets/images/products/scristoforo-tee-020/image2.png
-  - /assets/images/products/scristoforo-tee-020/image4.png
-  - /assets/images/products/scristoforo-tee-020/image15.png
   - /assets/images/products/scristoforo-tee-020/image7.png
   - /assets/images/products/scristoforo-tee-020/image8.png
   - /assets/images/products/scristoforo-tee-020/image9.png
-  - /assets/images/products/scristoforo-tee-020/image10.jpg
-  - /assets/images/products/scristoforo-tee-020/image11.jpg
-  - /assets/images/products/scristoforo-tee-020/image12.jpg
-  - /assets/images/products/scristoforo-tee-020/image13.jpg
-
+  
 short_description: |
   Timeless Elegance. Unwavering Faith. A heavyweight boxy tee featuring a captivating Baroque-inspired portrait of a regal woman adorned in an intricately embellished ivory and gold gown. A refined expression of feminine strength, spiritual dignity, and purposeful living.
 

@@ -24,6 +24,7 @@ images:
   - /assets/images/products/scristoforo-tee-026/image8.jpg
   - /assets/images/products/scristoforo-tee-026/image7.jpg
   - /assets/images/products/scristoforo-tee-026/image9.jpg
+  - /assets/images/products/scristoforo-tee-026/image5.png
 
 
 short_description: |

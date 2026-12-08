@@ -14,18 +14,18 @@ collections:
   - mens
   - carry-your-purpose
 
-image: /assets/images/products/scristoforo-tee-016/image2.png
+image: /assets/images/products/scristoforo-tee-016/image1.png
 
 images:
-  - /assets/images/products/scristoforo-tee-016/image2.png
   - /assets/images/products/scristoforo-tee-016/image1.png
+  - /assets/images/products/scristoforo-tee-016/image2.png
   - /assets/images/products/scristoforo-tee-016/image3.png
   - /assets/images/products/scristoforo-tee-016/image4.png
   - /assets/images/products/scristoforo-tee-016/image5.png
-  - /assets/images/products/scristoforo-tee-016/image6.png
   - /assets/images/products/scristoforo-tee-016/image7.png
   - /assets/images/products/scristoforo-tee-016/image8.png
   - /assets/images/products/scristoforo-tee-016/image9.png
+
 
 short_description: |
   Strength Through Love. Devotion Through Faith. A heavyweight boxy tee featuring Renaissance-inspired artwork of an armored knight kneeling before a crowned woman, offering a crimson rose. A timeless expression of humility, loyalty, love, and spiritual conviction.
