@@ -7,11 +7,10 @@ slug: scristoforo-tee-017
 product_id: "SCT-017"
 
 featured: false
-badge: "BEST SELLER"
+
 
 collections:
   - shirts
-  - best-sellers
   - mens
   - signature-collection
 
