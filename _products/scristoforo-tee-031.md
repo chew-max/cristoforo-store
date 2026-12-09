@@ -11,7 +11,6 @@ badge: "1/2 SET"
 
 collections:
   - shirts
-  - best-sellers
   - signature-collection
   - mens
   - outerwear

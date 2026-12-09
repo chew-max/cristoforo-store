@@ -7,11 +7,9 @@ slug: scristoforo-tee-029
 product_id: "SCT-029"
 
 featured: false
-badge: "Best Seller"
 
 collections:
   - shirts
-  - best-sellers
   - mens
   - signature-collection
 

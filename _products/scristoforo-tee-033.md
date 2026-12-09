@@ -11,7 +11,6 @@ badge: "MATCHING SET"
 
 collections:
   - shirts
-  - best-sellers
   - signature-collection
   - mens
   - matching-sets

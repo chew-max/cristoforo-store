@@ -7,11 +7,9 @@ slug: scristoforo-tee-030
 product_id: "SCT-030"
 
 featured: false
-badge: "Best Seller"
 
 collections:
   - shirts
-  - best-sellers
 
 image: /assets/images/products/scristoforo-tee-030/image8.webp
 
