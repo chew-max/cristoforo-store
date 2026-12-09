@@ -6,8 +6,8 @@ slug: scristoforo-tee-038
 
 product_id: "SCT-038"
 
-featured: false
-badge: "BEST SELLERS"
+featured: true
+badge: "FEATURED"
 
 
 collections:
