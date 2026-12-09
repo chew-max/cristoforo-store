@@ -13,7 +13,6 @@ collections:
   - outerwear
   - best-sellers
   - fede-e-forza
-  - carry-your-purpose
   - mens
   - hoodies
 
