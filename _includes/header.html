@@ -38,8 +38,8 @@
 <li class="nav-dropdown">
 <div class="nav-dropdown__heading"><a href="{{ item.url | relative_url }}">{{ item.title }}</a><button class="nav-dropdown__toggle" type="button" aria-expanded="false" aria-label="Toggle Shop menu"><span aria-hidden="true">&#8964;</span></button></div>
 <ul class="nav-dropdown__menu">
-<li><a href="{{ "/shop/" | relative_url }}">All Products</a></li>
-{% assign featured_collections = site.data.store.collections | where: "navigation_group", "featured" %}
+<li><a href="{{ "/shop/" | relative_url }}">Best Sellers</a></li>
+{% assign featured_collections = site.data.store.collections | where: "navigation_group", "featured" | where_exp: 'collection', 'collection.handle != "best-sellers"' %}
 {% if featured_collections.size > 0 %}
 <li class="nav-subdropdown"><div class="nav-subdropdown__heading"><span>Collections</span><button class="nav-subdropdown__toggle" type="button" aria-expanded="false" aria-label="Toggle featured collections"><span aria-hidden="true">&#8250;</span></button></div><ul class="nav-subdropdown__menu">
 {% for collection in featured_collections %}

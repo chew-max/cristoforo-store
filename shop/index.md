@@ -13,21 +13,23 @@ title: Shop
         Shop
       </p>
 
-      <h1>All Products</h1>
+      {% assign best_sellers = site.data.store.collections | where: 'handle', 'best-sellers' | first %}
+      <h1>{{ best_sellers.title }}</h1>
 
       <p>
-        Browse the complete collection.
+        {{ best_sellers.description }}
       </p>
 
     </header>
 
 
-    {% include shop-collections.html active="all" %}
+    {% include shop-collections.html active="best-sellers" %}
 
 
     <div class="product-grid">
 
-      {% for product in site.products %}
+      {% assign best_seller_products = site.products | where_exp: 'product', 'product.collections contains best_sellers.handle' %}
+      {% for product in best_seller_products %}
 
         {% include product-card.html product=product %}
 

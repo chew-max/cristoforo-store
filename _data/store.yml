@@ -78,6 +78,10 @@ collections:
     title: "Matching Sets"
     description: "Everyday tees and apparel."
 
+  - handle: best-sellers
+    title: "Best Sellers"
+    description: "Customer favorites from across the collection."
+    navigation_group: featured
     
   - handle: signature-collection
     card_title: "Signature Collection"
@@ -124,9 +128,6 @@ collections:
     image: "/assets/images/collections/sueno-de-amor.png"
     navigation_group: featured
     
-  - handle: best-sellers
-    title: "Best Sellers"
-    description: "Customer favorites from across the collection."
     
   
 homepage:

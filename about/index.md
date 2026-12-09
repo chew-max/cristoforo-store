@@ -214,7 +214,7 @@ description: Learn more about our brand, products, and what inspires what we mak
       <div class="about-cta__actions">
 
         <a href="{{ '/shop/' | relative_url }}" class="button">
-          Shop All Products
+          Shop Best Sellers
         </a>
 
         <a
