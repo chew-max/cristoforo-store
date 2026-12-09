@@ -7,7 +7,7 @@ slug: scristoforo-tee-037
 
 product_id: "SCT-037"
 
-featured: true
+featured: false
 badge: "FEATURED"
 
 collections:
