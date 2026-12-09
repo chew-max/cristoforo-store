@@ -12,7 +12,6 @@ featured: false
 collections:
   - shirts
   - carry-your-purpose
-  - memento-mori
   - mens
 
 image: /assets/images/products/scristoforo-tee-023/image7.png

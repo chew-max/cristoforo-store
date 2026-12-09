@@ -13,7 +13,7 @@ collections:
   - shirts
   - best-sellers
   - mens
-  - memento-mori
+  - signature-collection
 
 image: /assets/images/products/scristoforo-tee-029/image6.png
 

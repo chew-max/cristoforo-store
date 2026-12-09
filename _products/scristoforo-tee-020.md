@@ -12,7 +12,7 @@ featured: false
 collections:
   - shirts
   - mens
-  - signature-collection
+  - sueno-de-amor
 
 image: /assets/images/products/scristoforo-tee-020/image2.png
 

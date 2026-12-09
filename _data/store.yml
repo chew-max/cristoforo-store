@@ -68,6 +68,7 @@ collections:
   - handle: hoodies
     title: "Hoodies"
     description: "Everyday hoodies and apparel."
+
     
   - handle: outerwear
     title: "Outerwear"
@@ -108,6 +109,19 @@ collections:
     title: "Memento Mori — Live with Purpose"
     description: "Remember that life is temporary. Make it meaningful. The Memento Mori Collection explores the relationship between mortality, faith, and legacy through Gothic imagery, intricate artwork, and distressed streetwear aesthetics. Inspired by the timeless reminder that our days are numbered, each design challenges us to live intentionally, embrace what matters, and leave behind something greater than ourselves."
     image: "/assets/images/collections/mementomori.png"
+    navigation_group: featured
+    
+  - handle: sueno-de-amor
+    card_title: "Sueño de Amor"
+    card_image: "/assets/images/collections/sueno-de-amor-card.webp"
+    title: "Sueño de Amor — Dream of Love"
+    description: >
+      For the wild-hearted and the lovers of love.
+      A celebration of passion, romance, rebellion,
+      and devotion. Where strength meets vulnerability
+      and love becomes a source of purpose.
+      Love fiercely. Dream endlessly. Carry your purpose.
+    image: "/assets/images/collections/sueno-de-amor.png"
     navigation_group: featured
     
   - handle: best-sellers

@@ -12,7 +12,7 @@ featured: false
 collections:
   - shirts
   - mens
-  - carry-your-purpose
+  - sueno-de-amor
 
 image: /assets/images/products/scristoforo-tee-015/image2.png
 

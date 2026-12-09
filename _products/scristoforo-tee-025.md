@@ -1,7 +1,7 @@
 ---
 layout: product
 
-title: "S. CRISTOFORO — GOTHIC TRIBAL MEMENTO MORI DISTRESSED TEE"
+title: "S. CRISTOFORO — GOTHIC TRIBAL SUENO DE AMOR DISTRESSED TEE"
 slug: scristoforo-tee-025
 
 product_id: "SCT-025"
@@ -12,7 +12,7 @@ badge: "FEATURED"
 collections:
   - shirts
   - best-sellers
-  - memento-mori
+  - sueno-de-amor
   - mens
 
 image: /assets/images/products/scristoforo-tee-025/image3.png
@@ -27,50 +27,32 @@ images:
   - /assets/images/products/scristoforo-tee-025/image7.jpg
   - /assets/images/products/scristoforo-tee-025/image8.jpg
 
-short_description: |
-  Faith Beyond Fear. Purpose Beyond Mortality. A heavyweight garment-dyed washed black distressed tee featuring an intricate Gothic portrait, tribal-inspired markings, skull imagery, and sacred cathedral architecture. A bold fusion of spiritual symbolism, dark romantic artistry, and contemporary luxury streetwear.
+short_description: >
+  Romance meets rebellion. Featuring a captivating gothic portrait,
+  crimson roses, intricate architectural details, and antique gold
+  S. Cristoforo lettering, this distressed tee embodies the untamed
+  spirit of the Sueño de Amor collection.
 
-description: |
-  **Mortality Is Certain. Purpose Is Eternal.**
+description: >
+  For the wild-hearted and the lovers of love. The S. Cristoforo
+  Gothic Tribal Sueño de Amor Distressed Tee explores the delicate
+  balance between beauty, vulnerability, passion, and strength.
 
-  Life is temporary, but the faith we carry and the purpose we fulfill define the legacy we leave behind.
+  A striking feminine portrait adorned with crimson markings,
+  deep red roses, and medieval architecture creates an expressive
+  composition rich in symbolism. Antique gold detailing, intricate
+  ornamental elements, and the signature S. Cristoforo cross unite
+  sacred heritage with contemporary artistic rebellion.
 
-  The S. Cristoforo Gothic Tribal Memento Mori Distressed Tee explores the powerful relationship between mortality, spiritual conviction, and human resilience through an intricate composition of Gothic artistry and sacred symbolism.
+  The washed charcoal finish, distressed detailing, and frayed hem
+  complement the artwork's raw emotional character, creating a
+  statement piece that feels both timeless and unconventional.
 
-  Across the back, a striking feminine portrait adorned with tribal-inspired markings emerges from an elaborate arrangement of Gothic cathedrals, ornamental crosses, skulls, and weathered architectural details. Rich antique-gold tones, muted teal accents, and dramatic shadows create a visually captivating composition inspired by dark romanticism and classical European sacred art.
+  Part of the Sueño de Amor collection, this piece celebrates those
+  who love fearlessly, embrace imperfection, and find beauty within
+  life's contradictions.
 
-  The skull imagery reflects the timeless concept of Memento Mori — Remember That You Must Die — serving as a reminder of life's impermanence and the importance of living with intention. The surrounding cathedral architecture and sacred crosses represent enduring faith, spiritual refuge, and the pursuit of something greater than ourselves.
-
-  Signature antique-gold S. Cristoforo Gothic lettering and the inscription Carry Your Purpose complete the back artwork, while subtle left-sleeve branding adds a refined finishing touch.
-
-  Crafted from heavyweight garment-dyed fabric, this washed black tee features a relaxed silhouette, intentional distressing, and a raw, frayed hem that reinforces its rebellious vintage character.
-
-  Designed for those who embrace individuality, appreciate meaningful artistry, and refuse to let fear define their journey.
-
-  ### Design Highlights
-
-  - Intricate Gothic feminine portrait
-  - Tribal-inspired facial markings
-  - Memento Mori skull symbolism
-  - Gothic cathedral and sacred cross imagery
-  - Antique-gold and muted teal artistic detailing
-  - Signature S. Cristoforo Gothic lettering
-  - Carry Your Purpose inscription
-  - Minimalist front design
-  - Signature left-sleeve branding
-  - Heavyweight fabric
-  - Garment-dyed washed black finish
-  - Intentional distressing and frayed bottom hem
-  - Relaxed streetwear silhouette
-  - Custom inside neck branding
-  - Unisex design
-  - Available in sizes S–2XL
-
-  **Fear Less. Believe More. Live With Purpose.**
-
-  *Fede · Forza · Proposito.*
-
-  *Carry Your Purpose.*
+  Dream deeply. Love fiercely. Carry your purpose.
 
 seo_description: >
   S. Cristoforo Gothic Tribal Memento Mori Distressed Tee
