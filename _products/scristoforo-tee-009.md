@@ -10,7 +10,7 @@ featured: false
 
 
 collections:
-  - shirts
+  - outerwear
   - jackets
   - mens
   - signature-collection

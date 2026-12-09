@@ -10,7 +10,7 @@ featured: false
 badge: "1/2 SET"
 
 collections:
-  - shirts
+  - outerwear
   - signature-collection
   - mens
   - pants

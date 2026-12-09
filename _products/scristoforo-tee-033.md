@@ -10,7 +10,7 @@ featured: false
 badge: "MATCHING SET"
 
 collections:
-  - shirts
+  - outerwear
   - signature-collection
   - mens
   - matching-sets

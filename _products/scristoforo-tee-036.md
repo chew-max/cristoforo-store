@@ -10,7 +10,7 @@ featured: false
 badge: "MATCHING SET"
 
 collections:
-  - shirts
+  - outerwear
   - fede-e-forza
   - mens
   - matching-sets

@@ -10,7 +10,7 @@ featured: false
 
 
 collections:
-  - shirts
+  - outerwear
   - best-sellers
   - fede-e-forza
   - carry-your-purpose

@@ -10,7 +10,7 @@ featured: false
 badge: "1/2 SET"
 
 collections:
-  - shirts
+  - outerwear
   - fede-e-forza
   - mens
   - hoodies

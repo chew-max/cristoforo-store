@@ -10,7 +10,7 @@ featured: false
 badge: "BEST SELLER"
 
 collections:
-  - shirts
+  - outerwear
   - best-sellers
   - hoodies
   - mens

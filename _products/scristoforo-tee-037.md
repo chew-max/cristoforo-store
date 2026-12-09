@@ -11,7 +11,7 @@ featured: false
 badge: "FEATURED"
 
 collections:
-  - shirts
+  - outerwear
   - carry-your-purpose
   - hoodies
   - mens
