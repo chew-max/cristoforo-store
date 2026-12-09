@@ -6,8 +6,8 @@ slug: scristoforo-tee-043
 
 product_id: "SCT-043"
 
-featured: false
-badge: BEST SELLER
+featured: true
+badge: "FEATURED"
 
 
 collections:
