@@ -14,16 +14,16 @@ collections:
   - mens
   - sueno-de-amor
 
-image: /assets/images/products/scristoforo-tee-015/image2.png
+image: /assets/images/products/scristoforo-tee-015/image2.webp
 
 images:
-  - /assets/images/products/scristoforo-tee-015/image2.png
-  - /assets/images/products/scristoforo-tee-015/image1.png
-  - /assets/images/products/scristoforo-tee-015/image3.png
-  - /assets/images/products/scristoforo-tee-015/image5.png
-  - /assets/images/products/scristoforo-tee-015/image7.png
-  - /assets/images/products/scristoforo-tee-015/image8.png
-  - /assets/images/products/scristoforo-tee-015/image9.png
+  - /assets/images/products/scristoforo-tee-015/image2.webp
+  - /assets/images/products/scristoforo-tee-015/image1.webp
+  - /assets/images/products/scristoforo-tee-015/image3.webp
+  - /assets/images/products/scristoforo-tee-015/image5.webp
+  - /assets/images/products/shared/abe31474a0ca2ff20ba16521538c785d3969c9611fa5fb2ba02f2f8f24f98d6f.webp
+  - /assets/images/products/shared/81597077831251d8567b51cbe9f0b0150153ebf371d693af3266a80d12d8e039.webp
+  - /assets/images/products/shared/ebe289a0e917b0727f3394ee765fd2cc6ad04abf792256fb4cc1013a08f16e95.webp
 
 
 short_description: |

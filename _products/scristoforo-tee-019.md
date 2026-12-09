@@ -14,16 +14,16 @@ collections:
   - mens
   - sueno-de-amor
 
-image: /assets/images/products/scristoforo-tee-019/image1.png
+image: /assets/images/products/scristoforo-tee-019/image1.webp
 
 images:
-  - /assets/images/products/scristoforo-tee-019/image1.png
-  - /assets/images/products/scristoforo-tee-019/image2.png
-  - /assets/images/products/scristoforo-tee-019/image3.png
-  - /assets/images/products/scristoforo-tee-019/image5.png
-  - /assets/images/products/scristoforo-tee-019/image7.png
-  - /assets/images/products/scristoforo-tee-019/image8.png
-  - /assets/images/products/scristoforo-tee-019/image9.png
+  - /assets/images/products/scristoforo-tee-019/image1.webp
+  - /assets/images/products/shared/a15b968b518d4ced49d58663339ac7f30419aac049415c5bfc51ad68c9eb61d1.webp
+  - /assets/images/products/shared/a7ae806e5de36d83b6220ef00575b8ceba412e9f58eb6b660eb330b44d674e2e.webp
+  - /assets/images/products/shared/409ed91919dea2d58f987213bee867c8d1e21046bd9bb761f33aaa63cfa22d09.webp
+  - /assets/images/products/shared/abe31474a0ca2ff20ba16521538c785d3969c9611fa5fb2ba02f2f8f24f98d6f.webp
+  - /assets/images/products/shared/81597077831251d8567b51cbe9f0b0150153ebf371d693af3266a80d12d8e039.webp
+  - /assets/images/products/shared/ebe289a0e917b0727f3394ee765fd2cc6ad04abf792256fb4cc1013a08f16e95.webp
 
 
 short_description: |

@@ -17,19 +17,19 @@ collections:
   - signature-collection
   - carry-your-purpose
 
-image: /assets/images/products/scristoforo-tee-011/image1.png
+image: /assets/images/products/scristoforo-tee-011/image1.webp
 
 images:
-  - /assets/images/products/scristoforo-tee-011/image1.png
-  - /assets/images/products/scristoforo-tee-011/image2.png
-  - /assets/images/products/scristoforo-tee-011/image8.png
-  - /assets/images/products/scristoforo-tee-011/image6.png
-  - /assets/images/products/scristoforo-tee-011/image3.png
-  - /assets/images/products/scristoforo-tee-011/image7.png
-  - /assets/images/products/scristoforo-tee-011/image4.png
-  - /assets/images/products/scristoforo-tee-011/image10.png
-  - /assets/images/products/scristoforo-tee-011/image5.png
-  - /assets/images/products/scristoforo-tee-011/image9.png
+  - /assets/images/products/scristoforo-tee-011/image1.webp
+  - /assets/images/products/scristoforo-tee-011/image2.webp
+  - /assets/images/products/scristoforo-tee-011/image8.webp
+  - /assets/images/products/scristoforo-tee-011/image6.webp
+  - /assets/images/products/scristoforo-tee-011/image3.webp
+  - /assets/images/products/scristoforo-tee-011/image7.webp
+  - /assets/images/products/scristoforo-tee-011/image4.webp
+  - /assets/images/products/scristoforo-tee-011/image10.webp
+  - /assets/images/products/scristoforo-tee-011/image5.webp
+  - /assets/images/products/scristoforo-tee-011/image9.webp
 
 short_description: |
   Faith Without Borders. Purpose Without Limits. A super heavyweight 400 GSM sun-faded hoodie featuring sepia-toned artwork of a young figure wearing an ornate feathered headdress and holding a sacred globe. A timeless expression of humanity, spiritual identity, and divine purpose.

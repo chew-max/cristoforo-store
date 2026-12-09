@@ -16,17 +16,17 @@ collections:
   - fede-e-forza
   - carry-your-purpose
 
-image: /assets/images/products/scristoforo-tee-007/image1.png
+image: /assets/images/products/scristoforo-tee-007/image1.webp
 
 images:
-  - /assets/images/products/scristoforo-tee-007/image1.png
-  - /assets/images/products/scristoforo-tee-007/image4.png
-  - /assets/images/products/scristoforo-tee-007/image2.png
-  - /assets/images/products/scristoforo-tee-007/image3.png
-  - /assets/images/products/scristoforo-tee-007/image5.jpg
-  - /assets/images/products/scristoforo-tee-007/image6.jpg
-  - /assets/images/products/scristoforo-tee-007/image7.jpg
-  - /assets/images/products/scristoforo-tee-007/image8.jpg
+  - /assets/images/products/scristoforo-tee-007/image1.webp
+  - /assets/images/products/scristoforo-tee-007/image4.webp
+  - /assets/images/products/scristoforo-tee-007/image2.webp
+  - /assets/images/products/scristoforo-tee-007/image3.webp
+  - /assets/images/products/shared/0691d11501d968667cd34ad7d345172505f1d1d1c5cb8423ef1d4c22810269e5.webp
+  - /assets/images/products/shared/e37954edb906422f329caa88c3a0c3a7ba29226867a36bdc64591bba59340f89.webp
+  - /assets/images/products/shared/e8911bca133166f5b5a9f4c1722c036adf0fa46bced67cac9fa351fd7411be85.webp
+  - /assets/images/products/shared/56ee5e8721167c85232a22dd5806a6c640c960b2ce7a6c2e58b1585002534277.webp
 
 short_description: |
   Clothed in Faith. Armored in Strength. A heavyweight washed black distressed tee featuring a winged crimson armored warrior, signature S. Cristoforo Gothic lettering, and sacred cross detailing. A bold expression of spiritual resilience, conviction, and divine purpose.

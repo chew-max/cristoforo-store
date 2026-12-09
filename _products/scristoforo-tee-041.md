@@ -15,17 +15,17 @@ collections:
   - carry-your-purpose
 
 
-image: /assets/images/products/scristoforo-tee-041/image4.png
+image: /assets/images/products/scristoforo-tee-041/image4.webp
 
 images:
-  - /assets/images/products/scristoforo-tee-041/image4.png
-  - /assets/images/products/scristoforo-tee-041/image1.png
-  - /assets/images/products/scristoforo-tee-041/image2.png
-  - /assets/images/products/scristoforo-tee-041/image3.png
-  - /assets/images/products/scristoforo-tee-041/image5.jpg
-  - /assets/images/products/scristoforo-tee-041/image6.jpg
-  - /assets/images/products/scristoforo-tee-041/image7.jpg
-  - /assets/images/products/scristoforo-tee-041/image8.jpg
+  - /assets/images/products/scristoforo-tee-041/image4.webp
+  - /assets/images/products/scristoforo-tee-041/image1.webp
+  - /assets/images/products/scristoforo-tee-041/image2.webp
+  - /assets/images/products/scristoforo-tee-041/image3.webp
+  - /assets/images/products/shared/c0b1de44915cb9a765d8fa9b7496250d802329cbcc00d01a0e8d22b84a57bda3.webp
+  - /assets/images/products/shared/4bf9a29f74b2b819b78ed328d90f077d3761000bf1e196cf4b61858615682ce3.webp
+  - /assets/images/products/shared/dda45e31cf0dae310ea09c5b1bd355d620fb59b63b2cae3323fde58d55e34b9c.webp
+  - /assets/images/products/shared/ee2e79e400d2dcd299e8a449cf9a71512adcc55d584726ec5883756711579367.webp
 
 short_description: >
   A vintage-washed obsidian-black tee featuring a striking,

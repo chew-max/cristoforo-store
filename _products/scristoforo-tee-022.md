@@ -14,18 +14,18 @@ collections:
   - memento-mori
   - mens
 
-image: /assets/images/products/scristoforo-tee-022/image11.png
+image: /assets/images/products/scristoforo-tee-022/image11.webp
 
 images:
-  - /assets/images/products/scristoforo-tee-022/image11.png
-  - /assets/images/products/scristoforo-tee-022/image8.png
-  - /assets/images/products/scristoforo-tee-022/image10.png
-  - /assets/images/products/scristoforo-tee-022/image6.png
-  - /assets/images/products/scristoforo-tee-022/image1.jpg
-  - /assets/images/products/scristoforo-tee-022/image2.jpg
-  - /assets/images/products/scristoforo-tee-022/image3.jpg
-  - /assets/images/products/scristoforo-tee-022/image4.jpg
-  - /assets/images/products/scristoforo-tee-022/image5.jpg
+  - /assets/images/products/scristoforo-tee-022/image11.webp
+  - /assets/images/products/scristoforo-tee-022/image8.webp
+  - /assets/images/products/shared/5406263437965f9be2b47549cbe0b9e0a3c31d22afa12530c18b678b89a98b6c.webp
+  - /assets/images/products/scristoforo-tee-022/image6.webp
+  - /assets/images/products/shared/5c891ff8a0365815ee14f04b100114156dfcad92b4905fc85b2d5fde7c68ffa0.webp
+  - /assets/images/products/shared/8c0ecc33b1abf02c8d57ced8a645e56902be34cd4ce6a6af0996281259f9ddb7.webp
+  - /assets/images/products/shared/158c94269d4044dde70ea22e7ca0b8d0c62cd61c7079ee9f91ca44473aa99355.webp
+  - /assets/images/products/shared/1b9aa4ddb42b31c2017deaf350910d64f8b15639ba1fee9c2f8d7ccc99d4fea0.webp
+  - /assets/images/products/shared/ccccc49a8febf42fb6d3cfad27852f719aaba6b5268394cfaf427f202175765e.webp
 
 short_description: |
   Guided by Faith. Destined for Purpose. A heavyweight distressed washed oversized tee featuring an antique-gold compass emblem, symbolic laurel wreath, and the Latin inscription Patronus Viatorum — Patron of Travelers. Inspired by Saint Christopher and the journey of faith, resilience, and spiritual direction.

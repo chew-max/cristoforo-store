@@ -16,26 +16,26 @@ collections:
   - matching-sets
 
 
-image: /assets/images/products/scristoforo-tee-036/image3.png
+image: /assets/images/products/scristoforo-tee-036/image3.webp
 
 images:
-  - /assets/images/products/scristoforo-tee-036/image3.png
-  - /assets/images/products/scristoforo-tee-036/image4.png
-  - /assets/images/products/scristoforo-tee-036/image9.png
-  - /assets/images/products/scristoforo-tee-036/image10.png
-  - /assets/images/products/scristoforo-tee-036/image13.png
-  - /assets/images/products/scristoforo-tee-036/image12.png
-  - /assets/images/products/scristoforo-tee-036/image1.png
-  - /assets/images/products/scristoforo-tee-036/image2.png
-  - /assets/images/products/scristoforo-tee-036/image8.png
-  - /assets/images/products/scristoforo-tee-036/image7.png
-  - /assets/images/products/scristoforo-tee-036/image6.png
-  - /assets/images/products/scristoforo-tee-036/image5.png
-  - /assets/images/products/scristoforo-tee-036/image14.png
-  - /assets/images/products/scristoforo-tee-036/image15.png
-  - /assets/images/products/scristoforo-tee-036/image16.png
-  - /assets/images/products/scristoforo-tee-036/image17.png
-  - /assets/images/products/scristoforo-tee-036/image11.png
+  - /assets/images/products/scristoforo-tee-036/image3.webp
+  - /assets/images/products/scristoforo-tee-036/image4.webp
+  - /assets/images/products/shared/c8ff9da7f79d9acfa8c0ea471ab217535dc69a69b8340e98fe71fb1af5955b21.webp
+  - /assets/images/products/shared/963c93443ee04d11fb7643a09b8c2f45fed1368e5661a63a61ff99a94b50b777.webp
+  - /assets/images/products/shared/91fe99218c5fee9526c3ad1d4cdcc7f539448eb758803c581c20b41ae2af8984.webp
+  - /assets/images/products/shared/655d48ab626c729c8d610e45b0c109f4c70a1ebf1622006d958215c2996a687f.webp
+  - /assets/images/products/shared/ae10b437ce5e6579ba84f44dfb5328734001573b910602e4591604a6438f1b45.webp
+  - /assets/images/products/shared/e44d59de342c899405ddbc13e14020eb4657230f1be281a1a3a4ec70d129eec3.webp
+  - /assets/images/products/shared/c59ff87a3eefee6dc72a081550bd45eda5fef2038fc6c6f319baea65b1b53eef.webp
+  - /assets/images/products/shared/d7fbf6e877ccd434d15391cb030bd50decca0c60527e0b1596524a7d1f01cec9.webp
+  - /assets/images/products/shared/8e98b890e763074f1d1ecfc2ad1b4c3cfea47603ad1ce9d3213c9a6a3a83e244.webp
+  - /assets/images/products/shared/3fac5ce93cbade74b4da739b676b060ba6f356535306c498dcfd8f177b224f01.webp
+  - /assets/images/products/shared/196281be26af75c68a7c1b773d142e26817ccdaaef937ece1d5f419fcfdba406.webp
+  - /assets/images/products/shared/509cf4862da96a18ffab335553c342c2325342f736ea9e1a743ff39aa2eff75c.webp
+  - /assets/images/products/scristoforo-tee-036/image16.webp
+  - /assets/images/products/shared/e447d921942c0bd9c3e90260a472dcb6badce625e33ad0d121e0fcd6f1e0c702.webp
+  - /assets/images/products/shared/fe3126952c791ea80e68221758f2a22a0e0769a368592884fc741453d4b0acaa.webp
 
 
 

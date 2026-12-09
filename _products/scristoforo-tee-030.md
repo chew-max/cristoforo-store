@@ -13,17 +13,17 @@ collections:
   - shirts
   - best-sellers
 
-image: /assets/images/products/scristoforo-tee-030/image8.png
+image: /assets/images/products/scristoforo-tee-030/image8.webp
 
 images:
-  - /assets/images/products/scristoforo-tee-030/image8.png
-  - /assets/images/products/scristoforo-tee-030/image7.png
-  - /assets/images/products/scristoforo-tee-030/image1.png
-  - /assets/images/products/scristoforo-tee-030/image2.png
-  - /assets/images/products/scristoforo-tee-030/image3.png
-  - /assets/images/products/scristoforo-tee-030/image4.png
-  - /assets/images/products/scristoforo-tee-030/image5.png
-  - /assets/images/products/scristoforo-tee-030/image6.png
+  - /assets/images/products/scristoforo-tee-030/image8.webp
+  - /assets/images/products/scristoforo-tee-030/image7.webp
+  - /assets/images/products/shared/11efc466229c1ea299c6d259316693a52f1f66fd89b366028cd47311404950c4.webp
+  - /assets/images/products/shared/57e3240738086810462b8f2581bd09a626d68a0c5293f4500c72021f4e175b92.webp
+  - /assets/images/products/scristoforo-tee-030/image3.webp
+  - /assets/images/products/scristoforo-tee-030/image4.webp
+  - /assets/images/products/scristoforo-tee-030/image5.webp
+  - /assets/images/products/scristoforo-tee-030/image6.webp
 
 
 

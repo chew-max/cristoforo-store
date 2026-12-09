@@ -15,19 +15,19 @@ collections:
   - mens
   - signature-collection
 
-image: /assets/images/products/scristoforo-tee-029/image6.png
+image: /assets/images/products/scristoforo-tee-029/image6.webp
 
 images:
-  - /assets/images/products/scristoforo-tee-029/image6.png
-  - /assets/images/products/scristoforo-tee-029/image1.png
-  - /assets/images/products/scristoforo-tee-029/image4.png
-  - /assets/images/products/scristoforo-tee-029/image2.png
-  - /assets/images/products/scristoforo-tee-029/image5.png
-  - /assets/images/products/scristoforo-tee-029/image3.png
-  - /assets/images/products/scristoforo-tee-029/image7.jpg
-  - /assets/images/products/scristoforo-tee-029/image8.jpg
-  - /assets/images/products/scristoforo-tee-029/image9.jpg
-  - /assets/images/products/scristoforo-tee-029/image10.jpg
+  - /assets/images/products/scristoforo-tee-029/image6.webp
+  - /assets/images/products/scristoforo-tee-029/image1.webp
+  - /assets/images/products/scristoforo-tee-029/image4.webp
+  - /assets/images/products/scristoforo-tee-029/image2.webp
+  - /assets/images/products/scristoforo-tee-029/image5.webp
+  - /assets/images/products/scristoforo-tee-029/image3.webp
+  - /assets/images/products/shared/566006b88042d5e9de176f47b75900499be4df7f54ac6121c30deadf0fd30b95.webp
+  - /assets/images/products/shared/abe4913f711fa2b4204519fc7b9b667f2f2f8fa626976b304b10a2276b9010d0.webp
+  - /assets/images/products/shared/986f7bf6f757e6fb3028ed4767db967ce6398962406c36f389818d4e4e5743a9.webp
+  - /assets/images/products/shared/011559482572b59a04871f82584a748b24083629c57ff0490ae9a4b96aeed336.webp
 
 
 ---

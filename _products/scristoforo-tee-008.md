@@ -17,13 +17,13 @@ collections:
   - mens
   - hoodies
 
-image: /assets/images/products/scristoforo-tee-008/image4.png
+image: /assets/images/products/scristoforo-tee-008/image4.webp
 
 images:
-  - /assets/images/products/scristoforo-tee-008/image4.png
-  - /assets/images/products/scristoforo-tee-008/image2.png
-  - /assets/images/products/scristoforo-tee-008/image3.png
-  - /assets/images/products/scristoforo-tee-008/image1.png
+  - /assets/images/products/scristoforo-tee-008/image4.webp
+  - /assets/images/products/scristoforo-tee-008/image2.webp
+  - /assets/images/products/scristoforo-tee-008/image3.webp
+  - /assets/images/products/scristoforo-tee-008/image1.webp
 
 
 short_description: |

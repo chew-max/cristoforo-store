@@ -14,19 +14,19 @@ collections:
   - signature-collection
   - mens
 
-image: /assets/images/products/scristoforo-tee-024/image10.png
+image: /assets/images/products/scristoforo-tee-024/image10.webp
 
 images:
-  - /assets/images/products/scristoforo-tee-024/image10.png
-  - /assets/images/products/scristoforo-tee-024/image11.png
-  - /assets/images/products/scristoforo-tee-024/image2.png
-  - /assets/images/products/scristoforo-tee-024/image4.png
-  - /assets/images/products/scristoforo-tee-024/image1.png
-  - /assets/images/products/scristoforo-tee-024/image3.png
-  - /assets/images/products/scristoforo-tee-024/image6.jpg
-  - /assets/images/products/scristoforo-tee-024/image7.jpg
-  - /assets/images/products/scristoforo-tee-024/image8.jpg
-  - /assets/images/products/scristoforo-tee-024/image9.jpg
+  - /assets/images/products/scristoforo-tee-024/image10.webp
+  - /assets/images/products/scristoforo-tee-024/image11.webp
+  - /assets/images/products/scristoforo-tee-024/image2.webp
+  - /assets/images/products/scristoforo-tee-024/image4.webp
+  - /assets/images/products/scristoforo-tee-024/image1.webp
+  - /assets/images/products/scristoforo-tee-024/image3.webp
+  - /assets/images/products/scristoforo-tee-024/image6.webp
+  - /assets/images/products/scristoforo-tee-024/image7.webp
+  - /assets/images/products/scristoforo-tee-024/image8.webp
+  - /assets/images/products/scristoforo-tee-024/image9.webp
 
 short_description: |
   Rooted in Faith. Defined by Heritage. A heavyweight oversized sweatshirt featuring a regal antique-gold shield, interlocking SC monogram, sacred cross, and classical laurel wreath. A timeless fusion of European heraldic artistry, Christian symbolism, and contemporary luxury streetwear.

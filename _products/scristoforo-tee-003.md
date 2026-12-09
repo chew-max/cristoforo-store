@@ -14,18 +14,18 @@ collections:
   - signature-collection
   - mens
 
-image: /assets/images/products/scristoforo-tee-003/image7.png
+image: /assets/images/products/scristoforo-tee-003/image7.webp
 
 images:
-  - /assets/images/products/scristoforo-tee-003/image7.png
-  - /assets/images/products/scristoforo-tee-003/image9.png
-  - /assets/images/products/scristoforo-tee-003/image6.png
-  - /assets/images/products/scristoforo-tee-003/image8.png
-  - /assets/images/products/scristoforo-tee-003/image1.jpg
-  - /assets/images/products/scristoforo-tee-003/image2.jpg
-  - /assets/images/products/scristoforo-tee-003/image3.jpg
-  - /assets/images/products/scristoforo-tee-003/image4.jpg
-  - /assets/images/products/scristoforo-tee-003/image5.jpg
+  - /assets/images/products/scristoforo-tee-003/image7.webp
+  - /assets/images/products/scristoforo-tee-003/image9.webp
+  - /assets/images/products/scristoforo-tee-003/image6.webp
+  - /assets/images/products/scristoforo-tee-003/image8.webp
+  - /assets/images/products/shared/5c891ff8a0365815ee14f04b100114156dfcad92b4905fc85b2d5fde7c68ffa0.webp
+  - /assets/images/products/shared/8c0ecc33b1abf02c8d57ced8a645e56902be34cd4ce6a6af0996281259f9ddb7.webp
+  - /assets/images/products/shared/158c94269d4044dde70ea22e7ca0b8d0c62cd61c7079ee9f91ca44473aa99355.webp
+  - /assets/images/products/shared/1b9aa4ddb42b31c2017deaf350910d64f8b15639ba1fee9c2f8d7ccc99d4fea0.webp
+  - /assets/images/products/shared/ccccc49a8febf42fb6d3cfad27852f719aaba6b5268394cfaf427f202175765e.webp
 
 short_description: >
   Carry Your Purpose — Faith guides the journey. Purpose gives it meaning.

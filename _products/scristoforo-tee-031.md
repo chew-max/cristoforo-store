@@ -16,13 +16,13 @@ collections:
   - mens
   - outerwear
 
-image: /assets/images/products/scristoforo-tee-031/image3.png
+image: /assets/images/products/shared/2cb3069eaa0749fe0149d85cea556a68ee9d4c1ae0f3771f4be1886b55510741.webp
 
 images:
-  - /assets/images/products/scristoforo-tee-031/image3.png
-  - /assets/images/products/scristoforo-tee-031/image1.png
-  - /assets/images/products/scristoforo-tee-031/image2.png
-  - /assets/images/products/scristoforo-tee-031/image4.png
+  - /assets/images/products/shared/2cb3069eaa0749fe0149d85cea556a68ee9d4c1ae0f3771f4be1886b55510741.webp
+  - /assets/images/products/shared/2741b11865d37b09eae1a5bcbe487bb50778eab5726348ac7fd80e0991884079.webp
+  - /assets/images/products/shared/9b5f9a1c9db10b6e6f9c7b9e40f808c5e722974c850f2b9fa8b7302d12d4801a.webp
+  - /assets/images/products/shared/5a6b9666ff1ae11a80246b2a543caf7b49fd950487b626b6cb39bb2935320642.webp
 
 
 

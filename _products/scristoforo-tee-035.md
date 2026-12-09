@@ -15,17 +15,17 @@ collections:
   - mens
   - pants
 
-image: /assets/images/products/scristoforo-tee-035/image1.png
+image: /assets/images/products/shared/ae10b437ce5e6579ba84f44dfb5328734001573b910602e4591604a6438f1b45.webp
 
 images:
-  - /assets/images/products/scristoforo-tee-035/image1.png
-  - /assets/images/products/scristoforo-tee-035/image2.png
-  - /assets/images/products/scristoforo-tee-035/image3.png
-  - /assets/images/products/scristoforo-tee-035/image4.png
-  - /assets/images/products/scristoforo-tee-035/image5.png
-  - /assets/images/products/scristoforo-tee-035/image6.png
-  - /assets/images/products/scristoforo-tee-035/image7.png
-  - /assets/images/products/scristoforo-tee-035/image8.png
+  - /assets/images/products/shared/ae10b437ce5e6579ba84f44dfb5328734001573b910602e4591604a6438f1b45.webp
+  - /assets/images/products/shared/e44d59de342c899405ddbc13e14020eb4657230f1be281a1a3a4ec70d129eec3.webp
+  - /assets/images/products/shared/c8ff9da7f79d9acfa8c0ea471ab217535dc69a69b8340e98fe71fb1af5955b21.webp
+  - /assets/images/products/shared/963c93443ee04d11fb7643a09b8c2f45fed1368e5661a63a61ff99a94b50b777.webp
+  - /assets/images/products/shared/3fac5ce93cbade74b4da739b676b060ba6f356535306c498dcfd8f177b224f01.webp
+  - /assets/images/products/shared/8e98b890e763074f1d1ecfc2ad1b4c3cfea47603ad1ce9d3213c9a6a3a83e244.webp
+  - /assets/images/products/shared/d7fbf6e877ccd434d15391cb030bd50decca0c60527e0b1596524a7d1f01cec9.webp
+  - /assets/images/products/shared/c59ff87a3eefee6dc72a081550bd45eda5fef2038fc6c6f319baea65b1b53eef.webp
 
 
 

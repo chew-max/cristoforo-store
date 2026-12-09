@@ -15,20 +15,20 @@ collections:
   - mens
   - signature-collection
 
-image: /assets/images/products/scristoforo-tee-009/image1.png
+image: /assets/images/products/scristoforo-tee-009/image1.webp
 
 images:
-  - /assets/images/products/scristoforo-tee-009/image1.png
-  - /assets/images/products/scristoforo-tee-009/image4.png
-  - /assets/images/products/scristoforo-tee-009/image11.jpg
-  - /assets/images/products/scristoforo-tee-009/image2.png
-  - /assets/images/products/scristoforo-tee-009/image3.png
-  - /assets/images/products/scristoforo-tee-009/image10.jpg
-  - /assets/images/products/scristoforo-tee-009/image5.jpg
-  - /assets/images/products/scristoforo-tee-009/image6.jpg
-  - /assets/images/products/scristoforo-tee-009/image7.jpg
-  - /assets/images/products/scristoforo-tee-009/image8.jpg
-  - /assets/images/products/scristoforo-tee-009/image9.jpg
+  - /assets/images/products/scristoforo-tee-009/image1.webp
+  - /assets/images/products/scristoforo-tee-009/image4.webp
+  - /assets/images/products/scristoforo-tee-009/image11.webp
+  - /assets/images/products/scristoforo-tee-009/image2.webp
+  - /assets/images/products/scristoforo-tee-009/image3.webp
+  - /assets/images/products/scristoforo-tee-009/image10.webp
+  - /assets/images/products/scristoforo-tee-009/image5.webp
+  - /assets/images/products/scristoforo-tee-009/image6.webp
+  - /assets/images/products/scristoforo-tee-009/image7.webp
+  - /assets/images/products/scristoforo-tee-009/image8.webp
+  - /assets/images/products/scristoforo-tee-009/image9.webp
 
 short_description: |
   Understated Faith. Timeless Sophistication. A heavyweight brushed fleece bomber jacket featuring signature S. Cristoforo chest branding and sacred cross detailing. A refined expression of faith, identity, and contemporary luxury streetwear.

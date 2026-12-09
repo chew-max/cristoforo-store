@@ -14,22 +14,22 @@ collections:
   - carry-your-purpose
   - mens
 
-image: /assets/images/products/scristoforo-tee-023/image7.png
+image: /assets/images/products/scristoforo-tee-023/image7.webp
 
 images:
-  - /assets/images/products/scristoforo-tee-023/image7.png
-  - /assets/images/products/scristoforo-tee-023/image2.png
-  - /assets/images/products/scristoforo-tee-023/image8.png
-  - /assets/images/products/scristoforo-tee-023/image1.png
-  - /assets/images/products/scristoforo-tee-023/image9.png
-  - /assets/images/products/scristoforo-tee-023/image10.png
-  - /assets/images/products/scristoforo-tee-023/image11.png
-  - /assets/images/products/scristoforo-tee-023/image12.png
-  - /assets/images/products/scristoforo-tee-023/image13.png
-  - /assets/images/products/scristoforo-tee-023/image3.png
-  - /assets/images/products/scristoforo-tee-023/image4.png
-  - /assets/images/products/scristoforo-tee-023/image5.png
-  - /assets/images/products/scristoforo-tee-023/image6.png
+  - /assets/images/products/scristoforo-tee-023/image7.webp
+  - /assets/images/products/scristoforo-tee-023/image2.webp
+  - /assets/images/products/shared/dcee94a955b321a3c8d809f485dc1b9fbbd51ea707968e508f24d07d8455a3e4.webp
+  - /assets/images/products/shared/0095820ea9b2ab1b610eedfed92d74312a8358735ce809302368696338ec25cf.webp
+  - /assets/images/products/shared/5e34e81649668c68e1d71956b6366d8345893bfeba966ca3353570893fc66783.webp
+  - /assets/images/products/scristoforo-tee-023/image10.webp
+  - /assets/images/products/scristoforo-tee-023/image11.webp
+  - /assets/images/products/scristoforo-tee-023/image12.webp
+  - /assets/images/products/scristoforo-tee-023/image13.webp
+  - /assets/images/products/shared/43aa583895585a16f2e3ea5f279a1f2c48503da6d68348c3d73043fae6eecd16.webp
+  - /assets/images/products/shared/869392e0fc4f1f7e16bfbb7649162f1643d0bec1141b42f49576a308ee8abbd1.webp
+  - /assets/images/products/shared/1671a00effcfd6fca25df273cb0e4f9083d6279ab47f95d6c2055877eaaad62c.webp
+  - /assets/images/products/shared/19646ec26e9eb1c5f3b30356a7990c940c39ee34ed07337db2adffd0e8549d6d.webp
 
 short_description: |
   Carry Your Faith. Walk with Purpose. A heavyweight snow-washed oversized tee featuring vintage-inspired Italian lettering, MMXXVI detailing, and signature heritage artwork. A refined expression of Christian faith, timeless identity, and contemporary streetwear.

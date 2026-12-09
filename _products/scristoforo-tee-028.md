@@ -14,14 +14,14 @@ collections:
   - signature-collection
   - mens
 
-image: /assets/images/products/scristoforo-tee-028/image1.png
+image: /assets/images/products/scristoforo-tee-028/image1.webp
 
 images:
-  - /assets/images/products/scristoforo-tee-028/image1.png
-  - /assets/images/products/scristoforo-tee-028/image2.png
-  - /assets/images/products/scristoforo-tee-028/image5.png
-  - /assets/images/products/scristoforo-tee-028/image4.png
-  - /assets/images/products/scristoforo-tee-028/image3.png
+  - /assets/images/products/scristoforo-tee-028/image1.webp
+  - /assets/images/products/shared/11efc466229c1ea299c6d259316693a52f1f66fd89b366028cd47311404950c4.webp
+  - /assets/images/products/scristoforo-tee-028/image5.webp
+  - /assets/images/products/shared/57e3240738086810462b8f2581bd09a626d68a0c5293f4500c72021f4e175b92.webp
+  - /assets/images/products/scristoforo-tee-028/image3.webp
 
 
 short_description: "A heavyweight boxy tee featuring Saint Christopher carrying the Christ Child, golden laurel detailing, sacred traveler symbolism, and signature S. Cristoforo branding. Inspired by faith, protection, and the purpose behind every journey."

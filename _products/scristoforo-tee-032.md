@@ -16,13 +16,13 @@ collections:
   - mens
   - pants
 
-image: /assets/images/products/scristoforo-tee-032/image3.png
+image: /assets/images/products/shared/68c4b11db2b6fbee5e1d86647070bdbbb582f30f363f9d2446bca33529d69ff2.webp
 
 images:
-  - /assets/images/products/scristoforo-tee-032/image3.png
-  - /assets/images/products/scristoforo-tee-032/image1.png
-  - /assets/images/products/scristoforo-tee-032/image2.png
-  - /assets/images/products/scristoforo-tee-032/image4.png
+  - /assets/images/products/shared/68c4b11db2b6fbee5e1d86647070bdbbb582f30f363f9d2446bca33529d69ff2.webp
+  - /assets/images/products/shared/2741b11865d37b09eae1a5bcbe487bb50778eab5726348ac7fd80e0991884079.webp
+  - /assets/images/products/shared/7070133b6e7865e3bb26c84cb429c9142be5d917f86ef00f5708237d73560209.webp
+  - /assets/images/products/shared/5a6b9666ff1ae11a80246b2a543caf7b49fd950487b626b6cb39bb2935320642.webp
 
 
 

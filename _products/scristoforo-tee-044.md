@@ -17,19 +17,19 @@ collections:
   - best-seller
 
 
-image: /assets/images/products/scristoforo-tee-044/image10.png
+image: /assets/images/products/scristoforo-tee-044/image9.webp
 
 images:
-  - /assets/images/products/scristoforo-tee-044/image10.png
-  - /assets/images/products/scristoforo-tee-044/image9.png
-  - /assets/images/products/scristoforo-tee-044/image1.jpg
-  - /assets/images/products/scristoforo-tee-044/image2.jpg
-  - /assets/images/products/scristoforo-tee-044/image3.jpg
-  - /assets/images/products/scristoforo-tee-044/image4.jpg
-  - /assets/images/products/scristoforo-tee-044/image5.jpg
-  - /assets/images/products/scristoforo-tee-044/image6.jpg
-  - /assets/images/products/scristoforo-tee-044/image7.jpg
-  - /assets/images/products/scristoforo-tee-044/image8.jpg
+  - /assets/images/products/scristoforo-tee-044/image9.webp
+  - /assets/images/products/scristoforo-tee-044/image10.webp
+  - /assets/images/products/scristoforo-tee-044/image1.webp
+  - /assets/images/products/scristoforo-tee-044/image2.webp
+  - /assets/images/products/scristoforo-tee-044/image3.webp
+  - /assets/images/products/scristoforo-tee-044/image4.webp
+  - /assets/images/products/scristoforo-tee-044/image5.webp
+  - /assets/images/products/scristoforo-tee-044/image6.webp
+  - /assets/images/products/scristoforo-tee-044/image7.webp
+  - /assets/images/products/scristoforo-tee-044/image8.webp
 
 
 short_description: >

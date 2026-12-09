@@ -15,17 +15,17 @@ collections:
   - signature-collection
   - best-sellers
 
-image: /assets/images/products/scristoforo-tee-004/image1.png
+image: /assets/images/products/scristoforo-tee-004/image1.webp
 
 images:
-  - /assets/images/products/scristoforo-tee-004/image1.png
-  - /assets/images/products/scristoforo-tee-004/image4.png
-  - /assets/images/products/scristoforo-tee-004/image5.png
-  - /assets/images/products/scristoforo-tee-004/image7.png
-  - /assets/images/products/scristoforo-tee-004/image3.png
-  - /assets/images/products/scristoforo-tee-004/image2.png
-  - /assets/images/products/scristoforo-tee-004/image6.png
-  - /assets/images/products/scristoforo-tee-004/image8.png
+  - /assets/images/products/scristoforo-tee-004/image1.webp
+  - /assets/images/products/scristoforo-tee-004/image4.webp
+  - /assets/images/products/scristoforo-tee-004/image5.webp
+  - /assets/images/products/scristoforo-tee-004/image7.webp
+  - /assets/images/products/scristoforo-tee-004/image3.webp
+  - /assets/images/products/scristoforo-tee-004/image2.webp
+  - /assets/images/products/scristoforo-tee-004/image6.webp
+  - /assets/images/products/scristoforo-tee-004/image8.webp
 
 short_description: |
   Guided by Faith. Anchored in Purpose. A heavyweight 280 GSM boxy tee featuring the signature S. Cristoforo branding and a heritage-inspired compass emblem, symbolizing direction, conviction, and the journey of faith.
