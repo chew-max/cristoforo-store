@@ -8353,5 +8353,131 @@
         "available": true
       }
     ]
+  },
+  "SCT-045": {
+    "product_id": "SCT-045",
+    "name": "S. CRISTOFORO — FAITH BEYOND SIGHT VINTAGE SUPER DISTRESS TEE",
+    "price": 0.01,
+    "price_cents": 1,
+    "option_names": [
+      "color",
+      "size"
+    ],
+    "option_values": {
+      "color": [
+        "Black"
+      ],
+      "size": [
+        "M",
+        "S",
+        "L",
+        "XL",
+        "2XL"
+      ]
+    },
+    "variant_index": {
+      "Black||M": {
+        "sku": "SCT-045-BLACK-M",
+        "price": 0.01,
+        "price_cents": 1,
+        "options": {
+          "color": "Black",
+          "size": "M"
+        },
+        "available": true
+      },
+      "Black||S": {
+        "sku": "SCT-045-BLACK-S",
+        "price": 0.01,
+        "price_cents": 1,
+        "options": {
+          "size": "S",
+          "color": "Black"
+        },
+        "available": true
+      },
+      "Black||L": {
+        "sku": "SCT-045-BLACK-L",
+        "price": 0.01,
+        "price_cents": 1,
+        "options": {
+          "color": "Black",
+          "size": "L"
+        },
+        "available": true
+      },
+      "Black||XL": {
+        "sku": "SCT-045-BLACK-XL",
+        "price": 0.01,
+        "price_cents": 1,
+        "options": {
+          "color": "Black",
+          "size": "XL"
+        },
+        "available": true
+      },
+      "Black||2XL": {
+        "sku": "SCT-045-BLACK-2XL",
+        "price": 0.01,
+        "price_cents": 1,
+        "options": {
+          "color": "Black",
+          "size": "2XL"
+        },
+        "available": true
+      }
+    },
+    "variants": [
+      {
+        "sku": "SCT-045-BLACK-M",
+        "price": 0.01,
+        "price_cents": 1,
+        "options": {
+          "color": "Black",
+          "size": "M"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-045-BLACK-S",
+        "price": 0.01,
+        "price_cents": 1,
+        "options": {
+          "size": "S",
+          "color": "Black"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-045-BLACK-L",
+        "price": 0.01,
+        "price_cents": 1,
+        "options": {
+          "color": "Black",
+          "size": "L"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-045-BLACK-XL",
+        "price": 0.01,
+        "price_cents": 1,
+        "options": {
+          "color": "Black",
+          "size": "XL"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-045-BLACK-2XL",
+        "price": 0.01,
+        "price_cents": 1,
+        "options": {
+          "color": "Black",
+          "size": "2XL"
+        },
+        "available": true
+      }
+    ]
   }
 }
