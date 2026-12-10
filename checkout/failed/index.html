@@ -1,9 +1,10 @@
 ---
 layout: default
-title: Payment Not Completed
+title: Payment Status
 ---
 
 <style>
+  .checkout-failed [hidden] { display: none !important; }
   /* =====================================================
      CHECKOUT FAILED
      ===================================================== */
@@ -290,12 +291,12 @@ title: Payment Not Completed
 
 
     <p class="checkout-failed__eyebrow">
-      Checkout Incomplete
+      Payment Verification
     </p>
 
 
     <h1 class="checkout-failed__title">
-      Payment not completed.
+      Payment status unconfirmed.
     </h1>
 
 
@@ -303,12 +304,11 @@ title: Payment Not Completed
       id="checkout-failed-message"
       class="checkout-failed__lead"
     >
-      Your checkout did not complete.
-      Your cart has been preserved so you can try again.
+      Please check your email or contact customer support before submitting another payment.
     </p>
 
 
-    <div class="checkout-failed__guidance">
+    <div class="checkout-failed__guidance" hidden>
 
       <h2 class="checkout-failed__guidance-heading">
         What Should I Do?
@@ -407,7 +407,7 @@ title: Payment Not Completed
           checkout-failed__button
           checkout-failed__button--primary
         "
-        href="{{ '/checkout/' | relative_url }}"
+        hidden href="{{ '/checkout/' | relative_url }}"
       >
         Return to Checkout
       </a>
@@ -509,5 +509,25 @@ title: Payment Not Completed
 
   }
 
+})();
+</script>
+<script>
+(function protectUnconfirmedPayment() {
+  "use strict";
+  const reason = new URLSearchParams(window.location.search).get("reason");
+  const title = document.querySelector(".checkout-failed__title");
+  const eyebrow = document.querySelector(".checkout-failed__eyebrow");
+  const message = document.getElementById("checkout-failed-message");
+  if (reason === "declined") {
+    title.textContent = "Payment declined.";
+    document.querySelector(".checkout-failed__guidance").hidden = false;
+    document.querySelector(".checkout-failed__button--primary").hidden = false;
+    return;
+  }
+  eyebrow.textContent = "Payment Verification";
+  title.textContent = reason === "cancelled" || reason === "canceled" ? "Checkout canceled." : "Payment confirmation pending.";
+  message.textContent = "We could not confirm your payment. Your cart has been preserved. Please check your email or contact customer support before submitting another payment.";
+  document.querySelector(".checkout-failed__guidance").hidden = true;
+  document.querySelector(".checkout-failed__button--primary").hidden = true;
 })();
 </script>

@@ -531,6 +531,23 @@ waitForPayment:
 
   start:
     async function (cart) {
+      let pendingOrder = null;
+      try {
+        pendingOrder = JSON.parse(sessionStorage.getItem("jekyllCommercePendingOrder") || "null");
+      } catch (error) {
+        this.showError("Unable to recover your checkout session. Please contact customer support before submitting another payment.");
+        return;
+      }
+
+      if (pendingOrder) {
+        if (!pendingOrder.orderReference || !pendingOrder.statusToken) {
+          this.showError("Your previous payment could not be verified. Please contact customer support before trying again.");
+          return;
+        }
+        window.location.href = window.JekyllCommerceConfig.successUrl.replace(/success\/?$/, "processing/") + "?order=" + encodeURIComponent(pendingOrder.orderReference);
+        return;
+      }
+
       if (
         !Array.isArray(
           cart
@@ -604,7 +621,7 @@ waitForPayment:
 
       const button =
         document.getElementById(
-          "checkout-button"
+          "checkout-submit"
         );
 
 
@@ -720,7 +737,16 @@ waitForPayment:
 			})
 		  );
 
-		paymentWindow.location.href =
+		try {
+                  paymentWindow.sessionStorage.setItem(
+                    "jekyllCommercePendingOrder",
+                    sessionStorage.getItem("jekyllCommercePendingOrder")
+                  );
+                } catch (storageError) {
+                  // Original storefront polling remains available.
+                }
+
+                paymentWindow.location.href =
 		  data.checkoutUrl;
 
 		this.waitForPayment(
@@ -786,3 +812,23 @@ waitForPayment:
       }
     }
 };
+
+/* Recover interrupted checkout sessions. */
+document.addEventListener("DOMContentLoaded", function recoverPendingCheckout() {
+  if (!document.getElementById("checkout-submit")) return;
+
+  try {
+    const pending = JSON.parse(sessionStorage.getItem("jekyllCommercePendingOrder") || "null");
+    if (!pending) return;
+
+    if (typeof pending.orderReference !== "string" || !pending.orderReference || typeof pending.statusToken !== "string" || pending.statusToken.length < 32 || pending.statusToken.length > 200) {
+      window.JekyllCommerceCheckout.showError("Your previous payment could not be verified. Please contact customer support before trying again.");
+      return;
+    }
+
+    const processingUrl = window.JekyllCommerceConfig.successUrl.replace(/success\/?$/, "processing/");
+    window.location.replace(processingUrl + "?order=" + encodeURIComponent(pending.orderReference));
+  } catch (error) {
+    window.JekyllCommerceCheckout.showError("Unable to recover your previous checkout. Please contact customer support before submitting another payment.");
+  }
+});
