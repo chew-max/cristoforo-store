@@ -6,7 +6,7 @@ slug: scristoforo-tee-045
 
 product_id: "SCT-045"
 
-featured: false
+featured: true
 badge: "FEATURED"
 
 
@@ -14,7 +14,7 @@ collections:
   - shirts
   - mens
   - fede-e-forza
-  - best-seller
+  - best-sellers
 
 
 image: /assets/images/products/scristoforo-tee-045/image1.webp

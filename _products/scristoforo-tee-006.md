@@ -6,7 +6,7 @@ slug: scristoforo-tee-006
 
 product_id: "SCT-006"
 
-featured: true
+featured: false
 badge: "FEATURED"
 
 collections:
