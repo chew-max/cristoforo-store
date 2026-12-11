@@ -8357,8 +8357,8 @@
   "SCT-045": {
     "product_id": "SCT-045",
     "name": "S. CRISTOFORO — FAITH BEYOND SIGHT VINTAGE SUPER DISTRESS TEE",
-    "price": 0.01,
-    "price_cents": 1,
+    "price": 49.99,
+    "price_cents": 4999,
     "option_names": [
       "color",
       "size"
@@ -8378,8 +8378,8 @@
     "variant_index": {
       "Black||M": {
         "sku": "SCT-045-BLACK-M",
-        "price": 0.01,
-        "price_cents": 1,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Black",
           "size": "M"
@@ -8388,8 +8388,8 @@
       },
       "Black||S": {
         "sku": "SCT-045-BLACK-S",
-        "price": 0.01,
-        "price_cents": 1,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "size": "S",
           "color": "Black"
@@ -8398,8 +8398,8 @@
       },
       "Black||L": {
         "sku": "SCT-045-BLACK-L",
-        "price": 0.01,
-        "price_cents": 1,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Black",
           "size": "L"
@@ -8408,8 +8408,8 @@
       },
       "Black||XL": {
         "sku": "SCT-045-BLACK-XL",
-        "price": 0.01,
-        "price_cents": 1,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Black",
           "size": "XL"
@@ -8418,8 +8418,8 @@
       },
       "Black||2XL": {
         "sku": "SCT-045-BLACK-2XL",
-        "price": 0.01,
-        "price_cents": 1,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Black",
           "size": "2XL"
@@ -8430,8 +8430,8 @@
     "variants": [
       {
         "sku": "SCT-045-BLACK-M",
-        "price": 0.01,
-        "price_cents": 1,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Black",
           "size": "M"
@@ -8440,8 +8440,8 @@
       },
       {
         "sku": "SCT-045-BLACK-S",
-        "price": 0.01,
-        "price_cents": 1,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "size": "S",
           "color": "Black"
@@ -8450,8 +8450,8 @@
       },
       {
         "sku": "SCT-045-BLACK-L",
-        "price": 0.01,
-        "price_cents": 1,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Black",
           "size": "L"
@@ -8460,8 +8460,8 @@
       },
       {
         "sku": "SCT-045-BLACK-XL",
-        "price": 0.01,
-        "price_cents": 1,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Black",
           "size": "XL"
@@ -8470,8 +8470,8 @@
       },
       {
         "sku": "SCT-045-BLACK-2XL",
-        "price": 0.01,
-        "price_cents": 1,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Black",
           "size": "2XL"
