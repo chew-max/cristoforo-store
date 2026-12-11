@@ -826,8 +826,7 @@ document.addEventListener("DOMContentLoaded", function recoverPendingCheckout() 
       return;
     }
 
-    const processingUrl = window.JekyllCommerceConfig.successUrl.replace(/success\/?$/, "processing/");
-    window.location.replace(processingUrl + "?order=" + encodeURIComponent(pending.orderReference));
+    window.JekyllCommerceCheckout.showError("You have an unfinished checkout. Select the checkout button to verify your previous payment before starting another order.");
   } catch (error) {
     window.JekyllCommerceCheckout.showError("Unable to recover your previous checkout. Please contact customer support before submitting another payment.");
   }
