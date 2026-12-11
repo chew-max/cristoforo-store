@@ -1,7 +1,7 @@
 ---
 layout: product
 
-title: "S. CRISTOFORO — FAITH BEYOND SIGHT VINTAGE TEE"
+title: "S. CRISTOFORO — FAITH BEYOND SIGHT SUPER DISTRESSED TEE"
 slug: scristoforo-tee-045
 
 product_id: "SCT-045"
