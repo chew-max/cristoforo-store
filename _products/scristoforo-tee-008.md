@@ -7,6 +7,7 @@ slug: scristoforo-tee-008
 product_id: "SCT-008"
 
 featured: false
+badge: "1/2 SET"
 
 
 collections:
