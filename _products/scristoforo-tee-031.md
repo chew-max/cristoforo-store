@@ -26,7 +26,6 @@ images:
 
 
 
----
 short_description: "A signature boxy color-block track jacket featuring antique-gold S. Cristoforo lettering, a Gothic SC monogram, classical laurel wreath, and sacred cross artwork. Combining vintage athletic styling with faith-inspired luxury streetwear."
 
 description: |
@@ -70,7 +69,6 @@ description: |
   **Wear Your Faith. Honor Your Heritage. Carry Your Purpose.**
 
   *Fede · Forza · Proposito.*
----
 
 seo_description: >
   A signature boxy color-block track jacket featuring antique-gold S. Cristoforo lettering

@@ -33,7 +33,7 @@ short_description: >
   S. Cristoforo lettering, this distressed tee embodies the untamed
   spirit of the Sueño de Amor collection.
 
-description: >
+description: |
   For the wild-hearted and the lovers of love. The S. Cristoforo
   Gothic Tribal Sueño de Amor Distressed Tee explores the delicate
   balance between beauty, vulnerability, passion, and strength.

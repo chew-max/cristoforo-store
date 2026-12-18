@@ -28,7 +28,6 @@ images:
   - /assets/images/products/shared/011559482572b59a04871f82584a748b24083629c57ff0490ae9a4b96aeed336.webp
 
 
----
 short_description: >-
   A heavyweight boxy tee featuring the signature
   S. Cristoforo laurel crest and a bold CHOSEN graphic
@@ -75,7 +74,6 @@ description: |
   **Rooted in Faith. Driven by Purpose. Chosen to Overcome.**
 
   *Fede · Forza · Proposito.*
----
 
 seo_description: >
   Signature interlocking SC chest monogram

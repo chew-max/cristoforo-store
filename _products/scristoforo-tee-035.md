@@ -29,7 +29,6 @@ images:
 
 
 
----
 short_description: >
   Vintage-washed straight-leg sweatpants featuring antique-gold
   S. Cristoforo Gothic lettering, a distressed sacred cross,
@@ -77,7 +76,6 @@ description: |
   **Faith Guides Every Step. Strength Carries You Forward. Purpose Defines the Journey.**
 
   *Fede · Forza · Proposito.*
----
 
 seo_description: >
   The S. Cristoforo Fede e Forza Vintage Wash Sweatpants

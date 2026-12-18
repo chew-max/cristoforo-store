@@ -29,7 +29,6 @@ images:
 
 
 
----
 short_description: >
   A vintage-washed oversized distressed hoodie featuring
   antique-gold S. Cristoforo Gothic lettering, a sacred
@@ -72,7 +71,6 @@ description: |
   **Faith Is the Foundation. Strength Is the Journey. Purpose Is the Destination.**
 
   *Fede · Forza · Proposito.*
----
 
 seo_description: >
   A signature two-piece color-block tracksuit featuring antique-gold S. Cristoforo lettering

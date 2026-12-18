@@ -39,7 +39,6 @@ images:
 
 
 
----
 short_description: >
   A coordinated two-piece vintage-washed sweatsuit featuring
   an oversized pullover hoodie and relaxed straight-leg
@@ -105,7 +104,6 @@ description: |
   *Fede · Forza · Proposito.*
 
   HOUSE OF CRISTOFORO — EST. MMXXVI
----
 
 seo_description: >
   A coordinated two-piece vintage-washed sweatsuit

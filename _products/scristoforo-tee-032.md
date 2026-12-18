@@ -25,7 +25,6 @@ images:
 
 
 
----
 short_description: "Signature straight-leg color-block track pants featuring antique-gold S. Cristoforo lettering, ornamental sacred cross detailing, contrasting white side stripes, and an adjustable drawstring waistband. A refined fusion of vintage athletic styling and faith-inspired luxury streetwear."
 
 description: |
@@ -67,7 +66,6 @@ description: |
   **Walk in Faith. Stand in Strength. Carry Your Purpose.**
 
   *Fede · Forza · Proposito.*
----
 
 seo_description: >
   Signature straight-leg color-block track pants featuring antique-gold S. Cristoforo lettering

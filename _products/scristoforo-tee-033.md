@@ -29,7 +29,6 @@ images:
 
 
 
----
 short_description: >
   A signature two-piece color-block tracksuit featuring
   antique-gold S. Cristoforo lettering, sacred cross detailing,
@@ -101,7 +100,6 @@ description: |
   **Wear Your Faith. Walk with Strength. Carry Your Purpose.**
 
   *Fede · Forza · Proposito.*
----
 
 seo_description: >
   A signature two-piece color-block tracksuit featuring antique-gold S. Cristoforo lettering

@@ -25,7 +25,6 @@ images:
 
 
 
----
 short_description: "A heavyweight boxy tee featuring Saint Christopher carrying the Christ Child, antique-gold heraldic artwork, and signature S. Cristoforo branding. Inspired by faith, perseverance, and the journey of life."
 
 description: |
@@ -70,7 +69,6 @@ description: |
   **Rooted in Faith. Strengthened by the Journey. Guided by Purpose.**
 
   *Fede · Forza · Proposito.*
----
 
 seo_description: >
   Porta La Tua Fede — Carry Your Faith
