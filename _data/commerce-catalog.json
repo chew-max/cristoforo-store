@@ -8983,5 +8983,89 @@
         "available": true
       }
     ]
+  },
+  "SCT-050": {
+    "product_id": "SCT-050",
+    "name": "S.CRISTOFORO - EST. MMXXVI SIGNATURE TRUCKER CAP",
+    "price": 39.99,
+    "price_cents": 3999,
+    "option_names": [
+      "size",
+      "color"
+    ],
+    "option_values": {
+      "size": [
+        "One size"
+      ],
+      "color": [
+        "Black"
+      ]
+    },
+    "variant_index": {
+      "One size||Black": {
+        "sku": "SCT-050-BLACK-ONE-SIZE",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "size": "One size",
+          "color": "Black"
+        },
+        "available": true
+      }
+    },
+    "variants": [
+      {
+        "sku": "SCT-050-BLACK-ONE-SIZE",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "size": "One size",
+          "color": "Black"
+        },
+        "available": true
+      }
+    ]
+  },
+  "SCT-051": {
+    "product_id": "SCT-051",
+    "name": "S.CRISTOFORO - SIGNATURE EMBROIDERED BEANIE",
+    "price": 39.99,
+    "price_cents": 3999,
+    "option_names": [
+      "color",
+      "size"
+    ],
+    "option_values": {
+      "color": [
+        "Gold"
+      ],
+      "size": [
+        "One size"
+      ]
+    },
+    "variant_index": {
+      "Gold||One size": {
+        "sku": "SCT-051-GOLD-ONE-SIZE",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "color": "Gold",
+          "size": "One size"
+        },
+        "available": true
+      }
+    },
+    "variants": [
+      {
+        "sku": "SCT-051-GOLD-ONE-SIZE",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "color": "Gold",
+          "size": "One size"
+        },
+        "available": true
+      }
+    ]
   }
 }

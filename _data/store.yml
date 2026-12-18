@@ -68,10 +68,13 @@ collections:
   - handle: hoodies
     title: "Hoodies"
     description: "Everyday hoodies and apparel."
-
     
   - handle: outerwear
     title: "Outerwear"
+    description: "Everyday hoodies and apparel."
+    
+  - handle: hats
+    title: "Hats"
     description: "Everyday hoodies and apparel."
     
   - handle: matching-sets

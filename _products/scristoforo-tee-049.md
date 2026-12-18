@@ -15,8 +15,6 @@ collections:
   - mens
   - memento-mori
 
-
-
 image: /assets/images/products/scristoforo-tee-049/image7.webp
 
 images:
