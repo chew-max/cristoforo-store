@@ -20,7 +20,7 @@ image: /assets/images/products/scristoforo-tee-050/image1.webp
 
 images:
   - /assets/images/products/scristoforo-tee-050/image1.webp
-  - /assets/images/products/scristoforo-tee-045/image5.webp
+  - /assets/images/products/scristoforo-tee-050/image5.webp
   - /assets/images/products/scristoforo-tee-050/image2.webp
   - /assets/images/products/scristoforo-tee-050/image3.webp
   - /assets/images/products/scristoforo-tee-050/image4.webp
