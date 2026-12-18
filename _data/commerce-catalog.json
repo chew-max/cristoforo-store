@@ -8857,5 +8857,131 @@
         "available": true
       }
     ]
+  },
+  "SCT-049": {
+    "product_id": "SCT-049",
+    "name": "S.CRISTOFORO - MEMENTO MORI ASCENDING GUARDIAN RAW HEM BOXY TEE",
+    "price": 49.99,
+    "price_cents": 4999,
+    "option_names": [
+      "color",
+      "size"
+    ],
+    "option_values": {
+      "color": [
+        "Black"
+      ],
+      "size": [
+        "M",
+        "S",
+        "L",
+        "XL",
+        "2XL"
+      ]
+    },
+    "variant_index": {
+      "Black||M": {
+        "sku": "SCT-049-BLACK-M",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "color": "Black",
+          "size": "M"
+        },
+        "available": true
+      },
+      "Black||S": {
+        "sku": "SCT-049-BLACK-S",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "size": "S",
+          "color": "Black"
+        },
+        "available": true
+      },
+      "Black||L": {
+        "sku": "SCT-049-BLACK-L",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "color": "Black",
+          "size": "L"
+        },
+        "available": true
+      },
+      "Black||XL": {
+        "sku": "SCT-049-BLACK-XL",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "color": "Black",
+          "size": "XL"
+        },
+        "available": true
+      },
+      "Black||2XL": {
+        "sku": "SCT-049-BLACK-2XL",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "color": "Black",
+          "size": "2XL"
+        },
+        "available": true
+      }
+    },
+    "variants": [
+      {
+        "sku": "SCT-049-BLACK-M",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "color": "Black",
+          "size": "M"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-049-BLACK-S",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "size": "S",
+          "color": "Black"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-049-BLACK-L",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "color": "Black",
+          "size": "L"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-049-BLACK-XL",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "color": "Black",
+          "size": "XL"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-049-BLACK-2XL",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "color": "Black",
+          "size": "2XL"
+        },
+        "available": true
+      }
+    ]
   }
 }
