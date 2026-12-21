@@ -3727,3 +3727,53 @@ body.page-home .announcement-bar:hover p { animation-play-state: paused; }
     margin-bottom: 16px;
   }
 }
+
+
+/* Free shipping eligibility */
+.free-shipping-progress {
+  --shipping-progress-accent: #AD8B56;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 12px 0 16px;
+  padding: 12px 0;
+  border-top: 1px solid rgba(128, 128, 128, 0.25);
+}
+.free-shipping-progress[hidden] { display: none !important; }
+.free-shipping-progress__message {
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.free-shipping-progress__bar {
+  display: block;
+  width: 100%;
+  height: 6px;
+  appearance: none;
+  -webkit-appearance: none;
+  border: 0;
+  border-radius: 999px;
+  overflow: hidden;
+  background: rgba(128, 128, 128, 0.25);
+  accent-color: var(--shipping-progress-accent);
+}
+.free-shipping-progress__bar::-webkit-progress-bar {
+  background: rgba(128, 128, 128, 0.25);
+  border-radius: 999px;
+}
+.free-shipping-progress__bar::-webkit-progress-value {
+  background: var(--shipping-progress-accent);
+  border-radius: 999px;
+}
+.free-shipping-progress__bar::-moz-progress-bar {
+  background: var(--shipping-progress-accent);
+  border-radius: 999px;
+}
+.free-shipping-progress small {
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+.free-shipping-progress.is-qualified .free-shipping-progress__message {
+  font-weight: 700;
+}

@@ -44,6 +44,22 @@ const checkoutSummarySubtotal =
   document.querySelector("#checkout-summary-subtotal");
 
 
+  function updateFreeShipping(subtotal) {
+    const cents = Math.round(Number(subtotal) * 100);
+    const target = 5001;
+    const valid = Number.isSafeInteger(cents) && cents > 0;
+    const remaining = Math.max(0, target - cents);
+    document.querySelectorAll("[data-free-shipping]").forEach(function (component) {
+      component.hidden = !valid;
+      if (!valid) return;
+      const message = component.querySelector(".free-shipping-progress__message");
+      const bar = component.querySelector(".free-shipping-progress__bar");
+      component.classList.toggle("is-qualified", remaining === 0);
+      if (message) message.textContent = remaining === 0 ? "Your order qualifies for FREE shipping!" : "You are " + formatMoney(remaining / 100) + " away from FREE shipping!";
+      if (bar) bar.value = Math.min(cents, target);
+    });
+  }
+
 function renderCheckoutSummary() {
   if (
     !checkoutSummaryItems ||
@@ -53,6 +69,7 @@ function renderCheckoutSummary() {
   }
 
   const cart = getCart();
+  updateFreeShipping(cart.reduce((total, item) => total + Number(item.price) * Number(item.quantity), 0));
 
   if (cart.length === 0) {
     checkoutSummaryItems.innerHTML =
@@ -163,6 +180,7 @@ if (checkoutSubmit) {
     );
 
     renderCart();
+    renderCheckoutSummary();
   }
 
 
@@ -988,6 +1006,7 @@ if (checkoutSubmit) {
   function renderCart() {
 
     const cart = getCart();
+    updateFreeShipping(cart.reduce((total, item) => total + Number(item.price) * Number(item.quantity), 0));
 
     const cartItems =
       document.querySelector("#cart-items");

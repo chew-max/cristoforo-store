@@ -6,7 +6,7 @@ description: Shipping information and order delivery policies.
 
 ## Order Processing
 
-Pinnacle Home Goods is operated by MTH Pinnacle LLC. Many of our products are made to order, meaning each item is produced specifically for you after your purchase is confirmed.
+House of Cristoforo is operated by MTH Pinnacle LLC. Many of our products are made to order, meaning each item is produced specifically for you after your purchase is confirmed.
 
 Most orders require approximately **1–5 business days for processing and production** before shipment. Certain products, specialty items, or orders placed during high-volume periods may require additional processing time.
 
@@ -16,9 +16,11 @@ Once an order enters production, we may not be able to modify or cancel it.
 
 ## Shipping Rates
 
-We offer free standard shipping on orders over **$50**.
+We offer free standard shipping within the United States on orders with a merchandise subtotal over **$50.00**, after applicable discounts and before taxes and shipping charges.
 
-For orders that do not qualify for free shipping, available shipping rates and methods are displayed during checkout.
+Orders with a merchandise subtotal of $50.00 or less are subject to standard shipping charges, calculated during checkout.
+
+We currently ship only to addresses within the United States.
 
 ## Estimated Delivery
 
@@ -28,7 +30,6 @@ Our estimated delivery timeframes are:
 
 - **Standard U.S. Orders:** Approximately **5–12 business days**.
 - **Specialty or Internationally Fulfilled Products:** Approximately **10–20 business days**.
-- **International Orders:** Delivery times vary depending on destination, shipping method, customs processing, and local carrier services.
 
 These estimates generally include both production and shipping time and begin once your order has been confirmed.
 
@@ -68,5 +69,5 @@ Please include your order number, a description of the problem, and photographs 
 
 Questions about shipping may be sent to **info@mthpinnaclellc.com**.
 
-Houses of Cristoforo 
+House of Cristoforo
 MTH Pinnacle LLC
