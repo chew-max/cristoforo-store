@@ -1,7 +1,7 @@
 ---
 layout: product
 
-title: "CRISTOFORO - FEDE E FORZA SUNFADE HOODIE & PANEL PANTS SET"
+title: "S. CRISTOFORO — WREATH LOGO SIGNATURE BOXY TEE"
 slug: scristoforo-tee-038
 
 product_id: "SCT-038"
@@ -29,93 +29,54 @@ images:
 
 
 short_description: >
-  Wear your conviction. Embody your strength. A coordinated
-  sunfade hoodie and wide-leg panel pants set featuring
-  intricate Renaissance-inspired artwork, antique gold
-  S. Cristoforo lettering, and signature Fede e Forza
-  inscriptions. A refined expression of sacred heritage,
-  rugged individuality, and contemporary luxury streetwear.
+  A heavyweightc lassic boxy tee featuring the
+  signature S. Cristoforo crowned SC shield monogram,
+  classical laurel wreath, refined chest lettering, and
+  EST. MMXXVI inscription. A minimalist expression of
+  European heritage, quiet confidence, and contemporary
+  luxury streetwear.
 
 description: |
-  **Wear Your Conviction. Embody Your Strength.**
+  **Understated by Design. Distinguished by Identity.**
 
-  The S. Cristoforo **Fede e Forza Sunfade Hoodie &
-  Panel Pants Set** brings together artistic storytelling,
-  sacred heritage, and contemporary streetwear in a
-  unified expression of identity and purpose.
+  True distinction does not demand attention. It commands presence through simplicity, character, and intention.
 
-  Defined by its vintage sun-faded black finish,
-  oversized proportions, and rich antique gold artwork,
-  this two-piece ensemble balances rugged character
-  with refined artistic expression.
+  The S. Cristoforo Wreath Logo Signature Boxy Tee embodies the refined identity of the House of Cristoforo, combining classical European heraldry with contemporary luxury streetwear. Designed with a minimalist approach, this piece celebrates timeless symbolism, understated elegance, and individuality.
 
-  The hoodie features the signature S. Cristoforo
-  lettering across the chest, accompanied by the
-  brand's defining message, **Carry Your Purpose**.
+  The front features the signature S. Cristoforo crowned SC shield monogram, framed by a classical laurel wreath. Inspired by historical emblems of honor, perseverance, and achievement, the crest represents the strength of character developed through life's journey.
 
-  The back reveals an intricate, Renaissance-inspired
-  portrait of a young figure wearing an elaborate
-  feathered headdress and holding a golden globe
-  crowned with a cross — a symbolic representation
-  of responsibility, resilience, and the weight
-  of personal purpose.
+  Beneath the emblem, refined S. Cristoforo lettering and the EST. MMXXVI inscription honor the founding year of the House, establishing a distinctive identity rooted in heritage and purpose.
 
-  Above the artwork, the inscription
-  **FEDE E FORZA — MMXXVI** reinforces the philosophy
-  behind the collection: Faith and Strength.
+  The understated left-chest placement and clean, unprinted back create a balanced aesthetic that allows the signature artwork to speak through its simplicity.
 
-  The coordinating wide-leg panel pants complement
-  the expressive hoodie with architectural knee
-  detailing, a relaxed silhouette, and understated
-  antique gold lettering.
+  Crafted from heavyweight fabric, the classic boxy silhouette delivers a structured yet relaxed fit. Its generous proportions and dropped shoulders bring a contemporary edge to an otherwise timeless design.
 
-  Together, the pieces create a cohesive look that
-  balances bold artistic expression with minimalist
-  sophistication.
+  Versatile enough for everyday wear and refined enough for elevated streetwear styling, this piece is a signature essential for those who appreciate meaningful design without unnecessary excess.
 
-  Wear them together for a commanding statement or
-  style each piece independently to create your own
-  expression of individuality.
+  More than a logo, it is a symbol of identity — a quiet expression of who you are, what you carry, and the path you choose to follow.
 
-  ### Product Highlights
+  ### Design Highlights
 
-  - Complete two-piece matching hoodie and pants set
-  - Vintage-inspired sun-faded black finish
-  - Signature antique gold S. Cristoforo chest artwork
-  - Carry Your Purpose front inscription
-  - Intricate Renaissance-inspired back artwork
-  - Symbolic feathered headdress and golden globe imagery
-  - Fede e Forza — MMXXVI inscription
-  - Relaxed oversized hoodie silhouette
-  - Dropped shoulders and gathered hem detailing
-  - Subtle distressed sleeve accents
-  - Relaxed wide-leg panel pants
-  - Architectural knee panel construction
-  - Elastic waistbands and functional pockets
-  - Coordinated antique gold graphic detailing
-  - Versatile styling as a complete set or individual pieces
-  - Contemporary luxury streetwear aesthetic
+  - Signature S. Cristoforo left-chest emblem
+  - Crowned SC shield monogram
+  - Classical laurel wreath detailing
+  - Refined S. Cristoforo lettering
+  - EST. MMXXVI — honoring the founding year
+  - Minimalist European-inspired heraldic artwork
+  - Clean, unprinted back
+  - Heavyweight fabric
+  - Classic boxy streetwear silhouette
+  - Relaxed fit with dropped shoulders
+  - Signature interior neck branding
+  - Unisex design
+  - Available in white
+  - Sizes S–2XL
 
-  ### The Meaning Behind the Design
+  **Quiet Confidence. Timeless Identity. Unwavering Purpose.**
 
-  **Fede e Forza — Faith and Strength.**
+  *Fede · Forza · Proposito.*
 
-  The globe represents the responsibilities we carry.
-  The cross symbolizes conviction. The elaborate
-  feathered headdress reflects individuality, courage,
-  and the freedom to define one's own path.
-
-  Together, these elements tell a story of becoming —
-  embracing the weight of purpose without surrendering
-  the strength of identity.
-
-  Not simply an outfit, but an expression of the
-  person you are becoming.
-
-  **Rooted in Heritage. Defined by Individuality.
-  Driven by Purpose.**
-
-  **S. Cristoforo — Carry Your Purpose.**
+  HOUSE OF CRISTOFORO — EST. MMXXVI
   
   
 seo_description: >

@@ -1,7 +1,7 @@
 ---
 layout: product
 
-title: "S. Cristoforo — Fede e Forza Sunfade Panel Pants"
+title: "CRISTOFORO - FEDE E FORZA SUNFADE HOODIE & PANEL PANTS SET"
 slug: scristoforo-tee-047
 
 product_id: "SCT-047"
