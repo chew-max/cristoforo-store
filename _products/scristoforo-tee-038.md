@@ -69,7 +69,7 @@ description: |
   - Relaxed fit with dropped shoulders
   - Signature interior neck branding
   - Unisex design
-  - Available in white, black, and ivory
+  - Available in white
   - Sizes S–2XL
 
   **Quiet Confidence. Timeless Identity. Unwavering Purpose.**

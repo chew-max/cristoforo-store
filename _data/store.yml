@@ -51,11 +51,11 @@ policies:
 collections:
   - handle: mens
     title: "Mens"
-    description: "Everyday hoodies and apparel."
+    description: "Everyday mens apparel."
     
   - handle: womens
     title: "Womens"
-    description: "Everyday hoodies and apparel."
+    description: "Coming Soon!"
     
   - handle: shirts
     title: "Shirts"
@@ -63,23 +63,23 @@ collections:
     
   - handle: pants
     title: "Pants"
-    description: "Everyday tees and apparel."
+    description: "Everyday pants apparel."
 
   - handle: hoodies
     title: "Hoodies"
-    description: "Everyday hoodies and apparel."
+    description: "Everyday hoodies apparel."
     
   - handle: outerwear
     title: "Outerwear"
-    description: "Everyday hoodies and apparel."
+    description: "Everyday outerwear apparel."
     
   - handle: hats
     title: "Hats"
-    description: "Everyday hoodies and apparel."
+    description: "Everyday hats apparel."
     
   - handle: matching-sets
     title: "Matching Sets"
-    description: "Everyday tees and apparel."
+    description: "Everyday matching sets."
 
   - handle: best-sellers
     title: "Best Sellers"
@@ -130,7 +130,6 @@ collections:
       Love fiercely. Dream endlessly. Carry your purpose.
     image: "/assets/images/collections/sueno-de-amor.png"
     navigation_group: featured
-    
     
   
 homepage:
