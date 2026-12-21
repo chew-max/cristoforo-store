@@ -3777,3 +3777,36 @@ body.page-home .announcement-bar:hover p { animation-play-state: paused; }
 .free-shipping-progress.is-qualified .free-shipping-progress__message {
   font-weight: 700;
 }
+
+
+/* CONTACT FAQ ACCORDION */
+
+.contact-faq { padding: 90px 0 100px; background: #f5f5f3; color: #171717; }
+.contact-faq__inner { max-width: 900px; margin: 0 auto; }
+.contact-faq .contact-eyebrow { text-align: center; color: #8b7045; }
+.contact-faq h2 { margin: 0 0 18px; text-align: center; font-family: Cinzel, Georgia, serif; font-size: clamp(1.8rem, 4vw, 3.5rem); font-weight: 600; line-height: 1.2; }
+.contact-faq__intro { margin: 0 0 50px; text-align: center; color: #555; line-height: 1.7; }
+.contact-faq__item { border-top: 1px solid #171717; }
+.contact-faq__item:last-child { border-bottom: 1px solid #171717; }
+.contact-faq__item summary { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 24px 4px; cursor: pointer; list-style: none; font-size: 1rem; font-weight: 600; letter-spacing: 0.025em; line-height: 1.5; transition: color 0.2s ease; }
+.contact-faq__item summary::-webkit-details-marker { display: none; }
+.contact-faq__item summary::marker { content: none; }
+.contact-faq__item summary::after { content: ""; display: block; flex: 0 0 14px; width: 14px; height: 14px; border-right: 4px solid currentColor; border-bottom: 4px solid currentColor; transform: rotate(45deg); margin: -7px 6px 0 0; transition: transform 0.2s ease; }
+.contact-faq__item[open] summary::after { transform: rotate(225deg); margin-top: 7px; }
+.contact-faq__item summary:hover, .contact-faq__item[open] summary { color: #8b7045; }
+.contact-faq__item summary:focus-visible { outline: 2px solid #AD8B56; outline-offset: 4px; }
+.contact-faq__answer { padding: 8px 48px 36px; color: #444; font-size: 1rem; line-height: 1.9; }
+.contact-faq__answer p { margin: 0 0 20px; }
+.contact-faq__answer p:last-child { margin-bottom: 0; }
+.contact-faq__answer a { color: #8b7045; text-decoration: underline; text-underline-offset: 4px; }
+
+@media (max-width: 768px) {
+  .contact-faq { padding: 60px 0 70px; }
+  .contact-faq__intro { margin-bottom: 35px; }
+  .contact-faq__item summary { padding: 20px 2px; font-size: 0.95rem; gap: 16px; }
+  .contact-faq__answer { padding: 4px 16px 26px; font-size: 0.95rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-faq__item summary, .contact-faq__item summary::after { transition: none; }
+}
