@@ -6,8 +6,8 @@ slug: scristoforo-tee-007
 
 product_id: "SCT-007"
 
-featured: true
-badge: "FEATURED"
+featured: false
+badge: ""
 
 collections:
   - shirts
