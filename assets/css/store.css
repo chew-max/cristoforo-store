@@ -3810,3 +3810,34 @@ body.page-home .announcement-bar:hover p { animation-play-state: paused; }
 @media (prefers-reduced-motion: reduce) {
   .contact-faq__item summary, .contact-faq__item summary::after { transition: none; }
 }
+
+
+/* SC Social Media Icons */
+.site-footer__social {
+  align-items: center;
+  gap: 12px;
+}
+.site-footer__social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  color: #EDE2D4;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.site-footer__social a svg {
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+.site-footer__social a:hover,
+.site-footer__social a:focus-visible {
+  color: #AD8B56;
+}
+.site-footer__social a:focus-visible {
+  outline: 2px solid #AD8B56;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
