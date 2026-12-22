@@ -6,7 +6,7 @@ slug: scristoforo-tee-050
 
 product_id: "SCT-050"
 
-featured: false
+featured: true
 badge: "FEATURED"
 
 

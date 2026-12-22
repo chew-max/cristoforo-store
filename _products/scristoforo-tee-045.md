@@ -6,8 +6,8 @@ slug: scristoforo-tee-045
 
 product_id: "SCT-045"
 
-featured: true
-badge: "FEATURED"
+featured: false
+badge: ""
 
 
 collections:

@@ -6,14 +6,13 @@ slug: scristoforo-tee-010
 
 product_id: "SCT-010"
 
-featured: false
-badge: "BEST SELLER"
+featured: true
+badge: "FEATURED"
 
 collections:
   - shirts
   - best-sellers
   - mens
-  - signature-collection
   - carry-your-purpose
 
 image: /assets/images/products/scristoforo-tee-010/image14.webp
