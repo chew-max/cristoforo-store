@@ -11,7 +11,7 @@ featured: false
 
 collections:
   - shirts
-  - signature-collection
+  - memento-mori
   - mens
 
 image: /assets/images/products/scristoforo-tee-028/image1.webp

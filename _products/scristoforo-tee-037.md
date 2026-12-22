@@ -12,7 +12,7 @@ badge: "FEATURED"
 
 collections:
   - outerwear
-  - carry-your-purpose
+  - fede-e-forza
   - hoodies
   - mens
   - best-sellers

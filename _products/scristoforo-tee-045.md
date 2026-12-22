@@ -13,7 +13,7 @@ badge: "FEATURED"
 collections:
   - shirts
   - mens
-  - fede-e-forza
+  - memento-mori
   - best-sellers
 
 

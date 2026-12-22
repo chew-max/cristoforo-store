@@ -13,7 +13,7 @@ badge: BEST SELLER
 collections:
   - shirts
   - mens
-  - carry-your-purpose
+  - memento-mori
   - best-seller
 
 
