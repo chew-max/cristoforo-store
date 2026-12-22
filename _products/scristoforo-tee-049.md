@@ -6,8 +6,8 @@ slug: scristoforo-tee-049
 
 product_id: "SCT-049"
 
-featured: true
-badge: "FEATURED"
+featured: false
+badge: ""
 
 
 collections:
