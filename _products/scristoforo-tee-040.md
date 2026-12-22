@@ -13,7 +13,6 @@ collections:
   - shirts
   - mens
   - fede-e-forza
-  - sueno-de-amor
 
 
 image: /assets/images/products/scristoforo-tee-040/image9.webp
