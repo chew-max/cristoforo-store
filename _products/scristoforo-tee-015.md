@@ -7,6 +7,7 @@ slug: scristoforo-tee-015
 product_id: "SCT-015"
 
 featured: false
+published: false
 
 
 collections:

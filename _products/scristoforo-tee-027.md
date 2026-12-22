@@ -7,6 +7,7 @@ slug: scristoforo-tee-027
 product_id: "SCT-027"
 
 featured: false
+published: false
 
 
 collections:

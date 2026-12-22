@@ -7,6 +7,7 @@ slug: scristoforo-tee-020
 product_id: "SCT-020"
 
 featured: false
+published: false
 
 
 collections:

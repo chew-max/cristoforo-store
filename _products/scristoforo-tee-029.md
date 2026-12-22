@@ -7,6 +7,7 @@ slug: scristoforo-tee-029
 product_id: "SCT-029"
 
 featured: false
+published: false
 
 collections:
   - shirts

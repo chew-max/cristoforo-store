@@ -7,6 +7,7 @@ slug: scristoforo-tee-021
 product_id: "SCT-021"
 
 featured: false
+published: false
 badge: "BEST SELLER"
 
 collections:

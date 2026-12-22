@@ -7,6 +7,7 @@ slug: scristoforo-tee-026
 product_id: "SCT-026"
 
 featured: false
+published: false
 
 
 collections:

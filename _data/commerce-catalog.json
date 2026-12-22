@@ -2904,7 +2904,7 @@
           "size": "S",
           "color": "White"
         },
-        "available": true
+        "available": false
       },
       "XL||White": {
         "sku": "SCT-015-WHITE-XL",
@@ -2914,7 +2914,7 @@
           "color": "White",
           "size": "XL"
         },
-        "available": true
+        "available": false
       },
       "L||White": {
         "sku": "SCT-015-WHITE-L",
@@ -2924,7 +2924,7 @@
           "color": "White",
           "size": "L"
         },
-        "available": true
+        "available": false
       },
       "M||White": {
         "sku": "SCT-015-WHITE-M",
@@ -2934,7 +2934,7 @@
           "color": "White",
           "size": "M"
         },
-        "available": true
+        "available": false
       },
       "2XL||White": {
         "sku": "SCT-015-WHITE-2XL",
@@ -2944,7 +2944,7 @@
           "size": "2XL",
           "color": "White"
         },
-        "available": true
+        "available": false
       }
     },
     "variants": [
@@ -2956,7 +2956,7 @@
           "size": "S",
           "color": "White"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-015-WHITE-XL",
@@ -2966,7 +2966,7 @@
           "color": "White",
           "size": "XL"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-015-WHITE-L",
@@ -2976,7 +2976,7 @@
           "color": "White",
           "size": "L"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-015-WHITE-M",
@@ -2986,7 +2986,7 @@
           "color": "White",
           "size": "M"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-015-WHITE-2XL",
@@ -2996,7 +2996,7 @@
           "size": "2XL",
           "color": "White"
         },
-        "available": true
+        "available": false
       }
     ]
   },
@@ -3030,7 +3030,7 @@
           "size": "S",
           "color": "White"
         },
-        "available": true
+        "available": false
       },
       "XL||White": {
         "sku": "SCT-016-WHITE-XL",
@@ -3040,7 +3040,7 @@
           "color": "White",
           "size": "XL"
         },
-        "available": true
+        "available": false
       },
       "L||White": {
         "sku": "SCT-016-WHITE-L",
@@ -3050,7 +3050,7 @@
           "color": "White",
           "size": "L"
         },
-        "available": true
+        "available": false
       },
       "M||White": {
         "sku": "SCT-016-WHITE-M",
@@ -3060,7 +3060,7 @@
           "color": "White",
           "size": "M"
         },
-        "available": true
+        "available": false
       },
       "2XL||White": {
         "sku": "SCT-016-WHITE-2XL",
@@ -3070,7 +3070,7 @@
           "size": "2XL",
           "color": "White"
         },
-        "available": true
+        "available": false
       }
     },
     "variants": [
@@ -3082,7 +3082,7 @@
           "size": "S",
           "color": "White"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-016-WHITE-XL",
@@ -3092,7 +3092,7 @@
           "color": "White",
           "size": "XL"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-016-WHITE-L",
@@ -3102,7 +3102,7 @@
           "color": "White",
           "size": "L"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-016-WHITE-M",
@@ -3112,7 +3112,7 @@
           "color": "White",
           "size": "M"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-016-WHITE-2XL",
@@ -3122,7 +3122,7 @@
           "size": "2XL",
           "color": "White"
         },
-        "available": true
+        "available": false
       }
     ]
   },
@@ -3736,7 +3736,7 @@
           "size": "S",
           "color": "White"
         },
-        "available": true
+        "available": false
       },
       "XL||White": {
         "sku": "SCT-020-WHITE-XL",
@@ -3746,7 +3746,7 @@
           "color": "White",
           "size": "XL"
         },
-        "available": true
+        "available": false
       },
       "L||White": {
         "sku": "SCT-020-WHITE-L",
@@ -3756,7 +3756,7 @@
           "color": "White",
           "size": "L"
         },
-        "available": true
+        "available": false
       },
       "M||White": {
         "sku": "SCT-020-WHITE-M",
@@ -3766,7 +3766,7 @@
           "color": "White",
           "size": "M"
         },
-        "available": true
+        "available": false
       },
       "2XL||White": {
         "sku": "SCT-020-WHITE-2XL",
@@ -3776,7 +3776,7 @@
           "size": "2XL",
           "color": "White"
         },
-        "available": true
+        "available": false
       }
     },
     "variants": [
@@ -3788,7 +3788,7 @@
           "size": "S",
           "color": "White"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-020-WHITE-XL",
@@ -3798,7 +3798,7 @@
           "color": "White",
           "size": "XL"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-020-WHITE-L",
@@ -3808,7 +3808,7 @@
           "color": "White",
           "size": "L"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-020-WHITE-M",
@@ -3818,7 +3818,7 @@
           "color": "White",
           "size": "M"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-020-WHITE-2XL",
@@ -3828,7 +3828,7 @@
           "size": "2XL",
           "color": "White"
         },
-        "available": true
+        "available": false
       }
     ]
   },
@@ -3863,7 +3863,7 @@
           "size": "XL",
           "color": "Sand"
         },
-        "available": true
+        "available": false
       },
       "M||Sand": {
         "sku": "SCT-021-SAND-M",
@@ -3873,7 +3873,7 @@
           "color": "Sand",
           "size": "M"
         },
-        "available": true
+        "available": false
       },
       "S||White": {
         "sku": "SCT-021-WHITE-S",
@@ -3883,7 +3883,7 @@
           "size": "S",
           "color": "White"
         },
-        "available": true
+        "available": false
       },
       "XL||White": {
         "sku": "SCT-021-WHITE-XL",
@@ -3893,7 +3893,7 @@
           "color": "White",
           "size": "XL"
         },
-        "available": true
+        "available": false
       },
       "L||Sand": {
         "sku": "SCT-021-SAND-L",
@@ -3903,7 +3903,7 @@
           "size": "L",
           "color": "Sand"
         },
-        "available": true
+        "available": false
       },
       "S||Sand": {
         "sku": "SCT-021-SAND-S",
@@ -3913,7 +3913,7 @@
           "color": "Sand",
           "size": "S"
         },
-        "available": true
+        "available": false
       },
       "L||White": {
         "sku": "SCT-021-WHITE-L",
@@ -3923,7 +3923,7 @@
           "color": "White",
           "size": "L"
         },
-        "available": true
+        "available": false
       },
       "M||White": {
         "sku": "SCT-021-WHITE-M",
@@ -3933,7 +3933,7 @@
           "color": "White",
           "size": "M"
         },
-        "available": true
+        "available": false
       },
       "2XL||White": {
         "sku": "SCT-021-WHITE-2XL",
@@ -3943,7 +3943,7 @@
           "size": "2XL",
           "color": "White"
         },
-        "available": true
+        "available": false
       },
       "2XL||Sand": {
         "sku": "SCT-021-SAND-2XL",
@@ -3953,7 +3953,7 @@
           "color": "Sand",
           "size": "2XL"
         },
-        "available": true
+        "available": false
       }
     },
     "variants": [
@@ -3965,7 +3965,7 @@
           "size": "XL",
           "color": "Sand"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-021-SAND-M",
@@ -3975,7 +3975,7 @@
           "color": "Sand",
           "size": "M"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-021-WHITE-S",
@@ -3985,7 +3985,7 @@
           "size": "S",
           "color": "White"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-021-WHITE-XL",
@@ -3995,7 +3995,7 @@
           "color": "White",
           "size": "XL"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-021-SAND-L",
@@ -4005,7 +4005,7 @@
           "size": "L",
           "color": "Sand"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-021-SAND-S",
@@ -4015,7 +4015,7 @@
           "color": "Sand",
           "size": "S"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-021-WHITE-L",
@@ -4025,7 +4025,7 @@
           "color": "White",
           "size": "L"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-021-WHITE-M",
@@ -4035,7 +4035,7 @@
           "color": "White",
           "size": "M"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-021-WHITE-2XL",
@@ -4045,7 +4045,7 @@
           "size": "2XL",
           "color": "White"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-021-SAND-2XL",
@@ -4055,7 +4055,7 @@
           "color": "Sand",
           "size": "2XL"
         },
-        "available": true
+        "available": false
       }
     ]
   },
@@ -4897,7 +4897,7 @@
           "size": "XL",
           "color": "Sand"
         },
-        "available": true
+        "available": false
       },
       "M||Sand": {
         "sku": "SCT-026-SAND-M",
@@ -4907,7 +4907,7 @@
           "color": "Sand",
           "size": "M"
         },
-        "available": true
+        "available": false
       },
       "S||White": {
         "sku": "SCT-026-WHITE-S",
@@ -4917,7 +4917,7 @@
           "size": "S",
           "color": "White"
         },
-        "available": true
+        "available": false
       },
       "XL||White": {
         "sku": "SCT-026-WHITE-XL",
@@ -4927,7 +4927,7 @@
           "color": "White",
           "size": "XL"
         },
-        "available": true
+        "available": false
       },
       "L||Sand": {
         "sku": "SCT-026-SAND-L",
@@ -4937,7 +4937,7 @@
           "size": "L",
           "color": "Sand"
         },
-        "available": true
+        "available": false
       },
       "S||Sand": {
         "sku": "SCT-026-SAND-S",
@@ -4947,7 +4947,7 @@
           "color": "Sand",
           "size": "S"
         },
-        "available": true
+        "available": false
       },
       "L||White": {
         "sku": "SCT-026-WHITE-L",
@@ -4957,7 +4957,7 @@
           "color": "White",
           "size": "L"
         },
-        "available": true
+        "available": false
       },
       "M||White": {
         "sku": "SCT-026-WHITE-M",
@@ -4967,7 +4967,7 @@
           "color": "White",
           "size": "M"
         },
-        "available": true
+        "available": false
       },
       "2XL||White": {
         "sku": "SCT-026-WHITE-2XL",
@@ -4977,7 +4977,7 @@
           "size": "2XL",
           "color": "White"
         },
-        "available": true
+        "available": false
       },
       "2XL||Sand": {
         "sku": "SCT-026-SAND-2XL",
@@ -4987,7 +4987,7 @@
           "color": "Sand",
           "size": "2XL"
         },
-        "available": true
+        "available": false
       }
     },
     "variants": [
@@ -4999,7 +4999,7 @@
           "size": "XL",
           "color": "Sand"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-026-SAND-M",
@@ -5009,7 +5009,7 @@
           "color": "Sand",
           "size": "M"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-026-WHITE-S",
@@ -5019,7 +5019,7 @@
           "size": "S",
           "color": "White"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-026-WHITE-XL",
@@ -5029,7 +5029,7 @@
           "color": "White",
           "size": "XL"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-026-SAND-L",
@@ -5039,7 +5039,7 @@
           "size": "L",
           "color": "Sand"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-026-SAND-S",
@@ -5049,7 +5049,7 @@
           "color": "Sand",
           "size": "S"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-026-WHITE-L",
@@ -5059,7 +5059,7 @@
           "color": "White",
           "size": "L"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-026-WHITE-M",
@@ -5069,7 +5069,7 @@
           "color": "White",
           "size": "M"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-026-WHITE-2XL",
@@ -5079,7 +5079,7 @@
           "size": "2XL",
           "color": "White"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-026-SAND-2XL",
@@ -5089,7 +5089,7 @@
           "color": "Sand",
           "size": "2XL"
         },
-        "available": true
+        "available": false
       }
     ]
   },
@@ -5124,7 +5124,7 @@
           "size": "XL",
           "color": "Sand"
         },
-        "available": true
+        "available": false
       },
       "M||Sand": {
         "sku": "SCT-027-SAND-M",
@@ -5134,7 +5134,7 @@
           "color": "Sand",
           "size": "M"
         },
-        "available": true
+        "available": false
       },
       "S||White": {
         "sku": "SCT-027-WHITE-S",
@@ -5144,7 +5144,7 @@
           "size": "S",
           "color": "White"
         },
-        "available": true
+        "available": false
       },
       "XL||White": {
         "sku": "SCT-027-WHITE-XL",
@@ -5154,7 +5154,7 @@
           "color": "White",
           "size": "XL"
         },
-        "available": true
+        "available": false
       },
       "L||Sand": {
         "sku": "SCT-027-SAND-L",
@@ -5164,7 +5164,7 @@
           "size": "L",
           "color": "Sand"
         },
-        "available": true
+        "available": false
       },
       "S||Sand": {
         "sku": "SCT-027-SAND-S",
@@ -5174,7 +5174,7 @@
           "color": "Sand",
           "size": "S"
         },
-        "available": true
+        "available": false
       },
       "L||White": {
         "sku": "SCT-027-WHITE-L",
@@ -5184,7 +5184,7 @@
           "color": "White",
           "size": "L"
         },
-        "available": true
+        "available": false
       },
       "M||White": {
         "sku": "SCT-027-WHITE-M",
@@ -5194,7 +5194,7 @@
           "color": "White",
           "size": "M"
         },
-        "available": true
+        "available": false
       },
       "2XL||White": {
         "sku": "SCT-027-WHITE-2XL",
@@ -5204,7 +5204,7 @@
           "size": "2XL",
           "color": "White"
         },
-        "available": true
+        "available": false
       },
       "2XL||Sand": {
         "sku": "SCT-027-SAND-2XL",
@@ -5214,7 +5214,7 @@
           "color": "Sand",
           "size": "2XL"
         },
-        "available": true
+        "available": false
       }
     },
     "variants": [
@@ -5226,7 +5226,7 @@
           "size": "XL",
           "color": "Sand"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-027-SAND-M",
@@ -5236,7 +5236,7 @@
           "color": "Sand",
           "size": "M"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-027-WHITE-S",
@@ -5246,7 +5246,7 @@
           "size": "S",
           "color": "White"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-027-WHITE-XL",
@@ -5256,7 +5256,7 @@
           "color": "White",
           "size": "XL"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-027-SAND-L",
@@ -5266,7 +5266,7 @@
           "size": "L",
           "color": "Sand"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-027-SAND-S",
@@ -5276,7 +5276,7 @@
           "color": "Sand",
           "size": "S"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-027-WHITE-L",
@@ -5286,7 +5286,7 @@
           "color": "White",
           "size": "L"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-027-WHITE-M",
@@ -5296,7 +5296,7 @@
           "color": "White",
           "size": "M"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-027-WHITE-2XL",
@@ -5306,7 +5306,7 @@
           "size": "2XL",
           "color": "White"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-027-SAND-2XL",
@@ -5316,7 +5316,7 @@
           "color": "Sand",
           "size": "2XL"
         },
-        "available": true
+        "available": false
       }
     ]
   },
@@ -5578,7 +5578,7 @@
           "size": "XL",
           "color": "Sand"
         },
-        "available": true
+        "available": false
       },
       "M||Sand": {
         "sku": "SCT-029-SAND-M",
@@ -5588,7 +5588,7 @@
           "color": "Sand",
           "size": "M"
         },
-        "available": true
+        "available": false
       },
       "S||White": {
         "sku": "SCT-029-WHITE-S",
@@ -5598,7 +5598,7 @@
           "size": "S",
           "color": "White"
         },
-        "available": true
+        "available": false
       },
       "XL||White": {
         "sku": "SCT-029-WHITE-XL",
@@ -5608,7 +5608,7 @@
           "color": "White",
           "size": "XL"
         },
-        "available": true
+        "available": false
       },
       "L||Sand": {
         "sku": "SCT-029-SAND-L",
@@ -5618,7 +5618,7 @@
           "size": "L",
           "color": "Sand"
         },
-        "available": true
+        "available": false
       },
       "S||Sand": {
         "sku": "SCT-029-SAND-S",
@@ -5628,7 +5628,7 @@
           "color": "Sand",
           "size": "S"
         },
-        "available": true
+        "available": false
       },
       "L||White": {
         "sku": "SCT-029-WHITE-L",
@@ -5638,7 +5638,7 @@
           "color": "White",
           "size": "L"
         },
-        "available": true
+        "available": false
       },
       "M||White": {
         "sku": "SCT-029-WHITE-M",
@@ -5648,7 +5648,7 @@
           "color": "White",
           "size": "M"
         },
-        "available": true
+        "available": false
       },
       "2XL||White": {
         "sku": "SCT-029-WHITE-2XL",
@@ -5658,7 +5658,7 @@
           "size": "2XL",
           "color": "White"
         },
-        "available": true
+        "available": false
       },
       "2XL||Sand": {
         "sku": "SCT-029-SAND-2XL",
@@ -5668,7 +5668,7 @@
           "color": "Sand",
           "size": "2XL"
         },
-        "available": true
+        "available": false
       }
     },
     "variants": [
@@ -5680,7 +5680,7 @@
           "size": "XL",
           "color": "Sand"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-029-SAND-M",
@@ -5690,7 +5690,7 @@
           "color": "Sand",
           "size": "M"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-029-WHITE-S",
@@ -5700,7 +5700,7 @@
           "size": "S",
           "color": "White"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-029-WHITE-XL",
@@ -5710,7 +5710,7 @@
           "color": "White",
           "size": "XL"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-029-SAND-L",
@@ -5720,7 +5720,7 @@
           "size": "L",
           "color": "Sand"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-029-SAND-S",
@@ -5730,7 +5730,7 @@
           "color": "Sand",
           "size": "S"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-029-WHITE-L",
@@ -5740,7 +5740,7 @@
           "color": "White",
           "size": "L"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-029-WHITE-M",
@@ -5750,7 +5750,7 @@
           "color": "White",
           "size": "M"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-029-WHITE-2XL",
@@ -5760,7 +5760,7 @@
           "size": "2XL",
           "color": "White"
         },
-        "available": true
+        "available": false
       },
       {
         "sku": "SCT-029-SAND-2XL",
@@ -5770,7 +5770,7 @@
           "color": "Sand",
           "size": "2XL"
         },
-        "available": true
+        "available": false
       }
     ]
   },
