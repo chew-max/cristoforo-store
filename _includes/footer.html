@@ -51,6 +51,14 @@
   {% assign has_social = true %}
 {% endif %}
 
+{% if site.data.store.social.twitter and site.data.store.social.twitter != "" %}
+  {% assign has_social = true %}
+{% endif %}
+
+{% if site.data.store.social.linkedin and site.data.store.social.linkedin != "" %}
+  {% assign has_social = true %}
+{% endif %}
+
 {% if has_social %}
 
   <nav
@@ -91,6 +99,18 @@
     {% if site.data.store.social.pinterest and site.data.store.social.pinterest != "" %}
       <a href="{{ site.data.store.social.pinterest }}" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" role="img" aria-label="Pinterest"><path d="M12 0a12 12 0 0 0-4.37 23.18c-.1-.94-.19-2.38.04-3.41l1.41-5.96s-.36-.72-.36-1.78c0-1.67.97-2.92 2.17-2.92 1.03 0 1.52.77 1.52 1.69 0 1.03-.65 2.57-.99 4-.28 1.2.6 2.17 1.78 2.17 2.14 0 3.78-2.26 3.78-5.51 0-2.88-2.07-4.89-5.03-4.89-3.43 0-5.44 2.57-5.44 5.23 0 1.04.4 2.15.9 2.75.1.12.11.22.08.34l-.34 1.36c-.05.22-.18.27-.41.16-1.51-.7-2.45-2.9-2.45-4.67 0-3.81 2.77-7.31 7.98-7.31 4.19 0 7.45 2.99 7.45 6.98 0 4.16-2.62 7.51-6.26 7.51-1.22 0-2.37-.64-2.77-1.39l-.75 2.86c-.27 1.04-1 2.34-1.49 3.13A12 12 0 1 0 12 0z"/></svg>
+      </a>
+    {% endif %}
+
+    {% if site.data.store.social.twitter and site.data.store.social.twitter != "" %}
+      <a href="{{ site.data.store.social.twitter }}" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" role="img" aria-label="X"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.64 7.584H.47l8.6-9.835L0 1.154h7.594l5.243 6.932zM17.61 20.644h2.039L6.488 3.24H4.3z"/></svg>
+      </a>
+    {% endif %}
+
+    {% if site.data.store.social.linkedin and site.data.store.social.linkedin != "" %}
+      <a href="{{ site.data.store.social.linkedin }}" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" role="img" aria-label="LinkedIn"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V8.997h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.266 2.37 4.266 5.455v6.289zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM7.119 20.452H3.555V8.997h3.564zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0z"/></svg>
       </a>
     {% endif %}
 
