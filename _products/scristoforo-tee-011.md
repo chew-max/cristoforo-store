@@ -7,11 +7,10 @@ slug: scristoforo-tee-011
 product_id: "SCT-011"
 
 featured: false
-badge: "BEST SELLER"
+
 
 collections:
   - outerwear
-  - best-sellers
   - hoodies
   - mens
   - carry-your-purpose

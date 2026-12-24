@@ -13,7 +13,7 @@ badge: "MATCHING SET"
 collections:
   - womens
   - signature-collection
-  - best-sellers
+
 
 image: /assets/images/products/scristoforo-tee-059/image3.webp
 

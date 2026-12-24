@@ -7,11 +7,10 @@ slug: scristoforo-tee-007
 product_id: "SCT-007"
 
 featured: false
-badge: ""
+
 
 collections:
   - shirts
-  - best-sellers
   - mens
   - fede-e-forza
 
