@@ -19,6 +19,7 @@ collections:
 image: /assets/images/products/scristoforo-tee-033/s-cristoforo-tracksuit.webp
 
 images:
+  - /assets/images/products/scristoforo-tee-033/s-cristoforo-tracksuit.webp
   - /assets/images/products/shared/2741b11865d37b09eae1a5bcbe487bb50778eab5726348ac7fd80e0991884079.webp
   - /assets/images/products/shared/5a6b9666ff1ae11a80246b2a543caf7b49fd950487b626b6cb39bb2935320642.webp
   - /assets/images/products/shared/2cb3069eaa0749fe0149d85cea556a68ee9d4c1ae0f3771f4be1886b55510741.webp
