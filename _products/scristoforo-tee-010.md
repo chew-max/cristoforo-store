@@ -6,8 +6,8 @@ slug: scristoforo-tee-010
 
 product_id: "SCT-010"
 
-featured: true
-badge: "FEATURED"
+featured: false
+badge: "BEST SELLER"
 
 collections:
   - shirts

@@ -6,7 +6,7 @@ slug: scristoforo-tee-033
 
 product_id: "SCT-033"
 
-featured: false
+featured: true
 badge: "MATCHING SET"
 
 collections:
@@ -16,7 +16,7 @@ collections:
   - matching-sets
 
 
-image: /assets/images/products/shared/2741b11865d37b09eae1a5bcbe487bb50778eab5726348ac7fd80e0991884079.webp
+image: /assets/images/products/scristoforo-tee-033/s-cristoforo-tracksuit.webp
 
 images:
   - /assets/images/products/shared/2741b11865d37b09eae1a5bcbe487bb50778eab5726348ac7fd80e0991884079.webp
