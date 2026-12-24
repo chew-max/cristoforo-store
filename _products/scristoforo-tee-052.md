@@ -7,7 +7,7 @@ slug: scristoforo-tee-052
 product_id: "SCT-052"
 
 featured: false
-badge: ""
+
 
 
 collections:
