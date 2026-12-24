@@ -140,8 +140,8 @@ homepage:
     eyebrow: "HOUSE OF CRISTOFORO"
     heading: "CARRY YOUR PURPOSE"
     text: "S. Cristoforo is a contemporary fashion house where classical artistry, sacred heritage and modern streetwear converge. Rooted in symbolism and driven by purpose, each collection explores the relationship between identity, strength and human expression."
-    button_label: "Shop the Collection"
-    button_url: "/shop/"
+    button_label: "Shop Signature Collection"
+    button_url: "/collections/?collection=signature-collection"
     image: "/assets/images/home/hero.png"
 
   featured:
