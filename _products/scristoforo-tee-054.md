@@ -7,7 +7,7 @@ slug: scristoforo-tee-054
 product_id: "SCT-054"
 
 featured: false
-badge: ""
+
 
 
 collections:
@@ -15,11 +15,11 @@ collections:
   - sueno-de-amor
 
 
-image: /assets/images/products/scristoforo-tee-054/image2.webp
+image: /assets/images/products/scristoforo-tee-054/image1.webp
 
 images:
   - /assets/images/products/scristoforo-tee-054/image5.webp
-  - /assets/images/products/scristoforo-tee-054/image1.webp
+  - /assets/images/products/scristoforo-tee-054/image2.webp
   - /assets/images/products/scristoforo-tee-054/image3.webp
   - /assets/images/products/scristoforo-tee-054/image4.webp
 
