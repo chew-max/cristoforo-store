@@ -7,7 +7,7 @@ slug: scristoforo-tee-003
 product_id: "SCT-003"
 
 featured: false
-badge: "SIGNATURE COLLECTION"
+
 
 collections:
   - shirts

@@ -1,7 +1,7 @@
 ---
 layout: product
 
-title: "S. CRISTOFORO FEDE FORZA PROPOSITO HIGH WAIST SHORTS"
+title: "S. CRISTOFORO SIGNATURE HIGH WAIST SHORTS"
 slug: scristoforo-tee-055
 
 product_id: "SCT-055"
@@ -12,7 +12,7 @@ badge: "1/2 SET"
 
 collections:
   - womens
-  - fede-e-forza
+  - signature-collection
 
 
 image: /assets/images/products/scristoforo-tee-055/image3.webp
