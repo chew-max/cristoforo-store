@@ -15,11 +15,11 @@ collections:
   - sueno-de-amor
 
 
-image: /assets/images/products/scristoforo-tee-054/image1.webp
+image: /assets/images/products/scristoforo-tee-054/image2.webp
 
 images:
   - /assets/images/products/scristoforo-tee-054/image5.webp
-  - /assets/images/products/scristoforo-tee-054/image2.webp
+  - /assets/images/products/scristoforo-tee-054/image1.webp
   - /assets/images/products/scristoforo-tee-054/image3.webp
   - /assets/images/products/scristoforo-tee-054/image4.webp
 
