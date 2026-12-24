@@ -11,7 +11,7 @@ badge: "MATCHING SET"
 
 
 collections:
-  - hats
+  - womens
   - signature-collection
   - best-sellers
 
