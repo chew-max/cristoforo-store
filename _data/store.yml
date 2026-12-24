@@ -153,8 +153,8 @@ homepage:
     eyebrow: "FAITH · STRENGTH · PURPOSE"
     heading: "More Than What You Wear."
     text: "Rootedin faith. Driven by purpose. Crafted for those who carry their beliefs with confidence and live with intention."
-    button_label: "Shop"
-    button_url: "/shop/"
+    button_label: "Shop Faith and Strength"
+    button_url: "/collections/?collection=fede-e-forza"
     image: "/assets/images/home/promo.png"
 
   benefits:
