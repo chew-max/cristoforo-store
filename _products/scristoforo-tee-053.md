@@ -7,7 +7,7 @@ slug: scristoforo-tee-053
 product_id: "SCT-053"
 
 featured: false
-badge: ""
+
 
 
 collections:
@@ -15,12 +15,13 @@ collections:
   - signature-collection
 
 
-image: /assets/images/products/scristoforo-tee-053/image4.webp
+image: /assets/images/products/scristoforo-tee-053/image1.webp
 
 images:
   - /assets/images/products/scristoforo-tee-053/image1.webp
   - /assets/images/products/scristoforo-tee-053/image2.webp
   - /assets/images/products/scristoforo-tee-053/image3.webp
+  - /assets/images/products/scristoforo-tee-053/image4.webp
 
 
 
