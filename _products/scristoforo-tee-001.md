@@ -7,11 +7,10 @@ slug: scristoforo-tee-001
 product_id: "SCT-001"
 
 featured: false
-badge: "BEST SELLER"
+
 
 collections:
   - shirts
-  - best-sellers
   - fede-e-forza
   - mens
 

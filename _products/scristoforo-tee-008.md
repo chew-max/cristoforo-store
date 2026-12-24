@@ -12,7 +12,6 @@ badge: "1/2 SET"
 
 collections:
   - outerwear
-  - best-sellers
   - fede-e-forza
   - mens
   - hoodies
