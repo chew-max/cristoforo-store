@@ -97,5 +97,5 @@ description: |
   
   
 seo_description: >
-  S. CRISTOFORO SUENO DE AMOR WOMEN'S SLIM CROP TEE
+  S. CRISTOFORO SUENO DE AMOR WOMEN'S SLIM CROP TEE.
 ---
