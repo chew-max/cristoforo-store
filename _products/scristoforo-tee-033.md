@@ -102,5 +102,5 @@ description: |
   *Fede · Forza · Proposito.*
 
 seo_description: >
-  A signature two-piece color-block tracksuit featuring antique-gold S. Cristoforo lettering
+  A signature two-piece color-block tracksuit featuring antique-gold S. Cristoforo lettering 
 ---
