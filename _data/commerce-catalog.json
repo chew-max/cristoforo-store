@@ -9067,5 +9067,1328 @@
         "available": true
       }
     ]
+  },
+  "SCT-052": {
+    "product_id": "SCT-052",
+    "name": "S. CRISTOFORO — SIGNATURE HERITAGE TRUCKER CAP",
+    "price": 39.99,
+    "price_cents": 3999,
+    "option_names": [
+      "size",
+      "color"
+    ],
+    "option_values": {
+      "size": [
+        "One size"
+      ],
+      "color": [
+        "Black"
+      ]
+    },
+    "variant_index": {
+      "One size||Black": {
+        "sku": "SCT-052-BLACK-ONE-SIZE",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "size": "One size",
+          "color": "Black"
+        },
+        "available": true
+      }
+    },
+    "variants": [
+      {
+        "sku": "SCT-052-BLACK-ONE-SIZE",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "size": "One size",
+          "color": "Black"
+        },
+        "available": true
+      }
+    ]
+  },
+  "SCT-053": {
+    "product_id": "SCT-053",
+    "name": "S. CRISTOFORO — HOC MOTORSPORT HERITAGE TRUCKER CAP",
+    "price": 39.99,
+    "price_cents": 3999,
+    "option_names": [
+      "size",
+      "color"
+    ],
+    "option_values": {
+      "size": [
+        "One size"
+      ],
+      "color": [
+        "Kelly/ White/ Kelly"
+      ]
+    },
+    "variant_index": {
+      "One size||Kelly/ White/ Kelly": {
+        "sku": "SCT-053-KELLY-WHITE-KELLY-ONE-SIZE",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "size": "One size",
+          "color": "Kelly/ White/ Kelly"
+        },
+        "available": true
+      }
+    },
+    "variants": [
+      {
+        "sku": "SCT-053-KELLY-WHITE-KELLY-ONE-SIZE",
+        "price": 39.99,
+        "price_cents": 3999,
+        "options": {
+          "size": "One size",
+          "color": "Kelly/ White/ Kelly"
+        },
+        "available": true
+      }
+    ]
+  },
+  "SCT-054": {
+    "product_id": "SCT-054",
+    "name": "S. CRISTOFORO — SUENO DE AMOR WOMEN'S SLIM CROP TEE",
+    "price": 29.99,
+    "price_cents": 2999,
+    "option_names": [
+      "size",
+      "color"
+    ],
+    "option_values": {
+      "size": [
+        "S",
+        "XL",
+        "L",
+        "M",
+        "2XL",
+        "3XL",
+        "4XL",
+        "5XL"
+      ],
+      "color": [
+        "White"
+      ]
+    },
+    "variant_index": {
+      "S||White": {
+        "sku": "SCT-054-WHITE-S",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "S",
+          "color": "White"
+        },
+        "available": true
+      },
+      "XL||White": {
+        "sku": "SCT-054-WHITE-XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "color": "White",
+          "size": "XL"
+        },
+        "available": true
+      },
+      "L||White": {
+        "sku": "SCT-054-WHITE-L",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "color": "White",
+          "size": "L"
+        },
+        "available": true
+      },
+      "M||White": {
+        "sku": "SCT-054-WHITE-M",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "color": "White",
+          "size": "M"
+        },
+        "available": true
+      },
+      "2XL||White": {
+        "sku": "SCT-054-WHITE-2XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "2XL",
+          "color": "White"
+        },
+        "available": true
+      },
+      "3XL||White": {
+        "sku": "SCT-054-WHITE-3XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "color": "White",
+          "size": "3XL"
+        },
+        "available": true
+      },
+      "4XL||White": {
+        "sku": "SCT-054-WHITE-4XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "4XL",
+          "color": "White"
+        },
+        "available": true
+      },
+      "5XL||White": {
+        "sku": "SCT-054-WHITE-5XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "5XL",
+          "color": "White"
+        },
+        "available": true
+      }
+    },
+    "variants": [
+      {
+        "sku": "SCT-054-WHITE-S",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "S",
+          "color": "White"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-054-WHITE-XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "color": "White",
+          "size": "XL"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-054-WHITE-L",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "color": "White",
+          "size": "L"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-054-WHITE-M",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "color": "White",
+          "size": "M"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-054-WHITE-2XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "2XL",
+          "color": "White"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-054-WHITE-3XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "color": "White",
+          "size": "3XL"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-054-WHITE-4XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "4XL",
+          "color": "White"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-054-WHITE-5XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "5XL",
+          "color": "White"
+        },
+        "available": true
+      }
+    ]
+  },
+  "SCT-055": {
+    "product_id": "SCT-055",
+    "name": "S. CRISTOFORO — FEDE FORZA PROPOSITO HIGH WAIST SHORTS BLACK",
+    "price": 29.99,
+    "price_cents": 2999,
+    "option_names": [
+      "size",
+      "material"
+    ],
+    "option_values": {
+      "size": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "material": [
+        "Brushed Faux Suede"
+      ]
+    },
+    "variant_index": {
+      "XS||Brushed Faux Suede": {
+        "sku": "SCT-055-BRUSHED-FAUX-SUEDE-XS",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "XS",
+          "material": "Brushed Faux Suede"
+        },
+        "available": true
+      },
+      "S||Brushed Faux Suede": {
+        "sku": "SCT-055-BRUSHED-FAUX-SUEDE-S",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "S",
+          "material": "Brushed Faux Suede"
+        },
+        "available": true
+      },
+      "M||Brushed Faux Suede": {
+        "sku": "SCT-055-BRUSHED-FAUX-SUEDE-M",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "M",
+          "material": "Brushed Faux Suede"
+        },
+        "available": true
+      },
+      "L||Brushed Faux Suede": {
+        "sku": "SCT-055-BRUSHED-FAUX-SUEDE-L",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "L",
+          "material": "Brushed Faux Suede"
+        },
+        "available": true
+      },
+      "XL||Brushed Faux Suede": {
+        "sku": "SCT-055-BRUSHED-FAUX-SUEDE-XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "XL",
+          "material": "Brushed Faux Suede"
+        },
+        "available": true
+      },
+      "2XL||Brushed Faux Suede": {
+        "sku": "SCT-055-BRUSHED-FAUX-SUEDE-2XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "2XL",
+          "material": "Brushed Faux Suede"
+        },
+        "available": true
+      }
+    },
+    "variants": [
+      {
+        "sku": "SCT-055-BRUSHED-FAUX-SUEDE-XS",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "XS",
+          "material": "Brushed Faux Suede"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-055-BRUSHED-FAUX-SUEDE-S",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "S",
+          "material": "Brushed Faux Suede"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-055-BRUSHED-FAUX-SUEDE-M",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "M",
+          "material": "Brushed Faux Suede"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-055-BRUSHED-FAUX-SUEDE-L",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "L",
+          "material": "Brushed Faux Suede"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-055-BRUSHED-FAUX-SUEDE-XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "XL",
+          "material": "Brushed Faux Suede"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-055-BRUSHED-FAUX-SUEDE-2XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "2XL",
+          "material": "Brushed Faux Suede"
+        },
+        "available": true
+      }
+    ]
+  },
+  "SCT-056": {
+    "product_id": "SCT-056",
+    "name": "S. CRISTOFORO —  SUENO DE AMOR WOMEN'S SLIM CROP TEE BLACK",
+    "price": 29.99,
+    "price_cents": 2999,
+    "option_names": [
+      "color",
+      "size"
+    ],
+    "option_values": {
+      "color": [
+        "Black"
+      ],
+      "size": [
+        "M",
+        "S",
+        "L",
+        "XL",
+        "2XL",
+        "3XL",
+        "4XL",
+        "5XL"
+      ]
+    },
+    "variant_index": {
+      "Black||M": {
+        "sku": "SCT-056-BLACK-M",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "color": "Black",
+          "size": "M"
+        },
+        "available": true
+      },
+      "Black||S": {
+        "sku": "SCT-056-BLACK-S",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "S",
+          "color": "Black"
+        },
+        "available": true
+      },
+      "Black||L": {
+        "sku": "SCT-056-BLACK-L",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "color": "Black",
+          "size": "L"
+        },
+        "available": true
+      },
+      "Black||XL": {
+        "sku": "SCT-056-BLACK-XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "color": "Black",
+          "size": "XL"
+        },
+        "available": true
+      },
+      "Black||2XL": {
+        "sku": "SCT-056-BLACK-2XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "color": "Black",
+          "size": "2XL"
+        },
+        "available": true
+      },
+      "Black||3XL": {
+        "sku": "SCT-056-BLACK-3XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "3XL",
+          "color": "Black"
+        },
+        "available": true
+      },
+      "Black||4XL": {
+        "sku": "SCT-056-BLACK-4XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "color": "Black",
+          "size": "4XL"
+        },
+        "available": true
+      },
+      "Black||5XL": {
+        "sku": "SCT-056-BLACK-5XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "color": "Black",
+          "size": "5XL"
+        },
+        "available": true
+      }
+    },
+    "variants": [
+      {
+        "sku": "SCT-056-BLACK-M",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "color": "Black",
+          "size": "M"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-056-BLACK-S",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "S",
+          "color": "Black"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-056-BLACK-L",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "color": "Black",
+          "size": "L"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-056-BLACK-XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "color": "Black",
+          "size": "XL"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-056-BLACK-2XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "color": "Black",
+          "size": "2XL"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-056-BLACK-3XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "3XL",
+          "color": "Black"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-056-BLACK-4XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "color": "Black",
+          "size": "4XL"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-056-BLACK-5XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "color": "Black",
+          "size": "5XL"
+        },
+        "available": true
+      }
+    ]
+  },
+  "SCT-057": {
+    "product_id": "SCT-057",
+    "name": "S. CRISTOFORO — FEDE FORZA PROPOSITO HIGH WAIST SHORTS WHITE",
+    "price": 29.99,
+    "price_cents": 2999,
+    "option_names": [
+      "size",
+      "material"
+    ],
+    "option_values": {
+      "size": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "material": [
+        "Brushed Faux Suede"
+      ]
+    },
+    "variant_index": {
+      "XS||Brushed Faux Suede": {
+        "sku": "SCT-057-BRUSHED-FAUX-SUEDE-XS",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "XS",
+          "material": "Brushed Faux Suede"
+        },
+        "available": true
+      },
+      "S||Brushed Faux Suede": {
+        "sku": "SCT-057-BRUSHED-FAUX-SUEDE-S",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "S",
+          "material": "Brushed Faux Suede"
+        },
+        "available": true
+      },
+      "M||Brushed Faux Suede": {
+        "sku": "SCT-057-BRUSHED-FAUX-SUEDE-M",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "M",
+          "material": "Brushed Faux Suede"
+        },
+        "available": true
+      },
+      "L||Brushed Faux Suede": {
+        "sku": "SCT-057-BRUSHED-FAUX-SUEDE-L",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "L",
+          "material": "Brushed Faux Suede"
+        },
+        "available": true
+      },
+      "XL||Brushed Faux Suede": {
+        "sku": "SCT-057-BRUSHED-FAUX-SUEDE-XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "XL",
+          "material": "Brushed Faux Suede"
+        },
+        "available": true
+      },
+      "2XL||Brushed Faux Suede": {
+        "sku": "SCT-057-BRUSHED-FAUX-SUEDE-2XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "2XL",
+          "material": "Brushed Faux Suede"
+        },
+        "available": true
+      }
+    },
+    "variants": [
+      {
+        "sku": "SCT-057-BRUSHED-FAUX-SUEDE-XS",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "XS",
+          "material": "Brushed Faux Suede"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-057-BRUSHED-FAUX-SUEDE-S",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "S",
+          "material": "Brushed Faux Suede"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-057-BRUSHED-FAUX-SUEDE-M",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "M",
+          "material": "Brushed Faux Suede"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-057-BRUSHED-FAUX-SUEDE-L",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "L",
+          "material": "Brushed Faux Suede"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-057-BRUSHED-FAUX-SUEDE-XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "XL",
+          "material": "Brushed Faux Suede"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-057-BRUSHED-FAUX-SUEDE-2XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "2XL",
+          "material": "Brushed Faux Suede"
+        },
+        "available": true
+      }
+    ]
+  },
+  "SCT-058": {
+    "product_id": "SCT-058",
+    "name": "S. CRISTOFORO —SIGNATURE CREST LAYERED YOGA TANK",
+    "price": 29.99,
+    "price_cents": 2999,
+    "option_names": [
+      "size",
+      "color"
+    ],
+    "option_values": {
+      "size": [
+        "S",
+        "XL",
+        "L",
+        "M",
+        "2XL",
+        "3XL",
+        "4XL",
+        "5XL"
+      ],
+      "color": [
+        "White"
+      ]
+    },
+    "variant_index": {
+      "S||White": {
+        "sku": "SCT-058-WHITE-S",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "S",
+          "color": "White"
+        },
+        "available": true
+      },
+      "XL||White": {
+        "sku": "SCT-058-WHITE-XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "color": "White",
+          "size": "XL"
+        },
+        "available": true
+      },
+      "L||White": {
+        "sku": "SCT-058-WHITE-L",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "color": "White",
+          "size": "L"
+        },
+        "available": true
+      },
+      "M||White": {
+        "sku": "SCT-058-WHITE-M",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "color": "White",
+          "size": "M"
+        },
+        "available": true
+      },
+      "2XL||White": {
+        "sku": "SCT-058-WHITE-2XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "2XL",
+          "color": "White"
+        },
+        "available": true
+      },
+      "3XL||White": {
+        "sku": "SCT-058-WHITE-3XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "color": "White",
+          "size": "3XL"
+        },
+        "available": true
+      },
+      "4XL||White": {
+        "sku": "SCT-058-WHITE-4XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "4XL",
+          "color": "White"
+        },
+        "available": true
+      },
+      "5XL||White": {
+        "sku": "SCT-058-WHITE-5XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "5XL",
+          "color": "White"
+        },
+        "available": true
+      }
+    },
+    "variants": [
+      {
+        "sku": "SCT-058-WHITE-S",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "S",
+          "color": "White"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-058-WHITE-XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "color": "White",
+          "size": "XL"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-058-WHITE-L",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "color": "White",
+          "size": "L"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-058-WHITE-M",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "color": "White",
+          "size": "M"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-058-WHITE-2XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "2XL",
+          "color": "White"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-058-WHITE-3XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "color": "White",
+          "size": "3XL"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-058-WHITE-4XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "4XL",
+          "color": "White"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-058-WHITE-5XL",
+        "price": 29.99,
+        "price_cents": 2999,
+        "options": {
+          "size": "5XL",
+          "color": "White"
+        },
+        "available": true
+      }
+    ]
+  },
+  "SCT-059": {
+    "product_id": "SCT-059",
+    "name": "S. CRISTOFORO — FEDE · FORZA · PROPOSITO ACTIVEWEAR SET",
+    "price": 49.99,
+    "price_cents": 4999,
+    "option_names": [
+      "size",
+      "color"
+    ],
+    "option_values": {
+      "size": [
+        "S",
+        "XL",
+        "L",
+        "M",
+        "2XL",
+        "3XL",
+        "4XL",
+        "5XL"
+      ],
+      "color": [
+        "White"
+      ]
+    },
+    "variant_index": {
+      "S||White": {
+        "sku": "SCT-059-WHITE-S",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "size": "S",
+          "color": "White"
+        },
+        "available": true
+      },
+      "XL||White": {
+        "sku": "SCT-059-WHITE-XL",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "color": "White",
+          "size": "XL"
+        },
+        "available": true
+      },
+      "L||White": {
+        "sku": "SCT-059-WHITE-L",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "color": "White",
+          "size": "L"
+        },
+        "available": true
+      },
+      "M||White": {
+        "sku": "SCT-059-WHITE-M",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "color": "White",
+          "size": "M"
+        },
+        "available": true
+      },
+      "2XL||White": {
+        "sku": "SCT-059-WHITE-2XL",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "size": "2XL",
+          "color": "White"
+        },
+        "available": true
+      },
+      "3XL||White": {
+        "sku": "SCT-059-WHITE-3XL",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "color": "White",
+          "size": "3XL"
+        },
+        "available": true
+      },
+      "4XL||White": {
+        "sku": "SCT-059-WHITE-4XL",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "size": "4XL",
+          "color": "White"
+        },
+        "available": true
+      },
+      "5XL||White": {
+        "sku": "SCT-059-WHITE-5XL",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "size": "5XL",
+          "color": "White"
+        },
+        "available": true
+      }
+    },
+    "variants": [
+      {
+        "sku": "SCT-059-WHITE-S",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "size": "S",
+          "color": "White"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-059-WHITE-XL",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "color": "White",
+          "size": "XL"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-059-WHITE-L",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "color": "White",
+          "size": "L"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-059-WHITE-M",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "color": "White",
+          "size": "M"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-059-WHITE-2XL",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "size": "2XL",
+          "color": "White"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-059-WHITE-3XL",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "color": "White",
+          "size": "3XL"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-059-WHITE-4XL",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "size": "4XL",
+          "color": "White"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-059-WHITE-5XL",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "size": "5XL",
+          "color": "White"
+        },
+        "available": true
+      }
+    ]
+  },
+  "SCT-060": {
+    "product_id": "SCT-060",
+    "name": "S. CRISTOFORO — SIGNATURE MONOGRAM ACGTIVEWEAR SET BLACK",
+    "price": 49.99,
+    "price_cents": 4999,
+    "option_names": [
+      "color",
+      "size"
+    ],
+    "option_values": {
+      "color": [
+        "Black"
+      ],
+      "size": [
+        "M",
+        "S",
+        "L",
+        "XL",
+        "2XL",
+        "3XL",
+        "4XL",
+        "5XL"
+      ]
+    },
+    "variant_index": {
+      "Black||M": {
+        "sku": "SCT-060-BLACK-M",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "color": "Black",
+          "size": "M"
+        },
+        "available": true
+      },
+      "Black||S": {
+        "sku": "SCT-060-BLACK-S",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "size": "S",
+          "color": "Black"
+        },
+        "available": true
+      },
+      "Black||L": {
+        "sku": "SCT-060-BLACK-L",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "color": "Black",
+          "size": "L"
+        },
+        "available": true
+      },
+      "Black||XL": {
+        "sku": "SCT-060-BLACK-XL",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "color": "Black",
+          "size": "XL"
+        },
+        "available": true
+      },
+      "Black||2XL": {
+        "sku": "SCT-060-BLACK-2XL",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "color": "Black",
+          "size": "2XL"
+        },
+        "available": true
+      },
+      "Black||3XL": {
+        "sku": "SCT-060-BLACK-3XL",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "size": "3XL",
+          "color": "Black"
+        },
+        "available": true
+      },
+      "Black||4XL": {
+        "sku": "SCT-060-BLACK-4XL",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "color": "Black",
+          "size": "4XL"
+        },
+        "available": true
+      },
+      "Black||5XL": {
+        "sku": "SCT-060-BLACK-5XL",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "color": "Black",
+          "size": "5XL"
+        },
+        "available": true
+      }
+    },
+    "variants": [
+      {
+        "sku": "SCT-060-BLACK-M",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "color": "Black",
+          "size": "M"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-060-BLACK-S",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "size": "S",
+          "color": "Black"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-060-BLACK-L",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "color": "Black",
+          "size": "L"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-060-BLACK-XL",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "color": "Black",
+          "size": "XL"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-060-BLACK-2XL",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "color": "Black",
+          "size": "2XL"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-060-BLACK-3XL",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "size": "3XL",
+          "color": "Black"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-060-BLACK-4XL",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "color": "Black",
+          "size": "4XL"
+        },
+        "available": true
+      },
+      {
+        "sku": "SCT-060-BLACK-5XL",
+        "price": 49.99,
+        "price_cents": 4999,
+        "options": {
+          "color": "Black",
+          "size": "5XL"
+        },
+        "available": true
+      }
+    ]
   }
 }
