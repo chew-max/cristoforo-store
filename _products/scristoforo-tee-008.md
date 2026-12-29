@@ -26,6 +26,7 @@ images:
 
 
 short_description: |
+  **Size Up for Baggier Fit.**
   Faith for the journey. Strength for the road ahead. A super heavyweight sun-faded hoodie featuring signature Fede e Forza Gothic lettering, sacred cross detailing, and a heritage-inspired Saint Christopher back emblem. A timeless expression of faith, spiritual protection, and purpose.
 
 description: |
