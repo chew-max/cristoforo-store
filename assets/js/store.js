@@ -232,7 +232,7 @@ if (checkoutSubmit) {
   const shopToggle = shopDropdown?.querySelector(".nav-dropdown__toggle");
   const closeShopDropdown = function () { if (!shopDropdown || !shopToggle) return; shopDropdown.classList.remove("is-open"); shopToggle.setAttribute("aria-expanded", "false"); };
   if (shopDropdown && shopToggle) {
-    shopDropdown.querySelector(".nav-dropdown__heading > a")?.addEventListener("click", function (event) { if (window.matchMedia("(max-width: 900px)").matches) { event.preventDefault(); const isOpen = shopDropdown.classList.toggle("is-open"); shopToggle.setAttribute("aria-expanded", String(isOpen)); } });
+    shopDropdown.querySelector(".nav-dropdown__heading > a")?.addEventListener("click", function (event) { if (window.matchMedia("(max-width: 900px)").matches || event.pointerType === "touch" || (!event.pointerType && window.matchMedia("(hover: none)").matches)) { event.preventDefault(); const isOpen = shopDropdown.classList.toggle("is-open"); shopToggle.setAttribute("aria-expanded", String(isOpen)); if (!isOpen) event.currentTarget.blur(); } });
     shopToggle.addEventListener("click", function () { const isOpen = shopDropdown.classList.toggle("is-open"); shopToggle.setAttribute("aria-expanded", String(isOpen)); });
     document.addEventListener("click", function (event) { if (!shopDropdown.contains(event.target)) closeShopDropdown(); });
     document.addEventListener("keydown", function (event) { if (event.key === "Escape") { closeShopDropdown(); if (shopDropdown.contains(document.activeElement)) shopToggle.focus(); } });
