@@ -8,7 +8,7 @@ layout: default
 
 <section class="product-page">
   <div class="page-width">
-    <a class="product-back-link" href="{{ '/shop/' | relative_url }}" onclick="if(document.referrer &amp;&amp; new URL(document.referrer).origin === window.location.origin &amp;&amp; window.history.length > 1){event.preventDefault();window.history.back();}"><span aria-hidden="true">&#8592;</span> Back</a>
+    <a class="product-back-link" href="{{ '/shop/' | relative_url }}"><span aria-hidden="true">&#8592;</span> Back</a>
 
     <p>
       Product configuration could not be found for
@@ -22,7 +22,7 @@ layout: default
 <section class="product-page">
   <div class="page-width">
 
-    <a class="product-back-link" href="{{ '/shop/' | relative_url }}" onclick="if(document.referrer &amp;&amp; new URL(document.referrer).origin === window.location.origin &amp;&amp; window.history.length > 1){event.preventDefault();window.history.back();}"><span aria-hidden="true">&#8592;</span> Back</a>
+    <a class="product-back-link" href="{{ '/shop/' | relative_url }}"><span aria-hidden="true">&#8592;</span> Back</a>
 
     <div class="product-page__grid">
 
@@ -240,3 +240,73 @@ layout: default
 </section>
 
 {% endunless %}
+
+<script>
+  (function () {
+    var backLinks = document.querySelectorAll(".product-back-link");
+    var navigation = window.navigation;
+    var previousEntry = null;
+
+    function sameStorefrontUrl(value) {
+      if (!value) return null;
+
+      try {
+        var url = new window.URL(value);
+        if (url.origin !== window.location.origin ||
+            (url.protocol !== "https:" && url.protocol !== "http:") ||
+            (url.pathname === window.location.pathname &&
+             url.search === window.location.search)) {
+          return null;
+        }
+        return url.href;
+      } catch (error) {
+        return null;
+      }
+    }
+
+    // Prefer the actual preceding same-origin history entry (including filters).
+    // Unlike history.length, this identifies where Back will really take us.
+    if (navigation && navigation.currentEntry &&
+        typeof navigation.entries === "function" &&
+        typeof navigation.traverseTo === "function") {
+      previousEntry = navigation.entries().find(function (entry) {
+        return entry.index === navigation.currentEntry.index - 1;
+      });
+    }
+
+    var historyUrl = previousEntry && sameStorefrontUrl(previousEntry.url);
+    var returnUrl = historyUrl || sameStorefrontUrl(document.referrer);
+
+    // Keep each anchor's original /shop/ fallback for direct/external visits.
+    if (!returnUrl) return;
+
+    backLinks.forEach(function (link) {
+      link.href = returnUrl;
+
+      if (!historyUrl) return;
+
+      // Traverse verified history to restore scroll and browser page state.
+      // Modified clicks retain normal link behavior.
+      link.addEventListener("click", function (event) {
+        if (event.defaultPrevented || event.button !== 0 ||
+            event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) {
+          return;
+        }
+
+        if (!navigation.currentEntry ||
+            navigation.currentEntry.index !== previousEntry.index + 1) {
+          return;
+        }
+
+        event.preventDefault();
+        try {
+          navigation.traverseTo(previousEntry.key).committed.catch(function () {
+            window.location.assign(returnUrl);
+          });
+        } catch (error) {
+          window.location.assign(returnUrl);
+        }
+      });
+    });
+  })();
+</script>
