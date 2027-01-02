@@ -242,3 +242,59 @@ Before launching a cloned storefront:
 This storefront is designed to operate with the separate Jekyll Commerce API repository.
 
 The backend README contains the configuration, catalog, D1, environment, validation, and deployment requirements for a cloned store.
+## Social commerce feeds
+
+The Pages build runs `_scripts/social_feed.py` after Jekyll renders the site
+and before uploading the deployment artifact. The Meta feed is published at
+`/feeds/meta-products.csv` on the configured storefront origin. Its image
+URLs point to separate content-addressed JPEG files under `/feeds/images/`.
+These are generated from the existing public galleries because Meta documents
+JPEG, PNG and GIF support. Original storefront WebP images remain unchanged.
+
+The normalized records join product Markdown to the synchronized public
+commerce catalog by product ID. Variant SKUs are stable feed IDs, parent IDs
+are item group IDs, and retail prices are taken from variant price cents.
+Only variants explicitly marked available are included. No supplier,
+fulfillment or checkout data is exported. The generator validates the
+built product and image files, prices, IDs, option values and CSV round trip.
+A failing feed build prevents a new Pages deployment.
+
+To run locally after a Jekyll build:
+
+```powershell
+python -m pip install PyYAML==6.0.3 Pillow==12.0.0
+python -m unittest discover -s _tests -v
+python _scripts/social_feed.py --site _site
+```
+
+The normalization function and platform-specific CSV writer are separate
+so future Pinterest support can reuse validated product records and images
+with its own schema and eligibility rules.
+
+For the current catalog, variant links land on the parent product detail
+page and customers select the size/color on that page. The generator rejects
+variant retail prices that differ from the landing-page price. Product galleries
+currently lack verified per-color image mappings. The feed uses the primary
+gallery image by default and logs multi-color products needing review.
+Optional product front matter:
+
+```yaml
+feed_color: "Black / White" # only when color is fixed and verified in product copy
+feed_color_images:
+  Black: /assets/images/products/example/black.webp
+  White: /assets/images/products/example/white.webp
+```
+
+Do not add a color-to-image mapping until the image has been reviewed.
+
+### Meta Commerce Manager setup
+
+Use the published HTTPS feed URL with a scheduled full replacement
+upload in the dedicated S. Cristoforo catalog. Full replacement removes
+SKUs that disappear from the feed when they become unavailable. Update-only
+uploads can leave obsolete items behind. Set currency to USD and review
+all item, image, variant grouping and policy diagnostics after import.
+Catalog availability is based on the public storefront export and does not
+independently verify real-time supplier capacity. Complete supplier availability,
+multi-color image review, production checkout and Meta shopping eligibility
+checks before activating Shop or product-tagged campaigns.
