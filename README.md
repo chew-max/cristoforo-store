@@ -298,3 +298,30 @@ Catalog availability is based on the public storefront export and does not
 independently verify real-time supplier capacity. Complete supplier availability,
 multi-color image review, production checkout and Meta shopping eligibility
 checks before activating Shop or product-tagged campaigns.
+
+
+### Meta Shop checkout handoff
+
+Use the website URL `/checkout/meta/` in Meta's checkout URL setup. The
+platform appends `products=SKU:quantity,SKU:quantity` and may append
+`coupon`, `cart_origin`, `fbclid` and UTM attribution parameters. The
+handoff validates every requested SKU and quantity against the same public
+storefront catalog used for the Meta feed, constructs normal checkout cart
+items and redirects to the existing checkout route. The existing backend
+continues to calculate payment amounts, shipping and tax from authoritative
+product identifiers. No order is created automatically.
+
+Existing different website baskets require shopper confirmation before
+replacing them. Repeated links do not increment quantities and unfinished
+payments are preserved. Invalid/unavailable variants and invalid quantities
+leave the existing basket unchanged.
+
+The current backend has no promotion redemption functionality. An incoming
+coupon is recognized but not applied, and the shopper receives a clear notice
+before continuing. Do not enable Meta Shop coupon offers until a separate
+server-side promotion implementation and validation are complete.
+
+Run handoff tests with `node --test _tests/meta-checkout.test.js`; after
+building Jekyll, run `node _tests/validate-meta-checkout-build.js` to verify
+the published handoff contains every purchasable SKU with the correct price
+and options.

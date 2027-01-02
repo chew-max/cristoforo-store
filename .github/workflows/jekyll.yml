@@ -43,6 +43,16 @@ jobs:
         env:
           JEKYLL_ENV: production
 
+      - name: Setup Node for checkout handoff tests
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Test Meta checkout handoff
+        run: |
+          node --test _tests/meta-checkout.test.js
+          node _tests/validate-meta-checkout-build.js
+
       - name: Setup Python for social commerce feeds
         uses: actions/setup-python@v5
         with:
