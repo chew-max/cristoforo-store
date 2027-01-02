@@ -1,0 +1,59 @@
+---
+layout: default
+title: Social Shop Checkout
+---
+<section class="checkout-page">
+  <div class="page-width">
+    <div class="checkout-page__heading">
+      <p class="home-eyebrow">SECURE CHECKOUT</p>
+      <h1>Continue to checkout</h1>
+    </div>
+    <section class="checkout-section" aria-labelledby="meta-checkout-status">
+      <p id="meta-checkout-status" role="status" aria-live="polite">Preparing your shopping bag…</p>
+      <p id="meta-checkout-coupon" hidden></p>
+      <button id="meta-checkout-confirm" class="button" type="button" hidden>Continue to checkout</button>
+      <p><a href="{{ '/checkout/' | relative_url }}">View your existing shopping bag</a></p>
+      <p><a href="{{ '/shop/' | relative_url }}">Continue shopping</a></p>
+      <noscript>Enable JavaScript to transfer your shopping bag from Facebook or Instagram.</noscript>
+    </section>
+  </div>
+</section>
+
+<script id="meta-checkout-data" type="application/json">
+{
+  "checkoutUrl": {{ '/checkout/' | relative_url | jsonify }},
+  "maxQuantity": {{ site.data.store.commerce.max_quantity | jsonify }},
+  "products": [
+    {% assign first_product = true %}
+    {% for product in site.products %}
+      {% assign commerce_product = site.data.commerce-catalog[product.product_id] %}
+      {% if commerce_product %}
+        {% unless first_product %},{% endunless %}
+        {% assign first_product = false %}
+        {
+          "productId": {{ product.product_id | jsonify | replace: '<', '\u003c' }},
+          "title": {{ product.title | jsonify | replace: '<', '\u003c' }},
+          "url": {{ product.url | relative_url | jsonify | replace: '<', '\u003c' }},
+          "image": {{ product.images[0] | relative_url | jsonify | replace: '<', '\u003c' }},
+          "variants": [
+            {% assign first_variant = true %}
+            {% for variant in commerce_product.variants %}
+              {% if variant.available == true %}
+                {% unless first_variant %},{% endunless %}
+                {% assign first_variant = false %}
+                {
+                  "sku": {{ variant.sku | jsonify }},
+                  "price": {{ variant.price | jsonify }},
+                  "price_cents": {{ variant.price_cents | jsonify }},
+                  "options": {{ variant.options | jsonify | replace: '<', '\u003c' }}
+                }
+              {% endif %}
+            {% endfor %}
+          ]
+        }
+      {% endif %}
+    {% endfor %}
+  ]
+}
+</script>
+<script src="{{ '/assets/js/meta-checkout.js' | relative_url }}"></script>
