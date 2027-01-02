@@ -3,6 +3,9 @@ brand:
   tagline: "CARRY YOUR PURPOSE"
   logo: "/assets/images/logo.png"
 
+social_commerce:
+  brand: "S. Cristoforo"
+
 theme:
   primary: "#EDE2D4"
   secondary: "#89877F"

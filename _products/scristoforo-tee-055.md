@@ -5,6 +5,7 @@ title: "S. CRISTOFORO SIGNATURE HIGH WAIST SHORTS"
 slug: scristoforo-tee-055
 
 product_id: "SCT-055"
+feed_color: "Black / White"
 
 featured: false
 badge: "1/2 SET"

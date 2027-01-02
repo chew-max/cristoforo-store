@@ -5,6 +5,7 @@ title: "S. CRISTOFORO FEDE FORZA PROPOSITO HIGH WAIST SHORTS"
 slug: scristoforo-tee-057
 
 product_id: "SCT-057"
+feed_color: "Off-white / Black"
 
 featured: false
 badge: "1/2 SET"
